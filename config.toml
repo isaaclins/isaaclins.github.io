@@ -69,7 +69,7 @@ target = 'static/images'
   complexity = "complexity"
 
 [outputs]
-  home    = ["HTML", "RSS", "llms"]
+  home    = ["HTML", "RSS", "llms", "sitenote"]
   page    = ["HTML", "twitterpreview", "markdown"]
   section = ["HTML", "RSS", "JSON"]
 
@@ -91,5 +91,11 @@ target = 'static/images'
   [outputFormats.llms]
     mediaType      = "text/plain"
     baseName       = "llms"
+    isPlainText    = true
+    notAlternative = true
+
+  [outputFormats.sitenote]
+    mediaType      = "text/plain"
+    baseName       = "site-note"
     isPlainText    = true
     notAlternative = true

@@ -1,0 +1,1 @@
+{{ partial "agent-note.md" . | strings.TrimSpace }}
