@@ -60,10 +60,6 @@ jobs:
         if: github.event.action != 'closed'
         run: python3 scripts/check-hugo-version.py
 
-      - name: Install Dart Sass
-        if: github.event.action != 'closed'
-        run: sudo snap install dart-sass
-
       - name: Install Node.js dependencies
         if: github.event.action != 'closed'
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"

@@ -51,12 +51,6 @@ jobs:
       - name: Enforce Hugo minimum version
         run: python3 scripts/check-hugo-version.py
 
-      - name: Install Dart Sass
-        run: sudo snap install dart-sass
-
-      - name: Check Dart Sass Version
-        run: dart-sass --version
-
       - name: Build site (production settings)
         env:
           HUGO_ENVIRONMENT: production

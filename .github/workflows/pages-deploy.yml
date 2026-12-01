@@ -48,9 +48,6 @@ jobs:
       - name: Enforce Hugo minimum version
         run: python3 scripts/check-hugo-version.py
 
-      - name: Install Dart Sass
-        run: sudo snap install dart-sass
-
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
 
