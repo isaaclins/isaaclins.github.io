@@ -8,7 +8,7 @@ deployed to GitHub Pages behind Cloudflare at <https://isaaclins.com>.
 
 - **Hugo extended** (the version is pinned in [`.hugo-version`](.hugo-version),
   currently v0.164.0; `config.toml` requires Hugo 0.158.0 or newer).
-- **Dart Sass** for `assets/css/main.scss`.
+- **LibSass**, bundled with the pinned Hugo extended release, compiles the SCSS.
 - Content in `content/` as Markdown with **TOML frontmatter** (`+++`
   delimiters).
 
