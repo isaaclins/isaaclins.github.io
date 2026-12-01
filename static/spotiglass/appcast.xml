@@ -3,14 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.103</title>
-            <pubDate>Thu, 26 Nov 2026 16:55:52 +0100</pubDate>
-            <sparkle:version>114</sparkle:version>
-            <sparkle:shortVersionString>0.8.103</sparkle:shortVersionString>
+            <title>0.8.104</title>
+            <pubDate>Tue, 01 Dec 2026 19:14:03 +0100</pubDate>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>0.8.104</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[• Opening and closing the lyrics with ⌥⌘L now happens almost instantly.
+            <description sparkle:format="plain-text"><![CDATA[• Pressing ⌘A or shift-clicking in a long playlist no longer slows the app down.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.103/Wax-0.8.103.zip" length="18500118" type="application/octet-stream" sparkle:edSignature="nqPQ1I5gu9aexVyc44NjD+Ql+9jRtPBrjlERreIeEj5gBpYo5WvKbnoJmefqcDtJZQSyGK1XGyR9jUxYQVruAQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.104/Wax-0.8.104.zip" length="18543128" type="application/octet-stream" sparkle:edSignature="83Z37yCXACZ90P+dQjeQdXMlPXfNipQVTgsKCSMIxsIDPdKDhOOLfFMiGQv1DI59cAP444MF2+qnQ2ow8/FuBg=="/>
         </item>
     </channel>
 </rss>
