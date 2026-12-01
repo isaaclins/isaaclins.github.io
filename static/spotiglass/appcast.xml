@@ -3,14 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.104</title>
-            <pubDate>Tue, 01 Dec 2026 19:14:03 +0100</pubDate>
-            <sparkle:version>115</sparkle:version>
-            <sparkle:shortVersionString>0.8.104</sparkle:shortVersionString>
+            <title>0.8.105</title>
+            <pubDate>Tue, 01 Dec 2026 20:08:33 +0100</pubDate>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>0.8.105</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[• Pressing ⌘A or shift-clicking in a long playlist no longer slows the app down.
+            <description sparkle:format="plain-text"><![CDATA[Small fixes behind the scenes.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.104/Wax-0.8.104.zip" length="18543128" type="application/octet-stream" sparkle:edSignature="83Z37yCXACZ90P+dQjeQdXMlPXfNipQVTgsKCSMIxsIDPdKDhOOLfFMiGQv1DI59cAP444MF2+qnQ2ow8/FuBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.105/Wax-0.8.105.zip" length="18546109" type="application/octet-stream" sparkle:edSignature="1JmOqrIeDU9/2SZyTe0HzoIo+aG/LzB8KdA4F4uNAH5SFG1nC9ImmTrhNwCuy9so4R3AH0e71Q/Maol6x+OCDw=="/>
         </item>
     </channel>
 </rss>
