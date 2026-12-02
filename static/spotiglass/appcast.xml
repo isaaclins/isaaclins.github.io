@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.127</title>
-            <pubDate>Wed, 02 Dec 2026 09:34:26 +0100</pubDate>
-            <sparkle:version>138</sparkle:version>
-            <sparkle:shortVersionString>0.8.127</sparkle:shortVersionString>
+            <title>0.8.128</title>
+            <pubDate>Wed, 02 Dec 2026 10:14:15 +0100</pubDate>
+            <sparkle:version>139</sparkle:version>
+            <sparkle:shortVersionString>0.8.128</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.127
+            <description sparkle:format="plain-text"><![CDATA[0.8.128
+• Moving the volume slider no longer redraws the rest of the player bar.
+
+0.8.127
 • The pins notice in the sidebar no longer comes back on every launch for the same file.
 • A settings.json link to a folder that doesn't exist yet stays a link.
 • The pins notice in the sidebar can be dismissed, and it has a Reveal in Finder button.
@@ -343,7 +346,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.127/Wax-0.8.127.zip" length="18954864" type="application/octet-stream" sparkle:edSignature="/a+g71pV5EHFJpL2se3eieAYfEXFKkQXO54JxcwAgCwZdwKiLwmmNut2XmYl3fdbWlikw2nLrkind4y77YrEDg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.128/Wax-0.8.128.zip" length="19021728" type="application/octet-stream" sparkle:edSignature="LKg15luMASIK9iQRo0Ls7bk599nKoWM/MpHqnNX8LjObxEXZy5RbkTiqwI/jn+q4Im8qu6ivZtVlpzKz2Mv3CA=="/>
         </item>
     </channel>
 </rss>
