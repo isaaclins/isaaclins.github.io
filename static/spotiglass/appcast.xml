@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.144</title>
-            <pubDate>Wed, 02 Dec 2026 20:55:17 +0100</pubDate>
-            <sparkle:version>155</sparkle:version>
-            <sparkle:shortVersionString>0.8.144</sparkle:shortVersionString>
+            <title>0.8.145</title>
+            <pubDate>Wed, 02 Dec 2026 21:09:05 +0100</pubDate>
+            <sparkle:version>156</sparkle:version>
+            <sparkle:shortVersionString>0.8.145</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.144
+            <description sparkle:format="plain-text"><![CDATA[0.8.145
+• Artists you only have uploads from keep their own page, even when another Apple Music artist has the same name.
+• Reopening an artist with no Apple Music match is quicker.
+
+0.8.144
 • Up next keeps all its songs after going back, even when the playlist has a song twice.
 
 0.8.143
@@ -403,7 +407,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.144/Wax-0.8.144.zip" length="19292084" type="application/octet-stream" sparkle:edSignature="nbTZlT6omkRbTZO+bUmZ0I4pV4e0jq2Aur0cHn5kRkSLjGtNDdn6NzrFPgehH9FK9PgpEyJsKF+OCaIsdWYIDg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.145/Wax-0.8.145.zip" length="19318019" type="application/octet-stream" sparkle:edSignature="kuca8GP21nPBj31u29noDkgCyl5fuIOB+aBIahWmfZOYwTDcGmrWc6jviyeyXw7QzKb2TLszb42PrANcoNSADg=="/>
         </item>
     </channel>
 </rss>
