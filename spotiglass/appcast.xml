@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.129</title>
-            <pubDate>Wed, 02 Dec 2026 12:55:23 +0100</pubDate>
-            <sparkle:version>140</sparkle:version>
-            <sparkle:shortVersionString>0.8.129</sparkle:shortVersionString>
+            <title>0.8.130</title>
+            <pubDate>Wed, 02 Dec 2026 13:06:52 +0100</pubDate>
+            <sparkle:version>141</sparkle:version>
+            <sparkle:shortVersionString>0.8.130</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.129
+            <description sparkle:format="plain-text"><![CDATA[0.8.130
+• Wax keeps the older part of its log file when it cannot move the full file aside.
+
+0.8.129
 • Pinning a result in the command palette with ⌘↩ now shows up much sooner.
 
 0.8.128
@@ -349,7 +352,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.129/Wax-0.8.129.zip" length="19061822" type="application/octet-stream" sparkle:edSignature="HVshbg3jp7qGxkLjdlTknKELE42dqj0nPNNL+EcGfutVmGmk9+PXNfj9nSmeboNQmfuPRkZcLYBa8jpxqwhdDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.130/Wax-0.8.130.zip" length="19069360" type="application/octet-stream" sparkle:edSignature="QspwVhcwPgfOJSNI+7JIzIFnsBAl+l731HHwfENOilUFUB5OUKytMXqKWSwlrjL4iFQ3zXWw7N9MXDITGy4KBw=="/>
         </item>
     </channel>
 </rss>
