@@ -135,16 +135,16 @@ summary = "Started as a developer, moved into security, kept both. I build appli
     text = "github.com/isaaclins/demo-video-skill"
     link = "https://github.com/isaaclins/demo-video-skill"
 [[projects]]
-  name = "Spotiglass"
+  name = "Wax"
   when = "Apr 2026"
-  text = "Native Spotify client for macOS: command palette, a system-wide 10-band equalizer, synced lyrics."
-  stack = "Swift, SwiftUI, OAuth PKCE, Web Playback SDK"
+  text = "Keyboard-first music app for macOS, for Spotify and Apple Music: a command palette for the whole library, a system-level 10-band equalizer, synced lyrics."
+  stack = "Swift, SwiftUI, Web Playback SDK, MusicKit"
   [[projects.links]]
-    text = "isaaclins.com/spotiglass"
-    link = "https://isaaclins.com/spotiglass/"
+    text = "isaaclins.com/wax"
+    link = "https://isaaclins.com/wax/"
   [[projects.links]]
-    text = "github.com/isaaclins/spotiglass"
-    link = "https://github.com/isaaclins/spotiglass"
+    text = "github.com/isaaclins/wax"
+    link = "https://github.com/isaaclins/wax"
 
 [[skills]]
   label = "Programming"
