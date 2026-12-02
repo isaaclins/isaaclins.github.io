@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.133</title>
-            <pubDate>Wed, 02 Dec 2026 16:34:24 +0100</pubDate>
-            <sparkle:version>144</sparkle:version>
-            <sparkle:shortVersionString>0.8.133</sparkle:shortVersionString>
+            <title>0.8.134</title>
+            <pubDate>Wed, 02 Dec 2026 17:00:04 +0100</pubDate>
+            <sparkle:version>145</sparkle:version>
+            <sparkle:shortVersionString>0.8.134</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.133
+            <description sparkle:format="plain-text"><![CDATA[0.8.134
+• Moving the selection in long playlists is quick again, including going from a range of songs back to one.
+
+0.8.133
 • If Spotify refuses your saved volume when it starts, the failure is now written to the log.
 
 0.8.132
@@ -361,7 +364,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.133/Wax-0.8.133.zip" length="19087664" type="application/octet-stream" sparkle:edSignature="ss+2A8TLrSZ2H5SRpcsZe/cwbbCliacVPB0vepIfyQ2xknpy01W43jH59+TvqVCRbZdRNS5RZQ0Fzi5bJFhMCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.134/Wax-0.8.134.zip" length="19094842" type="application/octet-stream" sparkle:edSignature="M1820Uq1wY13fwXxtJ4j8YkWTNG8724BYQIoKGaMtkcyNhdDjZtmUvVzCfsZ5Fq871Jv1Rkr7cEvLjIs/7ugBQ=="/>
         </item>
     </channel>
 </rss>
