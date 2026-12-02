@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.136</title>
-            <pubDate>Wed, 02 Dec 2026 17:49:05 +0100</pubDate>
-            <sparkle:version>147</sparkle:version>
-            <sparkle:shortVersionString>0.8.136</sparkle:shortVersionString>
+            <title>0.8.137</title>
+            <pubDate>Wed, 02 Dec 2026 18:35:26 +0100</pubDate>
+            <sparkle:version>148</sparkle:version>
+            <sparkle:shortVersionString>0.8.137</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.136
+            <description sparkle:format="plain-text"><![CDATA[0.8.137
+• Adding songs to the Apple Music queue no longer stops what is playing.
+• Add to Queue responds right away, even just after a new album starts on Apple Music.
+• You can fix lyrics timing from the compact lyrics strip in the pop-out window, and reset it there too.
+
+0.8.136
 • Settings respond faster, and switching language or appearance shows up sooner.
 • Light, Dark and System switch every window at once.
 • The pop-out lyrics window follows Wax's Light or Dark setting.
@@ -373,7 +378,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.136/Wax-0.8.136.zip" length="19095393" type="application/octet-stream" sparkle:edSignature="TRcmpFCS63TLYqB5kA+KVF28hryUUHWf887/DN6zv1sxuXjoxgcxff5OAqghjtlOpM8uUoY8Bp/X321vFeRLBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.137/Wax-0.8.137.zip" length="19174213" type="application/octet-stream" sparkle:edSignature="s1Ige55g1hDTs9AKRhenmX7Pbr9LMpPL7i5g86rSDHZaJucDthwDc/fSXHGPy3rtPDDJI40vNy6PvbvD1GG+Cw=="/>
         </item>
     </channel>
 </rss>
