@@ -132,7 +132,7 @@
     return '';
   });
 
-  // Spotiglass: a vinyl record. The sheen turns with t, so it spins.
+  // Wax: a vinyl record. The sheen turns with t, so it spins.
   function vinyl(t) {
     const phi = t * 2.6;
     return fromShape((px, py) => {
@@ -154,7 +154,7 @@
     minecraft: { k: K, g: '#79c94a', G: '#559c33', H: '#467f2a', d: '#916038', D: '#6f4727', E: '#55361d' },
     freesnitch: { k: K, m: '#34d399', M: '#1ea372', w: '#f5f4ef' },
     'pi-vault': { k: K, c: '#3fd0ff', C: '#1f9ccb', s: '#d4d3cd', S: '#8f8e88' },
-    spotiglass: { k: K, v: '#1c1c22', V: '#2b2b34', h: '#6a6a78', p: '#ff5a72', P: '#d83a55' },
+    wax: { k: K, v: '#1c1c22', V: '#2b2b34', h: '#6a6a78', p: '#e8522b', P: '#b83d1c' },
   };
 
   // Stewie blinks twice in the film (times in seconds); one blink = 0.12 s.
@@ -172,7 +172,7 @@
       case 'minecraft': rows = GRASS; break;
       case 'freesnitch': rows = SHIELD; break;
       case 'pi-vault': rows = LOCK; break;
-      case 'spotiglass': rows = vinyl(t); break;
+      case 'wax': rows = vinyl(t); break;
       default: throw new Error('no icon ' + name);
     }
     return { rows, pal: PAL[name] };
@@ -186,7 +186,7 @@
     { id: 'minecraft', name: 'Challenge Server', hash: '851cf10' },
     { id: 'freesnitch', name: 'FreeSnitch', hash: 'cc88217' },
     { id: 'pi-vault', name: 'pi-vault', hash: '977842a' },
-    { id: 'spotiglass', name: 'Spotiglass', hash: '3e34eb7' },
+    { id: 'wax', name: 'Wax', hash: 'c4b5615' },
   ];
 
   window.ICONS = { icon, CAST, N };

@@ -41,7 +41,7 @@ async function openPage() {
   if (err) { console.error(err); process.exit(1); }
   return page;
 }
-const shoot = async (page, f) => { await page.evaluate(f => FILM.render(f), f); return page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: W, height: H } }); };
+const shoot = async (page, f) => { await page.evaluate(f => FILM.render(f), f); return page.screenshot({ type: 'png', timeout: 0, clip: { x: 0, y: 0, width: W, height: H } }); };
 
 if (args.stills) {
   const page = await openPage();

@@ -242,7 +242,7 @@ why = "A ⌘K command palette for your whole library, a real system-level 10-ban
   primary = true
   [[commit.links]]
   label = "The story"
-  url = "/blog/spotiglass/"
+  url = "/blog/wax/"
   [[commit.links]]
   label = "Source"
   url = "https://github.com/isaaclins/wax"

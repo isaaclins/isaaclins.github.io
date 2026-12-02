@@ -4,14 +4,17 @@ date = 2026-05-03
 draft = false
 tags = ["Dev"]
 complexity = "medium"
-description = "Spotify macOS native client Spotiglass: SwiftUI, not their Chromium shell. Why the official desktop app still loses, and what I actually shipped."
+aliases = ["/blog/spotiglass/"]
+description = "Spotify macOS native client Spotiglass (now Wax): SwiftUI, not their Chromium shell. Why the official desktop app still loses, and what I actually shipped."
 +++
+
+*Update, November 2026: Spotiglass is called [Wax](https://isaaclins.com/wax/) now and plays Apple Music too. The post below is how it started.*
 
 Spotify macOS native. That was the bar. Not “Electron bad” Twitter wisdom. Not a rewrite of their roadmap blog for clout. I wanted music on my Mac to feel like it belongs on my Mac: SwiftUI, Keychain auth, shortcuts I own. The purple icon app was never going to be that.
 
 Everyone yells that the desktop client is Electron. [Spotify says otherwise](https://engineering.atspotify.com/2021/04/building-the-future-of-our-desktop-apps): native binary, **CEF** for the React UI, C++ where playback hurts. Fine. Call it pedantry. It still walks like a browser with a playlist glued on. Still chews memory. Still ships UI experiments to your face. The fix isn’t arguing the label on Reddit. The fix is running something you can patch when it annoys you at 1am.
 
-Enter **Spotiglass**. It’s on [GitHub](https://github.com/isaaclins/spotiglass) if you want the code first and my opinions second.
+Enter **Spotiglass**. It’s on [GitHub](https://github.com/isaaclins/wax) if you want the code first and my opinions second.
 
 ## What it actually is
 
@@ -33,6 +36,6 @@ Premium only for playback (SDK rule, not mine). Sandbox is off in this repo beca
 
 None of that is a secret in the official app either. They just hide it behind marketing. I’d rather the rough edges be mine.
 
-Fork it, break it, build something meaner: [isaaclins/spotiglass](https://github.com/isaaclins/spotiglass). `docs/` tells you how to wire the Developer Dashboard client ID and the loopback redirect.
+Fork it, break it, build something meaner: [isaaclins/wax](https://github.com/isaaclins/wax). `docs/` tells you how to wire the Developer Dashboard client ID and the loopback redirect.
 
 Go listen to something loud.
