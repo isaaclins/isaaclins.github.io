@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.125</title>
-            <pubDate>Wed, 02 Dec 2026 08:47:30 +0100</pubDate>
-            <sparkle:version>136</sparkle:version>
-            <sparkle:shortVersionString>0.8.125</sparkle:shortVersionString>
+            <title>0.8.126</title>
+            <pubDate>Wed, 02 Dec 2026 09:21:16 +0100</pubDate>
+            <sparkle:version>137</sparkle:version>
+            <sparkle:shortVersionString>0.8.126</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.125
+            <description sparkle:format="plain-text"><![CDATA[0.8.126
+• Recording a new shortcut in Settings now shows the keys right away.
+
+0.8.125
 • Adding and removing songs waits out Spotify's rate limit and no longer crashes on a bad wait time.
 • Library and playlist pages only load from Spotify's and Apple Music's own servers.
 • Very long Spotify lists stop loading at 100,000 items instead of growing without limit.
@@ -333,7 +336,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.125/Wax-0.8.125.zip" length="18916418" type="application/octet-stream" sparkle:edSignature="14xBWwihtgop3qtocEwiICjNT75nhfbEWPAoVD/xSEglhZah8SOSy/LRDdquOqgHqAjs0S5IqmnDk0R97KnaCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.126/Wax-0.8.126.zip" length="18926824" type="application/octet-stream" sparkle:edSignature="54YMMO/4QUgxSV6n+M+qvSN/AYDQ0gnrBGrVllUNv0J7JFFxFb689HhIfnb+D0OG0eiHxMgRAO5DxN7v1BLrDA=="/>
         </item>
     </channel>
 </rss>
