@@ -3,14 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.112</title>
-            <pubDate>Wed, 02 Dec 2026 01:47:30 +0100</pubDate>
-            <sparkle:version>123</sparkle:version>
-            <sparkle:shortVersionString>0.8.112</sparkle:shortVersionString>
+            <title>0.8.113</title>
+            <pubDate>Wed, 02 Dec 2026 02:22:55 +0100</pubDate>
+            <sparkle:version>124</sparkle:version>
+            <sparkle:shortVersionString>0.8.113</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description sparkle:format="plain-text"><![CDATA[Small fixes behind the scenes.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.112/Wax-0.8.112.zip" length="18566509" type="application/octet-stream" sparkle:edSignature="VS8/RvtoFf3ctSRFP5xAWguhIHdtx4HUUooogIOacmQREEfBSv87PxjOT2r+Vmxrv1solbDJ15vRv6q7InUhDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.113/Wax-0.8.113.zip" length="18705837" type="application/octet-stream" sparkle:edSignature="IqpEjIXJgKWSNHUk5hi5wy7dT03vpP9oZFNeQs1k9FdANQ2yUIZoIdk2DZdqBaxCXrFzJlC5L2F06/qZJH/XAA=="/>
         </item>
     </channel>
 </rss>
