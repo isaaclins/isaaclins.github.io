@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.132</title>
-            <pubDate>Wed, 02 Dec 2026 14:40:56 +0100</pubDate>
-            <sparkle:version>143</sparkle:version>
-            <sparkle:shortVersionString>0.8.132</sparkle:shortVersionString>
+            <title>0.8.133</title>
+            <pubDate>Wed, 02 Dec 2026 16:34:24 +0100</pubDate>
+            <sparkle:version>144</sparkle:version>
+            <sparkle:shortVersionString>0.8.133</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.132
+            <description sparkle:format="plain-text"><![CDATA[0.8.133
+• If Spotify refuses your saved volume when it starts, the failure is now written to the log.
+
+0.8.132
 • Switching back to Wax from other apps no longer makes it check your Apple Music sign-in with Apple each time.
 
 0.8.131
@@ -358,7 +361,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.132/Wax-0.8.132.zip" length="19087109" type="application/octet-stream" sparkle:edSignature="zDJsnc5Xb6pWnZvV0DrykgA4Srp+xuNy9ybe+NpEyV70SzFydF2jShEKpUvjDenziGFbgeqvSfAZKGwOMDHXAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.133/Wax-0.8.133.zip" length="19087664" type="application/octet-stream" sparkle:edSignature="ss+2A8TLrSZ2H5SRpcsZe/cwbbCliacVPB0vepIfyQ2xknpy01W43jH59+TvqVCRbZdRNS5RZQ0Fzi5bJFhMCA=="/>
         </item>
     </channel>
 </rss>
