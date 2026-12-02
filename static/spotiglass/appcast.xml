@@ -3,14 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.118</title>
-            <pubDate>Wed, 02 Dec 2026 06:06:15 +0100</pubDate>
-            <sparkle:version>129</sparkle:version>
-            <sparkle:shortVersionString>0.8.118</sparkle:shortVersionString>
+            <title>0.8.119</title>
+            <pubDate>Wed, 02 Dec 2026 06:43:13 +0100</pubDate>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>0.8.119</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[• Small fixes and improvements.
+            <description sparkle:format="plain-text"><![CDATA[• Palette results switch language right away, even while Spotify is rate-limiting.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.118/Wax-0.8.118.zip" length="18746688" type="application/octet-stream" sparkle:edSignature="vxIHHTk2RWu6kSAxV8dRE8auj8JaOcUX93Rv1jqWWgPkuMnhEG3Yf76jC7a5dsMztVc8PEzi8cDnKCZWGiqNCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.119/Wax-0.8.119.zip" length="18750681" type="application/octet-stream" sparkle:edSignature="fF23dK6rrjyxU0Gbg0yYzxHRxKDApW8a6yJisrigXhJqFmTi7kDkBjfNVoxre2SP9BXiAgTXh0iJeCe45DLyAA=="/>
         </item>
     </channel>
 </rss>
