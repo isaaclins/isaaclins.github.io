@@ -2,6 +2,7 @@
 # Rendered by layouts/shortcodes/work.html.
 #
 # One [[commit]] per featured project:
+#   aliases    old ids, so links to #<old id> still land here
 #   color      the project's accent (node, refs, buttons, stage glow)
 #   date/hash  left of the rail; hash = a real commit of the project
 #   refs       outlined tags; refs_muted the grey ones
@@ -11,11 +12,12 @@
 #   links      [[commit.links]]; primary = filled button; copy = a button that
 #              copies that value instead of a link (copied = toast text)
 #   stage      the big picture: kind = "shot" | "video" | "chat" | "vault",
-#              a shot may set img2/alt2 (same size): it crossfades in and out
+#              a shot may set img2/alt2 (same size): it crossfades in and out,
+#              or fit = "bleed": one big shot that runs off the frame's edges
 #              one partial each in layouts/partials/home/stage-<kind>.html
 #              (chat = the lines it replays; the vault flow is in its partial)
 # Internal links start with "/", other isaaclins.com project sites
-# (/freesnitch/, /spotiglass/, ...) are separate repos: use the full URL.
+# (/freesnitch/, /wax/, ...) are separate repos: use the full URL.
 
 [[commit]]
 id = "stewie"
@@ -220,37 +222,37 @@ why = "The agent names a secret and a command. You approve. The key goes from th
   caption = "The flow from the [README](https://github.com/isaaclins/pi-vault#readme)"
 
 [[commit]]
-id = "spotiglass"
-name = "Spotiglass"
-icon = "home/spotiglass-logo.webp"
-color = "#ff5a72"
+id = "wax"
+aliases = ["spotiglass"]
+name = "Wax"
+icon = "home/wax-logo.webp"
+color = "#e8522b"
 date = "Apr 2026"
-hash = "3e34eb7"
-refs = ["8 ★"]
+hash = "c4b5615"
+refs = ["11 ★"]
 refs_muted = ["Swift · SwiftUI"]
-one = "Spotify for macOS, native, without the clutter."
-why = "A command palette for everything, a real system-level 10-band equalizer, synced lyrics and pins. I got tired of the stock app and built my own."
+one = "A keyboard-first music app for Mac, for Spotify and Apple Music."
+why = "A ⌘K command palette for your whole library, a real system-level 10-band equalizer, synced lyrics and pins. I got tired of the stock apps and built my own."
   [[commit.stack]]
   k = "under the hood"
-  v = "OAuth PKCE · Web Playback SDK · Keychain"
+  v = "Web Playback SDK · MusicKit · Keychain"
   [[commit.links]]
   label = "Download"
-  url = "https://isaaclins.com/spotiglass/"
+  url = "https://isaaclins.com/wax/"
   primary = true
   [[commit.links]]
-  label = "Why I built it"
+  label = "The story"
   url = "/blog/spotiglass/"
   [[commit.links]]
   label = "Source"
-  url = "https://github.com/isaaclins/spotiglass"
+  url = "https://github.com/isaaclins/wax"
   [commit.stage]
   kind = "shot"
-  img = "home/spotiglass-real.webp"
-  width = 1600
-  height = 1042
-  alt = "Spotiglass on macOS: home with playlists, recently played and the player bar"
-  img2 = "home/spotiglass-palette.webp"
-  alt2 = "The Spotiglass command palette searching songs, albums and playlists for \"night\""
+  fit = "bleed"
+  img = "home/wax-home.webp"
+  width = 2200
+  height = 1433
+  alt = "Wax on macOS: home with playlists, recently played albums and top tracks, with Midnight City playing"
   caption = "The real app on macOS"
 
 # "Also built": one line each, under the log.

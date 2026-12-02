@@ -295,6 +295,13 @@
     }
   }
 
+  // an old id of the entry (aliases), so old #links still land on it
+  .alias {
+    position: absolute;
+    top: 0;
+    scroll-margin-top: 100px;
+  }
+
   .node {
     position: absolute;
     left: calc(var(--rail-x) - 6px);
@@ -570,6 +577,36 @@
 
     &.swap.flip .alt {
       opacity: 1;
+    }
+  }
+
+  // fit = "bleed": the window starts inside the frame and runs off its
+  // right and bottom edge, so the app is big enough to read.
+  .stage.bleed {
+    .shot {
+      left: 8%;
+      right: auto;
+      top: 14%;
+      width: 140%;
+      border-radius: 10px 0 0 0;
+    }
+
+    .cap {
+      top: 14px;
+      bottom: auto;
+    }
+  }
+
+  // Three buttons don't fit one row on small phones: the primary one takes
+  // the first row, the other two share the second.
+  @media (max-width: 380px) {
+    .links:has(> :nth-child(3)) .btn {
+      flex: 1 1 auto;
+      justify-content: center;
+
+      &.primary {
+        flex-basis: 100%;
+      }
     }
   }
 

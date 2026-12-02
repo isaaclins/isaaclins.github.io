@@ -8,6 +8,7 @@
   {{- $c := . }}
   <article class="commit" style="{{ printf "--c:%s" .color | safeCSS }}" id="{{ .id }}">
     <span class="node" aria-hidden="true"></span>
+    {{- range .aliases }}<span class="alias" id="{{ . }}"></span>{{ end }}
     <div class="when"><span class="date">{{ .date }}</span><span class="hash">{{ .hash }}</span></div>
     <div class="case">
       <div class="text">
@@ -33,7 +34,7 @@
           {{- end }}
         </div>
       </div>
-      <div class="stage">
+      <div class="stage{{ with .stage.fit }} {{ . }}{{ end }}">
         {{- partial (printf "home/stage-%s.html" .stage.kind) .stage }}
         {{- with .stage.caption }}
         <div class="cap">{{ . | markdownify }}</div>
