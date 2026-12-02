@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.146</title>
-            <pubDate>Wed, 02 Dec 2026 21:43:19 +0100</pubDate>
-            <sparkle:version>157</sparkle:version>
-            <sparkle:shortVersionString>0.8.146</sparkle:shortVersionString>
+            <title>0.8.147</title>
+            <pubDate>Wed, 02 Dec 2026 23:10:37 +0100</pubDate>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>0.8.147</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.146
+            <description sparkle:format="plain-text"><![CDATA[0.8.147
+• New playlists stay in the list after switching Apple Accounts.
+
+0.8.146
 • Artist pages show everything you saved from an artist, with a Show more button under In your library.
 
 0.8.145
@@ -410,7 +413,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.146/Wax-0.8.146.zip" length="19369005" type="application/octet-stream" sparkle:edSignature="+nBxmPKvSjCCR0RUzDlCKt/5KrIptZCrUJBxPWWuNeut2pRmnKs25KzZNUuXO7lVA121Okry5t2qv6kXw6kVAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.147/Wax-0.8.147.zip" length="19372803" type="application/octet-stream" sparkle:edSignature="HYuu/Rnfelwe7vemFkhX8BcJI9SQ+5FYOCQFwH+EAcBohU6eDtpUGF9TVJ4aky99g+WFTL3qosg5YOQ8pPl/Ag=="/>
         </item>
     </channel>
 </rss>
