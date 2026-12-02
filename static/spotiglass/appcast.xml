@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.134</title>
-            <pubDate>Wed, 02 Dec 2026 17:00:04 +0100</pubDate>
-            <sparkle:version>145</sparkle:version>
-            <sparkle:shortVersionString>0.8.134</sparkle:shortVersionString>
+            <title>0.8.135</title>
+            <pubDate>Wed, 02 Dec 2026 17:38:55 +0100</pubDate>
+            <sparkle:version>146</sparkle:version>
+            <sparkle:shortVersionString>0.8.135</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.134
+            <description sparkle:format="plain-text"><![CDATA[0.8.135
+• Saving or removing a song on an Apple Music album page updates its check right away.
+• Adding or removing an Apple Music album from your library updates the checks on that album page at once.
+
+0.8.134
 • Moving the selection in long playlists is quick again, including going from a range of songs back to one.
 
 0.8.133
@@ -364,7 +368,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.134/Wax-0.8.134.zip" length="19094842" type="application/octet-stream" sparkle:edSignature="M1820Uq1wY13fwXxtJ4j8YkWTNG8724BYQIoKGaMtkcyNhdDjZtmUvVzCfsZ5Fq871Jv1Rkr7cEvLjIs/7ugBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.135/Wax-0.8.135.zip" length="19103151" type="application/octet-stream" sparkle:edSignature="MOQxhKUcRMkicDlpcxG69ltIXBTFvebvCHhPGg7+/6n7e/Dm63TqPuipQIOiN8WWH/bXaNxYjYlWbcgPL4kQDQ=="/>
         </item>
     </channel>
 </rss>
