@@ -3,12 +3,18 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.124</title>
-            <pubDate>Wed, 02 Dec 2026 08:00:57 +0100</pubDate>
-            <sparkle:version>135</sparkle:version>
-            <sparkle:shortVersionString>0.8.124</sparkle:shortVersionString>
+            <title>0.8.125</title>
+            <pubDate>Wed, 02 Dec 2026 08:47:30 +0100</pubDate>
+            <sparkle:version>136</sparkle:version>
+            <sparkle:shortVersionString>0.8.125</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.124
+            <description sparkle:format="plain-text"><![CDATA[0.8.125
+• Adding and removing songs waits out Spotify's rate limit and no longer crashes on a bad wait time.
+• Library and playlist pages only load from Spotify's and Apple Music's own servers.
+• Very long Spotify lists stop loading at 100,000 items instead of growing without limit.
+• Apple Music lists stop loading when they reach their page limit instead of looping on repeated items.
+
+0.8.124
 • Connect works right after you cancel a Spotify sign-in.
 • Only Spotify can end a sign-in, and a refused sign-in shows a clear message.
 
@@ -327,7 +333,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.124/Wax-0.8.124.zip" length="18903563" type="application/octet-stream" sparkle:edSignature="TVqvmgTprAWQGwsGK8MJjqzR5KRiRRhEvfNmbUIItewjAiWT/mFV11o0qezTBw7UdKm+DWv4Sj0RjqLs2iNvDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.125/Wax-0.8.125.zip" length="18916418" type="application/octet-stream" sparkle:edSignature="14xBWwihtgop3qtocEwiICjNT75nhfbEWPAoVD/xSEglhZah8SOSy/LRDdquOqgHqAjs0S5IqmnDk0R97KnaCQ=="/>
         </item>
     </channel>
 </rss>
