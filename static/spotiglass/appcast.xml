@@ -3,15 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.117</title>
-            <pubDate>Wed, 02 Dec 2026 04:40:15 +0100</pubDate>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>0.8.117</sparkle:shortVersionString>
+            <title>0.8.118</title>
+            <pubDate>Wed, 02 Dec 2026 06:06:15 +0100</pubDate>
+            <sparkle:version>129</sparkle:version>
+            <sparkle:shortVersionString>0.8.118</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[• Apple Music playlists you just opened stay cached and don't reload.
-• Artist album lists and playlist song counts no longer reload for no reason after a clock change.
+            <description sparkle:format="plain-text"><![CDATA[• Small fixes and improvements.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.117/Wax-0.8.117.zip" length="18716223" type="application/octet-stream" sparkle:edSignature="88JqENvlkIp2rYhB2am+sOT/7ujmZmZFTyd3pXHlMPxqSbxxmkR89m7VJUfK7nDLfgXeSJoXWDnT8Wc5J11CBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.118/Wax-0.8.118.zip" length="18746688" type="application/octet-stream" sparkle:edSignature="vxIHHTk2RWu6kSAxV8dRE8auj8JaOcUX93Rv1jqWWgPkuMnhEG3Yf76jC7a5dsMztVc8PEzi8cDnKCZWGiqNCA=="/>
         </item>
     </channel>
 </rss>
