@@ -3,12 +3,18 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.138</title>
-            <pubDate>Wed, 02 Dec 2026 18:39:13 +0100</pubDate>
-            <sparkle:version>149</sparkle:version>
-            <sparkle:shortVersionString>0.8.138</sparkle:shortVersionString>
+            <title>0.8.139</title>
+            <pubDate>Wed, 02 Dec 2026 19:32:07 +0100</pubDate>
+            <sparkle:version>150</sparkle:version>
+            <sparkle:shortVersionString>0.8.139</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.138
+            <description sparkle:format="plain-text"><![CDATA[0.8.139
+• Apple Music playlists no longer keep showing a song you added after it was removed on another device.
+• At launch, the player no longer says the Spotify session is missing permissions while it is still reconnecting.
+• While Spotify is busy or you're offline, the player bar shows a calm waiting clock instead of a warning.
+• While Spotify is busy or you're offline, pins and Home stay calm and fill in by themselves once Spotify is back.
+
+0.8.138
 • When Sync Library is off, the sidebar and Liked Songs say so and tell you where to turn it on, instead of loading for minutes.
 • Sidebar messages about playlists and Sync Library now wrap in full instead of being cut to one line.
 
@@ -382,7 +388,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.138/Wax-0.8.138.zip" length="19203757" type="application/octet-stream" sparkle:edSignature="0/9tEIZbwxkp87Qky88ZwjWfWTANM/kpFVbKjWTgnxhkHDc8Z6MhnhvRVsaLJ89nSs7/ew7Dnl+/R4IPdRKOCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.139/Wax-0.8.139.zip" length="19281236" type="application/octet-stream" sparkle:edSignature="LQ7I2SSf+AQuazJbtczIo6s5QcG65l9qs689tSoZ5LYoB0vDqIZGD4zRELDZVzs7x8DMoZN50f1zxJS3ECCdAA=="/>
         </item>
     </channel>
 </rss>
