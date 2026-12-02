@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.137</title>
-            <pubDate>Wed, 02 Dec 2026 18:35:26 +0100</pubDate>
-            <sparkle:version>148</sparkle:version>
-            <sparkle:shortVersionString>0.8.137</sparkle:shortVersionString>
+            <title>0.8.138</title>
+            <pubDate>Wed, 02 Dec 2026 18:39:13 +0100</pubDate>
+            <sparkle:version>149</sparkle:version>
+            <sparkle:shortVersionString>0.8.138</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.137
+            <description sparkle:format="plain-text"><![CDATA[0.8.138
+• When Sync Library is off, the sidebar and Liked Songs say so and tell you where to turn it on, instead of loading for minutes.
+• Sidebar messages about playlists and Sync Library now wrap in full instead of being cut to one line.
+
+0.8.137
 • Adding songs to the Apple Music queue no longer stops what is playing.
 • Add to Queue responds right away, even just after a new album starts on Apple Music.
 • You can fix lyrics timing from the compact lyrics strip in the pop-out window, and reset it there too.
@@ -378,7 +382,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.137/Wax-0.8.137.zip" length="19174213" type="application/octet-stream" sparkle:edSignature="s1Ige55g1hDTs9AKRhenmX7Pbr9LMpPL7i5g86rSDHZaJucDthwDc/fSXHGPy3rtPDDJI40vNy6PvbvD1GG+Cw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.138/Wax-0.8.138.zip" length="19203757" type="application/octet-stream" sparkle:edSignature="0/9tEIZbwxkp87Qky88ZwjWfWTANM/kpFVbKjWTgnxhkHDc8Z6MhnhvRVsaLJ89nSs7/ew7Dnl+/R4IPdRKOCA=="/>
         </item>
     </channel>
 </rss>
