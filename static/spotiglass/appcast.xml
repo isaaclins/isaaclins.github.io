@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.123</title>
-            <pubDate>Wed, 02 Dec 2026 07:39:01 +0100</pubDate>
-            <sparkle:version>134</sparkle:version>
-            <sparkle:shortVersionString>0.8.123</sparkle:shortVersionString>
+            <title>0.8.124</title>
+            <pubDate>Wed, 02 Dec 2026 08:00:57 +0100</pubDate>
+            <sparkle:version>135</sparkle:version>
+            <sparkle:shortVersionString>0.8.124</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.123
+            <description sparkle:format="plain-text"><![CDATA[0.8.124
+• Connect works right after you cancel a Spotify sign-in.
+• Only Spotify can end a sign-in, and a refused sign-in shows a clear message.
+
+0.8.123
 • The update window now shows what changed in every version you skipped, not just the newest one.
 
 0.8.122
@@ -323,7 +327,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.123/Wax-0.8.123.zip" length="18894087" type="application/octet-stream" sparkle:edSignature="vDvib2qA1783EH91gIGcTKa47o0DWvz9z3UqYNUbl79Fe5knhywufaxK5eAUCGvPStVDtbCrmZtVp3gmulT8Aw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.124/Wax-0.8.124.zip" length="18903563" type="application/octet-stream" sparkle:edSignature="TVqvmgTprAWQGwsGK8MJjqzR5KRiRRhEvfNmbUIItewjAiWT/mFV11o0qezTBw7UdKm+DWv4Sj0RjqLs2iNvDw=="/>
         </item>
     </channel>
 </rss>
