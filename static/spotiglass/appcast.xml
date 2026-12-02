@@ -3,16 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.121</title>
-            <pubDate>Wed, 02 Dec 2026 07:16:45 +0100</pubDate>
-            <sparkle:version>132</sparkle:version>
-            <sparkle:shortVersionString>0.8.121</sparkle:shortVersionString>
+            <title>0.8.122</title>
+            <pubDate>Wed, 02 Dec 2026 07:26:36 +0100</pubDate>
+            <sparkle:version>133</sparkle:version>
+            <sparkle:shortVersionString>0.8.122</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[• The first click in a long playlist shows its selection right away.
-• A click right after a double-click selects its row again.
-• The song menu shows the right Liked Songs option the first time you right-click a song.
+            <description sparkle:format="plain-text"><![CDATA[• Apple Music playlists show a song you unliked and added back once, at the end, while the library catches up.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.121/Wax-0.8.121.zip" length="18826009" type="application/octet-stream" sparkle:edSignature="yqoiJ7z10BbqnCgGNA2V5IEeCpCAoUh/7krWfAXrFgA7NVl5WpjwtBtCcsF6g9yMPJvM9MenaLvwDw/OTNYQDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.122/Wax-0.8.122.zip" length="18875217" type="application/octet-stream" sparkle:edSignature="zP8WgmBjSBcFCFwKhNbu1KA02mfIv1rwE7pni9XTE8ZCJC4Nby5ble3I0Y/ALjpzsPl0SVi2kVO7lhbxOBr+BQ=="/>
         </item>
     </channel>
 </rss>
