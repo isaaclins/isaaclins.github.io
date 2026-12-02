@@ -33,7 +33,7 @@
           {{- end }}
         </div>
       </div>
-      <div class="stage">
+      <div class="stage{{ with .stage.fit }} {{ . }}{{ end }}">
         {{- partial (printf "home/stage-%s.html" .stage.kind) .stage }}
         {{- with .stage.caption }}
         <div class="cap">{{ . | markdownify }}</div>

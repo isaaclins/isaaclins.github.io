@@ -573,6 +573,23 @@
     }
   }
 
+  // fit = "bleed": the window starts inside the frame and runs off its
+  // right and bottom edge, so the app is big enough to read.
+  .stage.bleed {
+    .shot {
+      left: 8%;
+      right: auto;
+      top: 14%;
+      width: 140%;
+      border-radius: 10px 0 0 0;
+    }
+
+    .cap {
+      top: 14px;
+      bottom: auto;
+    }
+  }
+
   .commit:hover .shot {
     transform: translateY(-6px) scale(1.01);
 
