@@ -1,7 +1,7 @@
 {{- /* A real screenshot. With img2 (same size) the two crossfade while the
        stage is on screen (home.js); with reduced motion only img shows.
        fit = "bleed": one big shot that runs off the right and bottom edge. */ -}}
-<div class="shot {{ if eq .fit "bleed" }}bleed{{ else }}wide{{ end }}{{ if .img2 }} swap{{ end }}">
+<div class="shot{{ if ne .fit "bleed" }} wide{{ end }}{{ if .img2 }} swap{{ end }}">
   <img src="{{ printf "images/%s" .img | relURL }}" alt="{{ .alt }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async">
   {{- with .img2 }}
   <img class="alt" src="{{ printf "images/%s" . | relURL }}" alt="{{ $.alt2 }}" width="{{ $.width }}" height="{{ $.height }}" loading="lazy" decoding="async">

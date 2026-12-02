@@ -2,6 +2,7 @@
 # Rendered by layouts/shortcodes/work.html.
 #
 # One [[commit]] per featured project:
+#   aliases    old ids, so links to #<old id> still land here
 #   color      the project's accent (node, refs, buttons, stage glow)
 #   date/hash  left of the rail; hash = a real commit of the project
 #   refs       outlined tags; refs_muted the grey ones
@@ -222,6 +223,7 @@ why = "The agent names a secret and a command. You approve. The key goes from th
 
 [[commit]]
 id = "wax"
+aliases = ["spotiglass"]
 name = "Wax"
 icon = "home/wax-logo.webp"
 color = "#e8522b"
