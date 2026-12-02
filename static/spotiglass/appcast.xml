@@ -3,14 +3,14 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.110</title>
-            <pubDate>Wed, 02 Dec 2026 01:10:01 +0100</pubDate>
-            <sparkle:version>121</sparkle:version>
-            <sparkle:shortVersionString>0.8.110</sparkle:shortVersionString>
+            <title>0.8.111</title>
+            <pubDate>Wed, 02 Dec 2026 01:27:30 +0100</pubDate>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>0.8.111</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[• Library playlists show the right cover even when the library finishes loading after the list appears.
+            <description sparkle:format="plain-text"><![CDATA[Small fixes behind the scenes.
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.110/Wax-0.8.110.zip" length="18561995" type="application/octet-stream" sparkle:edSignature="kVVJP6nPACBAis4OoOyRgUtJJc6jYqTG4eUMaTxB4hpW8ZpcnH/PJj5QtEPhKHgSouhFGlODzDiMRLPQInfBAQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.111/Wax-0.8.111.zip" length="18566537" type="application/octet-stream" sparkle:edSignature="KoPnbwtAx/Ah9aepCYPNSUl8bQuG/f8FxIrXS4ityyBEdqiTtrCMmcDo1++s3niGFO9+ajnkSk4mXTfuRON+AQ=="/>
         </item>
     </channel>
 </rss>
