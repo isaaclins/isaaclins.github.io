@@ -3,12 +3,19 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.126</title>
-            <pubDate>Wed, 02 Dec 2026 09:21:16 +0100</pubDate>
-            <sparkle:version>137</sparkle:version>
-            <sparkle:shortVersionString>0.8.126</sparkle:shortVersionString>
+            <title>0.8.127</title>
+            <pubDate>Wed, 02 Dec 2026 09:34:26 +0100</pubDate>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>0.8.127</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.126
+            <description sparkle:format="plain-text"><![CDATA[0.8.127
+• The pins notice in the sidebar no longer comes back on every launch for the same file.
+• A settings.json link to a folder that doesn't exist yet stays a link.
+• The pins notice in the sidebar can be dismissed, and it has a Reveal in Finder button.
+• Settings › Keyboard lists every shortcut that is turned off.
+• The pins notice explains plainly that changes to your pins won't be saved.
+
+0.8.126
 • Recording a new shortcut in Settings now shows the keys right away.
 
 0.8.125
@@ -336,7 +343,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.126/Wax-0.8.126.zip" length="18926824" type="application/octet-stream" sparkle:edSignature="54YMMO/4QUgxSV6n+M+qvSN/AYDQ0gnrBGrVllUNv0J7JFFxFb689HhIfnb+D0OG0eiHxMgRAO5DxN7v1BLrDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.127/Wax-0.8.127.zip" length="18954864" type="application/octet-stream" sparkle:edSignature="/a+g71pV5EHFJpL2se3eieAYfEXFKkQXO54JxcwAgCwZdwKiLwmmNut2XmYl3fdbWlikw2nLrkind4y77YrEDg=="/>
         </item>
     </channel>
 </rss>
