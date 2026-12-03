@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.159</title>
-            <pubDate>Thu, 03 Dec 2026 08:23:56 +0100</pubDate>
-            <sparkle:version>170</sparkle:version>
-            <sparkle:shortVersionString>0.8.159</sparkle:shortVersionString>
+            <title>0.8.160</title>
+            <pubDate>Thu, 03 Dec 2026 08:34:57 +0100</pubDate>
+            <sparkle:version>171</sparkle:version>
+            <sparkle:shortVersionString>0.8.160</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.159
+            <description sparkle:format="plain-text"><![CDATA[0.8.160
+• Cancelled Spotify queue requests no longer show an error banner, whatever language the app is in.
+
+0.8.159
 • The log file no longer keeps your sign-in tokens, even when an error message contains them.
 
 0.8.158
@@ -454,7 +457,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.159/Wax-0.8.159.zip" length="19542016" type="application/octet-stream" sparkle:edSignature="HTPE7AU2LVK7Kyiq6P6Is91hFdwUYfGnAorjwidAFXJZmJFx4AL8Bf4iwrIL9o9Jk05uU51slSlnfIoQ3jQqDg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.160/Wax-0.8.160.zip" length="19541524" type="application/octet-stream" sparkle:edSignature="Js+03qbaDbVpbGx7aHRGOM8mXd+GsHH1iyLUHmsjGbxDlVvR9DbygavX9Vw+ngQKGBSRo8nWhRszPUIjzk0VCA=="/>
         </item>
     </channel>
 </rss>
