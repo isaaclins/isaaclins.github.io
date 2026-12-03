@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.167</title>
-            <pubDate>Thu, 03 Dec 2026 10:45:18 +0100</pubDate>
-            <sparkle:version>178</sparkle:version>
-            <sparkle:shortVersionString>0.8.167</sparkle:shortVersionString>
+            <title>0.8.168</title>
+            <pubDate>Thu, 03 Dec 2026 11:11:44 +0100</pubDate>
+            <sparkle:version>179</sparkle:version>
+            <sparkle:shortVersionString>0.8.168</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.167
+            <description sparkle:format="plain-text"><![CDATA[0.8.168
+• Undoing a queue removal puts songs back in order without stopping what is playing.
+
+0.8.167
 • Songs added back to Apple Music playlists now show once, at the end.
 
 0.8.166
@@ -479,7 +482,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.167/Wax-0.8.167.zip" length="19616062" type="application/octet-stream" sparkle:edSignature="esQTLiO8itxcrXv1cPyp351PHmeXnylmEZYl4CCy56mINWhldNehUKPBzCV7Ru7XMgGJ9OiGfGSCzgTPjy3UBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.168/Wax-0.8.168.zip" length="19631717" type="application/octet-stream" sparkle:edSignature="lGAfIR5u7Q5nZ5MDzm3vuOatZufoLTw+e9tNRvogWdzqn+KnHS5rX5rNPECutvUOrFsw55XVUZUVUmJVVOISCA=="/>
         </item>
     </channel>
 </rss>
