@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.152</title>
-            <pubDate>Thu, 03 Dec 2026 01:47:56 +0100</pubDate>
-            <sparkle:version>163</sparkle:version>
-            <sparkle:shortVersionString>0.8.152</sparkle:shortVersionString>
+            <title>0.8.153</title>
+            <pubDate>Thu, 03 Dec 2026 03:04:57 +0100</pubDate>
+            <sparkle:version>164</sparkle:version>
+            <sparkle:shortVersionString>0.8.153</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.152
+            <description sparkle:format="plain-text"><![CDATA[0.8.153
+• The lyrics window no longer keeps fetching lyrics for songs it has moved past.
+
+0.8.152
 • Song menu actions on a big selection now cover every selected song, not only the ones on screen.
 
 0.8.151
@@ -431,7 +434,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.152/Wax-0.8.152.zip" length="19443267" type="application/octet-stream" sparkle:edSignature="AnE4ktUNZwI5m34ZygA1xUm7ARtqucVDtDU5M+MlljgA/itdaubbuoNfatqalxMvl95g/Nr7wKQH0it/pfOSAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.153/Wax-0.8.153.zip" length="19446494" type="application/octet-stream" sparkle:edSignature="TIKjOE6CnbUY7MHUDzie4QeQ1NM5TLDtNy7aE0mXcPi6TYg/7o3A3paiYp45frzU/5i+BJjr7VIMzmSCUSyWAg=="/>
         </item>
     </channel>
 </rss>
