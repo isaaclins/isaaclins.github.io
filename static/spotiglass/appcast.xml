@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.164</title>
-            <pubDate>Thu, 03 Dec 2026 09:41:33 +0100</pubDate>
-            <sparkle:version>175</sparkle:version>
-            <sparkle:shortVersionString>0.8.164</sparkle:shortVersionString>
+            <title>0.8.165</title>
+            <pubDate>Thu, 03 Dec 2026 10:01:23 +0100</pubDate>
+            <sparkle:version>176</sparkle:version>
+            <sparkle:shortVersionString>0.8.165</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.164
+            <description sparkle:format="plain-text"><![CDATA[0.8.165
+• Lyrics now fade in and out more smoothly, with the toolbar and menus updating once the fade finishes.
+
+0.8.164
 • Artist pages with many saved songs open a little faster.
 
 0.8.163
@@ -470,7 +473,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.164/Wax-0.8.164.zip" length="19582513" type="application/octet-stream" sparkle:edSignature="Z0pmW2ft8wK5b1jgBFKY5c6FcPran2cZfW8ZN8d89QOE6BSuJRwfWS/6GAYixYZ38omJ20pIYmQuPKCCxzCoAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.165/Wax-0.8.165.zip" length="19600372" type="application/octet-stream" sparkle:edSignature="whjN2tCk5z+QczajPG+OztfJ/i9EZgJ8AxhgYtZFYxo0rerkW+3zHQ+VXOkKifsKycZKVRM3pKAe2HU4yFl+Bg=="/>
         </item>
     </channel>
 </rss>
