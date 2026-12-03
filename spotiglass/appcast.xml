@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.165</title>
-            <pubDate>Thu, 03 Dec 2026 10:01:23 +0100</pubDate>
-            <sparkle:version>176</sparkle:version>
-            <sparkle:shortVersionString>0.8.165</sparkle:shortVersionString>
+            <title>0.8.166</title>
+            <pubDate>Thu, 03 Dec 2026 10:33:50 +0100</pubDate>
+            <sparkle:version>177</sparkle:version>
+            <sparkle:shortVersionString>0.8.166</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.165
+            <description sparkle:format="plain-text"><![CDATA[0.8.166
+• Songs you add while an Apple Music album is starting with shuffle on keep playing without a stop.
+
+0.8.165
 • Lyrics now fade in and out more smoothly, with the toolbar and menus updating once the fade finishes.
 
 0.8.164
@@ -473,7 +476,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.165/Wax-0.8.165.zip" length="19600372" type="application/octet-stream" sparkle:edSignature="whjN2tCk5z+QczajPG+OztfJ/i9EZgJ8AxhgYtZFYxo0rerkW+3zHQ+VXOkKifsKycZKVRM3pKAe2HU4yFl+Bg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.166/Wax-0.8.166.zip" length="19601810" type="application/octet-stream" sparkle:edSignature="yAO4sDoO/G534KFM8laqYQZq9CTUSno+J2Jx3R/NkmDfept/+PwrktLTUggb51njTKS7kyxECQzXVJqoNHEHAg=="/>
         </item>
     </channel>
 </rss>
