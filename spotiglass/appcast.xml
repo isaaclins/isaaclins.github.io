@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.157</title>
-            <pubDate>Thu, 03 Dec 2026 07:44:44 +0100</pubDate>
-            <sparkle:version>168</sparkle:version>
-            <sparkle:shortVersionString>0.8.157</sparkle:shortVersionString>
+            <title>0.8.158</title>
+            <pubDate>Thu, 03 Dec 2026 07:48:48 +0100</pubDate>
+            <sparkle:version>169</sparkle:version>
+            <sparkle:shortVersionString>0.8.158</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.157
+            <description sparkle:format="plain-text"><![CDATA[0.8.158
+• Albums you save in Apple Music show their songs in Liked Songs even when the first lookup fails.
+• Creating two playlists with the same name in a row no longer makes the second one disappear from the list.
+
+0.8.157
 • Apple Music queues that start with missing songs fill in the right album songs, even when Autoplay adds a song with the same title.
 
 0.8.156
@@ -447,7 +451,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.157/Wax-0.8.157.zip" length="19501506" type="application/octet-stream" sparkle:edSignature="fFuUuDryOuzrZhD5BpeWPOFEWUnuyikri7pG0OCrLfvXbJl7PTKR04KTGsfsAmtUik6FqAlNz9nUzWKMGnQfCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.158/Wax-0.8.158.zip" length="19541578" type="application/octet-stream" sparkle:edSignature="sZ9LZphN67AWwaC7JvMrCRJ6F1F/j+p/OejjaFZZJUzTQavKQYIaziiQ5yqg4rb/zkjYdtYSryYPBGBcx4ksDw=="/>
         </item>
     </channel>
 </rss>
