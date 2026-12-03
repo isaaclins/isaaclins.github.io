@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.170</title>
-            <pubDate>Thu, 03 Dec 2026 12:58:03 +0100</pubDate>
-            <sparkle:version>181</sparkle:version>
-            <sparkle:shortVersionString>0.8.170</sparkle:shortVersionString>
+            <title>0.8.171</title>
+            <pubDate>Thu, 03 Dec 2026 13:09:03 +0100</pubDate>
+            <sparkle:version>182</sparkle:version>
+            <sparkle:shortVersionString>0.8.171</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.170
+            <description sparkle:format="plain-text"><![CDATA[0.8.171
+• Music keeps playing and the library stays signed in while Reconnect waits for the browser.
+• Reconnecting to Spotify no longer brings back the old account.
+
+0.8.170
 • Reconnecting to the same Spotify account keeps your song playing and your library in place.
 
 0.8.169
@@ -489,7 +493,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.170/Wax-0.8.170.zip" length="19645406" type="application/octet-stream" sparkle:edSignature="pHEkyUNmlkUm12IFFuzrMAnuAWZQInPwoL/dRavqGgNHXmoe29/7RgFC2/6OYDJ1eEvBvjqXnFXO6NLMV5RHAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.171/Wax-0.8.171.zip" length="19652896" type="application/octet-stream" sparkle:edSignature="0paHeibVNKFGtYPyrSeQWWd/nTdADfdqAYXU6RXO97zY/PLFYc9gyGmYmzCM0tdot78cD0fCgcfXSbvhWwPjBA=="/>
         </item>
     </channel>
 </rss>
