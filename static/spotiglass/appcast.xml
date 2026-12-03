@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.154</title>
-            <pubDate>Thu, 03 Dec 2026 05:22:21 +0100</pubDate>
-            <sparkle:version>165</sparkle:version>
-            <sparkle:shortVersionString>0.8.154</sparkle:shortVersionString>
+            <title>0.8.155</title>
+            <pubDate>Thu, 03 Dec 2026 06:33:23 +0100</pubDate>
+            <sparkle:version>166</sparkle:version>
+            <sparkle:shortVersionString>0.8.155</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.154
+            <description sparkle:format="plain-text"><![CDATA[0.8.155
+• Resuming a song without lyrics no longer asks the lyrics service again.
+
+0.8.154
 • Liked songs in the queue and search results show "Remove from Liked Songs" on the first right-click.
 
 0.8.153
@@ -437,7 +440,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.154/Wax-0.8.154.zip" length="19468611" type="application/octet-stream" sparkle:edSignature="REav0fWbsbyFZj1sBL1zT7vIlxn2mQL/t61sVeemdbo8ibkVLnuHN19Qo11ffEyvVPx6i2uncd5MF0TZK/V/CA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.155/Wax-0.8.155.zip" length="19475295" type="application/octet-stream" sparkle:edSignature="4Mi7AeyzzSdyKJHjVvsjcWLp3I/eNMB6dFKvZj36z5QVcGWygyg3ZpRInnspXRg8UND3iFCkINGN8xxLjFENAw=="/>
         </item>
     </channel>
 </rss>
