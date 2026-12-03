@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.156</title>
-            <pubDate>Thu, 03 Dec 2026 06:39:58 +0100</pubDate>
-            <sparkle:version>167</sparkle:version>
-            <sparkle:shortVersionString>0.8.156</sparkle:shortVersionString>
+            <title>0.8.157</title>
+            <pubDate>Thu, 03 Dec 2026 07:44:44 +0100</pubDate>
+            <sparkle:version>168</sparkle:version>
+            <sparkle:shortVersionString>0.8.157</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.156
+            <description sparkle:format="plain-text"><![CDATA[0.8.157
+• Apple Music queues that start with missing songs fill in the right album songs, even when Autoplay adds a song with the same title.
+
+0.8.156
 • Songs you add to the queue now stay next, ahead of the rest of the album when you start an Apple Music album.
 • Songs you add while an Apple Music album is retrying to start keep their place in the queue.
 
@@ -444,7 +447,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.156/Wax-0.8.156.zip" length="19493495" type="application/octet-stream" sparkle:edSignature="BeNO+BctLdD8z02PMkkrnbUv4FHeFPoRkLjW+keFpu6FOJdn0XFlTrFWVAF/M4JcKaEoMvTpxmfPR/h29Yv6Ag=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.157/Wax-0.8.157.zip" length="19501506" type="application/octet-stream" sparkle:edSignature="fFuUuDryOuzrZhD5BpeWPOFEWUnuyikri7pG0OCrLfvXbJl7PTKR04KTGsfsAmtUik6FqAlNz9nUzWKMGnQfCQ=="/>
         </item>
     </channel>
 </rss>
