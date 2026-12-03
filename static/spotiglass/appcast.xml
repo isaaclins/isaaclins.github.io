@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.161</title>
-            <pubDate>Thu, 03 Dec 2026 08:49:09 +0100</pubDate>
-            <sparkle:version>172</sparkle:version>
-            <sparkle:shortVersionString>0.8.161</sparkle:shortVersionString>
+            <title>0.8.162</title>
+            <pubDate>Thu, 03 Dec 2026 09:06:45 +0100</pubDate>
+            <sparkle:version>173</sparkle:version>
+            <sparkle:shortVersionString>0.8.162</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.161
+            <description sparkle:format="plain-text"><![CDATA[0.8.162
+• Lyrics for queued songs load correctly, even when the artist name contains a comma.
+
+0.8.161
 • Autoplay now picks the right songs after a repeat you queued on purpose.
 • Playback no longer stops after a song you put on repeat by queuing it again.
 
@@ -461,7 +464,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.161/Wax-0.8.161.zip" length="19569316" type="application/octet-stream" sparkle:edSignature="FMJRIpdjSJmLmj0pigOpkWbJFu30LHgDpEFgqbr2C9dHgBW9TqHLInPHTvez5Oi1LfObZI1FmJSR0wkbDc/0Cg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.162/Wax-0.8.162.zip" length="19567773" type="application/octet-stream" sparkle:edSignature="wrwP4bVMu8I6D1oOe4hmhcEA8oMKMVLpN9Y8d86Ff5b+1Yc15df7Te3+dYceyuZkQBluJ9+mjhrYvjQJt4utBA=="/>
         </item>
     </channel>
 </rss>
