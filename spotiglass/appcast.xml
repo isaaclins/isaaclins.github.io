@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.163</title>
-            <pubDate>Thu, 03 Dec 2026 09:20:06 +0100</pubDate>
-            <sparkle:version>174</sparkle:version>
-            <sparkle:shortVersionString>0.8.163</sparkle:shortVersionString>
+            <title>0.8.164</title>
+            <pubDate>Thu, 03 Dec 2026 09:41:33 +0100</pubDate>
+            <sparkle:version>175</sparkle:version>
+            <sparkle:shortVersionString>0.8.164</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.163
+            <description sparkle:format="plain-text"><![CDATA[0.8.164
+• Artist pages with many saved songs open a little faster.
+
+0.8.163
 • Right-clicking a big selection in a long playlist now offers Add to Liked Songs right away.
 
 0.8.162
@@ -467,7 +470,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.163/Wax-0.8.163.zip" length="19575139" type="application/octet-stream" sparkle:edSignature="FnQTR2EBfCa8hwtlcYKBku630HWeVzTvfPPnIyaU6gw0cSuxDJWbxA2Esy0Ub9Zft3fqPC1ahEpl0cuJ6jxFCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.164/Wax-0.8.164.zip" length="19582513" type="application/octet-stream" sparkle:edSignature="Z0pmW2ft8wK5b1jgBFKY5c6FcPran2cZfW8ZN8d89QOE6BSuJRwfWS/6GAYixYZ38omJ20pIYmQuPKCCxzCoAg=="/>
         </item>
     </channel>
 </rss>
