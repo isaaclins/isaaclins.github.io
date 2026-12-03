@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.151</title>
-            <pubDate>Thu, 03 Dec 2026 00:59:53 +0100</pubDate>
-            <sparkle:version>162</sparkle:version>
-            <sparkle:shortVersionString>0.8.151</sparkle:shortVersionString>
+            <title>0.8.152</title>
+            <pubDate>Thu, 03 Dec 2026 01:47:56 +0100</pubDate>
+            <sparkle:version>163</sparkle:version>
+            <sparkle:shortVersionString>0.8.152</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.151
+            <description sparkle:format="plain-text"><![CDATA[0.8.152
+• Song menu actions on a big selection now cover every selected song, not only the ones on screen.
+
+0.8.151
 • Shift-clicking an artist name in a song list opens the artist again instead of selecting songs.
 • Clicking an artist name or a song's play button no longer changes where a shift-click selection begins.
 
@@ -428,7 +431,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.151/Wax-0.8.151.zip" length="19443046" type="application/octet-stream" sparkle:edSignature="pj9F507qBdsL/UIz+KuL2fbyA5wP9tJdMqd9E6G2VwpTy+uAm9rdmPn+tm4K4tcxOEDh1GSJUCRVk2dodZurCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.152/Wax-0.8.152.zip" length="19443267" type="application/octet-stream" sparkle:edSignature="AnE4ktUNZwI5m34ZygA1xUm7ARtqucVDtDU5M+MlljgA/itdaubbuoNfatqalxMvl95g/Nr7wKQH0it/pfOSAw=="/>
         </item>
     </channel>
 </rss>
