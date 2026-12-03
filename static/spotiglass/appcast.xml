@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.172</title>
-            <pubDate>Thu, 03 Dec 2026 14:44:03 +0100</pubDate>
-            <sparkle:version>183</sparkle:version>
-            <sparkle:shortVersionString>0.8.172</sparkle:shortVersionString>
+            <title>0.8.173</title>
+            <pubDate>Thu, 03 Dec 2026 15:04:51 +0100</pubDate>
+            <sparkle:version>184</sparkle:version>
+            <sparkle:shortVersionString>0.8.173</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.172
+            <description sparkle:format="plain-text"><![CDATA[0.8.173
+• Apple Music albums that start with missing songs keep their order, and the song that is playing keeps going when Autoplay adds songs at the same time.
+
+0.8.172
 • The command palette now keeps keyboard focus where it belongs.
 
 0.8.171
@@ -496,7 +499,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.172/Wax-0.8.172.zip" length="19777938" type="application/octet-stream" sparkle:edSignature="is5PfXgCFMLXFHngr7SmGHFpWmpIqAZbSy20SkmAyefF83F7a+N5b4gujpAMohDr8hRkKnun3khXD0oWUS5LCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.173/Wax-0.8.173.zip" length="19783076" type="application/octet-stream" sparkle:edSignature="FF8JCHNBXHOChoTGCM/lWJ9qAyqknZCO8F9p7GRPin2w5nfKl/sDliQRqLim3bs+G7iLCKXPFDPGNK4DBKhMBw=="/>
         </item>
     </channel>
 </rss>
