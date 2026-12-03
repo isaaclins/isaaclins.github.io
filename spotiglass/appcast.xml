@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.158</title>
-            <pubDate>Thu, 03 Dec 2026 07:48:48 +0100</pubDate>
-            <sparkle:version>169</sparkle:version>
-            <sparkle:shortVersionString>0.8.158</sparkle:shortVersionString>
+            <title>0.8.159</title>
+            <pubDate>Thu, 03 Dec 2026 08:23:56 +0100</pubDate>
+            <sparkle:version>170</sparkle:version>
+            <sparkle:shortVersionString>0.8.159</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.158
+            <description sparkle:format="plain-text"><![CDATA[0.8.159
+• The log file no longer keeps your sign-in tokens, even when an error message contains them.
+
+0.8.158
 • Albums you save in Apple Music show their songs in Liked Songs even when the first lookup fails.
 • Creating two playlists with the same name in a row no longer makes the second one disappear from the list.
 
@@ -451,7 +454,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.158/Wax-0.8.158.zip" length="19541578" type="application/octet-stream" sparkle:edSignature="sZ9LZphN67AWwaC7JvMrCRJ6F1F/j+p/OejjaFZZJUzTQavKQYIaziiQ5yqg4rb/zkjYdtYSryYPBGBcx4ksDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.159/Wax-0.8.159.zip" length="19542016" type="application/octet-stream" sparkle:edSignature="HTPE7AU2LVK7Kyiq6P6Is91hFdwUYfGnAorjwidAFXJZmJFx4AL8Bf4iwrIL9o9Jk05uU51slSlnfIoQ3jQqDg=="/>
         </item>
     </channel>
 </rss>
