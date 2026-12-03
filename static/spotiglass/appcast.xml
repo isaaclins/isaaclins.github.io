@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.155</title>
-            <pubDate>Thu, 03 Dec 2026 06:33:23 +0100</pubDate>
-            <sparkle:version>166</sparkle:version>
-            <sparkle:shortVersionString>0.8.155</sparkle:shortVersionString>
+            <title>0.8.156</title>
+            <pubDate>Thu, 03 Dec 2026 06:39:58 +0100</pubDate>
+            <sparkle:version>167</sparkle:version>
+            <sparkle:shortVersionString>0.8.156</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.155
+            <description sparkle:format="plain-text"><![CDATA[0.8.156
+• Songs you add to the queue now stay next, ahead of the rest of the album when you start an Apple Music album.
+• Songs you add while an Apple Music album is retrying to start keep their place in the queue.
+
+0.8.155
 • Resuming a song without lyrics no longer asks the lyrics service again.
 
 0.8.154
@@ -440,7 +444,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.155/Wax-0.8.155.zip" length="19475295" type="application/octet-stream" sparkle:edSignature="4Mi7AeyzzSdyKJHjVvsjcWLp3I/eNMB6dFKvZj36z5QVcGWygyg3ZpRInnspXRg8UND3iFCkINGN8xxLjFENAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.156/Wax-0.8.156.zip" length="19493495" type="application/octet-stream" sparkle:edSignature="BeNO+BctLdD8z02PMkkrnbUv4FHeFPoRkLjW+keFpu6FOJdn0XFlTrFWVAF/M4JcKaEoMvTpxmfPR/h29Yv6Ag=="/>
         </item>
     </channel>
 </rss>
