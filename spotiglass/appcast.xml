@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.174</title>
-            <pubDate>Thu, 03 Dec 2026 15:34:14 +0100</pubDate>
-            <sparkle:version>185</sparkle:version>
-            <sparkle:shortVersionString>0.8.174</sparkle:shortVersionString>
+            <title>0.8.175</title>
+            <pubDate>Thu, 03 Dec 2026 16:48:46 +0100</pubDate>
+            <sparkle:version>186</sparkle:version>
+            <sparkle:shortVersionString>0.8.175</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.174
+            <description sparkle:format="plain-text"><![CDATA[0.8.175
+• The first menu bar shortcut after launch, such as ⌥⌘E, now responds right away.
+
+0.8.174
 • After turning on Sync Library, the sidebar and Liked Songs fill in right away instead of saying it's off.
 
 0.8.173
@@ -502,7 +505,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.174/Wax-0.8.174.zip" length="19783748" type="application/octet-stream" sparkle:edSignature="RAgP/SNPAeFofo2i342AOJjvMI4bjS7XXn6i9K+mVCwk/Tu1AfIGIXJSeu8UVKlm8oLPicQ42k2WdA7E8xAPAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.175/Wax-0.8.175.zip" length="19809099" type="application/octet-stream" sparkle:edSignature="TjHH6duZJ+I/dgzNrI9G7NNGTSn1VzfUYCFnaTN7kxqKtALBplYOjlsIWYFSCGvNZaOsPQATMUF2o++Yt95HBA=="/>
         </item>
     </channel>
 </rss>
