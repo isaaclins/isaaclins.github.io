@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.180</title>
-            <pubDate>Mon, 07 Dec 2026 22:21:00 +0100</pubDate>
-            <sparkle:version>191</sparkle:version>
-            <sparkle:shortVersionString>0.8.180</sparkle:shortVersionString>
+            <title>0.8.181</title>
+            <pubDate>Mon, 07 Dec 2026 23:22:14 +0100</pubDate>
+            <sparkle:version>192</sparkle:version>
+            <sparkle:shortVersionString>0.8.181</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.180
+            <description sparkle:format="plain-text"><![CDATA[0.8.181
+• Autoplay no longer adds a song before a copy you queued from another app or another edition of it.
+
+0.8.180
 • The lyrics fade plays smoothly now, without skipping a step.
 
 0.8.179
@@ -520,7 +523,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.180/Wax-0.8.180.zip" length="19854079" type="application/octet-stream" sparkle:edSignature="JJ4zqavwMYz3xucirp8LDBJWacUXx5DT6E14FT76MWJtsc/M/Mtx+BMpyhwJM8ddjaPURIRSvExaXbMA31wMCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.181/Wax-0.8.181.zip" length="19868413" type="application/octet-stream" sparkle:edSignature="a9eIMaFck9JUdlpPGIswivKnlvKUSLkjEweYmCySxH7DNlzjCo3Y8e7zW9geW6xZcELDYKDXtyWP1Xg/W4efDA=="/>
         </item>
     </channel>
 </rss>
