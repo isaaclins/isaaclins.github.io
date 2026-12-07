@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.177</title>
-            <pubDate>Mon, 07 Dec 2026 19:58:51 +0100</pubDate>
-            <sparkle:version>188</sparkle:version>
-            <sparkle:shortVersionString>0.8.177</sparkle:shortVersionString>
+            <title>0.8.178</title>
+            <pubDate>Mon, 07 Dec 2026 20:59:46 +0100</pubDate>
+            <sparkle:version>189</sparkle:version>
+            <sparkle:shortVersionString>0.8.178</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.177
+            <description sparkle:format="plain-text"><![CDATA[0.8.178
+• Failed plays and skips are still logged, with your account tokens kept out of the log.
+
+0.8.177
 • After you switch Apple Accounts in Music, Wax no longer shows the old account's playlists, songs or albums.
 
 0.8.176
@@ -511,7 +514,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.177/Wax-0.8.177.zip" length="19837727" type="application/octet-stream" sparkle:edSignature="fNzv5yO4CjgjiNbX8PnK1X9/ZnTosep16HDc9wHKxWTkfQGchK/WxObodA5LFW2ZWiRKfAEAD0UunvHXGZopDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.178/Wax-0.8.178.zip" length="19844690" type="application/octet-stream" sparkle:edSignature="m6qjEPZNUNVjLuTdtZ+kHyPl52+4guE05PdfB/nZum0U6GCztW/LbUugbRMRiCckj8Fq8Br+VEYJFPYPnGYmAg=="/>
         </item>
     </channel>
 </rss>
