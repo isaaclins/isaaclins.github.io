@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.178</title>
-            <pubDate>Mon, 07 Dec 2026 20:59:46 +0100</pubDate>
-            <sparkle:version>189</sparkle:version>
-            <sparkle:shortVersionString>0.8.178</sparkle:shortVersionString>
+            <title>0.8.179</title>
+            <pubDate>Mon, 07 Dec 2026 21:26:36 +0100</pubDate>
+            <sparkle:version>190</sparkle:version>
+            <sparkle:shortVersionString>0.8.179</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.178
+            <description sparkle:format="plain-text"><![CDATA[0.8.179
+• A song you added just before signing out no longer leaks into your next session's queue.
+
+0.8.178
 • Failed plays and skips are still logged, with your account tokens kept out of the log.
 
 0.8.177
@@ -514,7 +517,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.178/Wax-0.8.178.zip" length="19844690" type="application/octet-stream" sparkle:edSignature="m6qjEPZNUNVjLuTdtZ+kHyPl52+4guE05PdfB/nZum0U6GCztW/LbUugbRMRiCckj8Fq8Br+VEYJFPYPnGYmAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.179/Wax-0.8.179.zip" length="19854074" type="application/octet-stream" sparkle:edSignature="K+8hLbSFoTUCip3sShcXdYqhQ/MQ+1Og53eBg6cI+1tAXYn67LpXYWEE8xHB5/qzfS+p28hjZV4dZZ4Yi0a8BA=="/>
         </item>
     </channel>
 </rss>
