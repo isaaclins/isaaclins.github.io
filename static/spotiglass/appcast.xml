@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.176</title>
-            <pubDate>Mon, 07 Dec 2026 18:59:29 +0100</pubDate>
-            <sparkle:version>187</sparkle:version>
-            <sparkle:shortVersionString>0.8.176</sparkle:shortVersionString>
+            <title>0.8.177</title>
+            <pubDate>Mon, 07 Dec 2026 19:58:51 +0100</pubDate>
+            <sparkle:version>188</sparkle:version>
+            <sparkle:shortVersionString>0.8.177</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.176
+            <description sparkle:format="plain-text"><![CDATA[0.8.177
+• After you switch Apple Accounts in Music, Wax no longer shows the old account's playlists, songs or albums.
+
+0.8.176
 • Turning off Sync Library in Music now clears your playlists and Liked Songs in Wax when you come back to it.
 
 0.8.175
@@ -508,7 +511,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.176/Wax-0.8.176.zip" length="19822081" type="application/octet-stream" sparkle:edSignature="t/DURXjArUBpn5MUb6CHl0BnCOD0562aqhIqOT8/f8j5jJafmTuU1/nfixzFXAHvr9P1/cuDHrNqgxL4BgcQAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.177/Wax-0.8.177.zip" length="19837727" type="application/octet-stream" sparkle:edSignature="fNzv5yO4CjgjiNbX8PnK1X9/ZnTosep16HDc9wHKxWTkfQGchK/WxObodA5LFW2ZWiRKfAEAD0UunvHXGZopDA=="/>
         </item>
     </channel>
 </rss>
