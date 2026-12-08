@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.191</title>
-            <pubDate>Tue, 08 Dec 2026 08:44:47 +0100</pubDate>
-            <sparkle:version>202</sparkle:version>
-            <sparkle:shortVersionString>0.8.191</sparkle:shortVersionString>
+            <title>0.8.192</title>
+            <pubDate>Tue, 08 Dec 2026 09:12:34 +0100</pubDate>
+            <sparkle:version>203</sparkle:version>
+            <sparkle:shortVersionString>0.8.192</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.191
+            <description sparkle:format="plain-text"><![CDATA[0.8.192
+• Autoplay keeps following your phone when Wax is in the background, so it still adds songs when the queue runs out.
+
+0.8.191
 • An open playlist that Music removes when Sync Library is turned off now takes you Home instead of showing its old songs.
 
 0.8.190
@@ -560,7 +563,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.191/Wax-0.8.191.zip" length="20307673" type="application/octet-stream" sparkle:edSignature="LA2OrdB3m3VPSv9KHpm4HBwPBFFkvfN2F14rqZGev90efcBN/jHgHaMhS6PNxXgG6SAbgCQ/m2onllOknaNbDg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.192/Wax-0.8.192.zip" length="20315063" type="application/octet-stream" sparkle:edSignature="U72IFMbNZ0KOSagnFJ55B4GXEGabd0mE2YL3RvcxJIgSmM/CDYURXgccWuDHj+pWW5dw87Cv9nC7JAZVotB5Aw=="/>
         </item>
     </channel>
 </rss>
