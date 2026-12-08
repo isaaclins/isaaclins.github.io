@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.196</title>
-            <pubDate>Tue, 08 Dec 2026 12:01:20 +0100</pubDate>
-            <sparkle:version>207</sparkle:version>
-            <sparkle:shortVersionString>0.8.196</sparkle:shortVersionString>
+            <title>0.8.197</title>
+            <pubDate>Tue, 08 Dec 2026 12:37:59 +0100</pubDate>
+            <sparkle:version>208</sparkle:version>
+            <sparkle:shortVersionString>0.8.197</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.196
+            <description sparkle:format="plain-text"><![CDATA[0.8.197
+• Spotiglass stays signed in to Spotify when you cancel a reconnect while a token refresh is running.
+
+0.8.196
 • Autoplay keeps adding songs after your last song when a repeat starts again on a phone that Wax only reads, even when reads have slowed down.
 
 0.8.195
@@ -577,7 +580,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.196/Wax-0.8.196.zip" length="20376673" type="application/octet-stream" sparkle:edSignature="+PVCyx/cIvc/BtKVKte6CWM0vIyn5siZ9ossX+Bt6nyxADIVy7ZjiSe7zgxp2vazunGSkDbYPOwSEHTlZTElAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.197/Wax-0.8.197.zip" length="20378116" type="application/octet-stream" sparkle:edSignature="3tKcjCMdHySRbwtg/3SKbGobk832zenLcXEWuGIH6LZ2mLK45Uls6e14ZcQRilE2DBtBINP89WbEzYvIayBNCw=="/>
         </item>
     </channel>
 </rss>
