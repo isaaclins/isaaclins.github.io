@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.182</title>
-            <pubDate>Tue, 08 Dec 2026 01:56:54 +0100</pubDate>
-            <sparkle:version>193</sparkle:version>
-            <sparkle:shortVersionString>0.8.182</sparkle:shortVersionString>
+            <title>0.8.183</title>
+            <pubDate>Tue, 08 Dec 2026 02:20:16 +0100</pubDate>
+            <sparkle:version>194</sparkle:version>
+            <sparkle:shortVersionString>0.8.183</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.182
+            <description sparkle:format="plain-text"><![CDATA[0.8.183
+• The Lyrics title is easy to read in the light appearance.
+
+0.8.182
 • A heart in the player bar likes the song that is playing.
 • The main window is translucent glass that picks up your wallpaper, and the toolbar blends into the top edge of every page.
 • Sidebar rows have glossy icon tiles, and Search shows its ⌘K shortcut.
@@ -530,7 +533,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.182/Wax-0.8.182.zip" length="20010294" type="application/octet-stream" sparkle:edSignature="NRLICo/cm5DxOl3Iwo4jvrMbA5IkbQLUxfH0V6ojjW8ptPAco/XX0l44/EiO4S0RkWSa0+c606Z3x3GpeMwBAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.183/Wax-0.8.183.zip" length="20011605" type="application/octet-stream" sparkle:edSignature="EKvETkRJJhusyfXQRWFN4zZjgx+ZRxQOMH1A8Na4pbeTmnepv1D2KjXsKyUoqACQpsLrYNBPS34+CInvjuYoBg=="/>
         </item>
     </channel>
 </rss>
