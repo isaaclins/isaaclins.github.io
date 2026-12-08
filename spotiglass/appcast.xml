@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.187</title>
-            <pubDate>Tue, 08 Dec 2026 07:03:18 +0100</pubDate>
-            <sparkle:version>198</sparkle:version>
-            <sparkle:shortVersionString>0.8.187</sparkle:shortVersionString>
+            <title>0.8.188</title>
+            <pubDate>Tue, 08 Dec 2026 07:11:24 +0100</pubDate>
+            <sparkle:version>199</sparkle:version>
+            <sparkle:shortVersionString>0.8.188</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.187
+            <description sparkle:format="plain-text"><![CDATA[0.8.188
+• Esc closes the command palette quickly, even when the Mac is busy.
+
+0.8.187
 • Log files you attach to bug reports no longer contain sign-in tokens.
 • Spotify cookies no longer appear in the log file or in copied error details.
 
@@ -548,7 +551,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.187/Wax-0.8.187.zip" length="20247851" type="application/octet-stream" sparkle:edSignature="aTQzDlqdaRmlENFoDnQEjqj7S9z/zCcFaEwFAj2gEOrMGvg4gbc5O/akAH5976hctNR1YCwManq96G0yUqSrDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.188/Wax-0.8.188.zip" length="20261397" type="application/octet-stream" sparkle:edSignature="F5mZhFD9FdGoVJAPFFgVdLAjCWP7R0k3/iL7ko6tf7SmJtQXz66ZFZ0c9kZuMPy+v4je8XBG/909G6zmFny5Aw=="/>
         </item>
     </channel>
 </rss>
