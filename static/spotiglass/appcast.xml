@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.197</title>
-            <pubDate>Tue, 08 Dec 2026 12:37:59 +0100</pubDate>
-            <sparkle:version>208</sparkle:version>
-            <sparkle:shortVersionString>0.8.197</sparkle:shortVersionString>
+            <title>0.8.198</title>
+            <pubDate>Tue, 08 Dec 2026 13:01:22 +0100</pubDate>
+            <sparkle:version>209</sparkle:version>
+            <sparkle:shortVersionString>0.8.198</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.197
+            <description sparkle:format="plain-text"><![CDATA[0.8.198
+• Lyrics fade in and out smoothly when you open them with ⌥⌘L.
+
+0.8.197
 • Spotiglass stays signed in to Spotify when you cancel a reconnect while a token refresh is running.
 
 0.8.196
@@ -580,7 +583,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.197/Wax-0.8.197.zip" length="20378116" type="application/octet-stream" sparkle:edSignature="3tKcjCMdHySRbwtg/3SKbGobk832zenLcXEWuGIH6LZ2mLK45Uls6e14ZcQRilE2DBtBINP89WbEzYvIayBNCw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.198/Wax-0.8.198.zip" length="20378063" type="application/octet-stream" sparkle:edSignature="fKeHgcTzLOu/Kwo6uF/bfLhmtAaGHar3MjDvqyHsBA3Ten+xrg7L/zGN4Ngmw91Y8jd8JpdL6Hkaf56i2Y+pAA=="/>
         </item>
     </channel>
 </rss>
