@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.205</title>
-            <pubDate>Tue, 08 Dec 2026 22:01:23 +0100</pubDate>
-            <sparkle:version>216</sparkle:version>
-            <sparkle:shortVersionString>0.8.205</sparkle:shortVersionString>
+            <title>0.8.206</title>
+            <pubDate>Tue, 08 Dec 2026 22:25:51 +0100</pubDate>
+            <sparkle:version>217</sparkle:version>
+            <sparkle:shortVersionString>0.8.206</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.205
+            <description sparkle:format="plain-text"><![CDATA[0.8.206
+• The pop-out player now comes in slim, medium and with-lyrics sizes, switched with a two-finger swipe or the right-click menu.
+• The pop-out player is now clear glass in light mode and tinted glass in dark mode, and ⌘W or Close in the menu closes it.
+
+0.8.205
 • Clicking a playlist in the sidebar, ⌘F and Back now show the new page sooner.
 • Pressing Return on a command palette result opens the page faster.
 
@@ -606,7 +610,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.205/Wax-0.8.205.zip" length="20422952" type="application/octet-stream" sparkle:edSignature="I+Vc7Sjae/Qm6ICOl7Z8EeaMQyrUR3jDrguq192Ye49JCn0igkVLBhVL2Syyq8ZiDHR/iikys9RPh1w8wBWKBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.206/Wax-0.8.206.zip" length="20548503" type="application/octet-stream" sparkle:edSignature="hW+JATiFulw4zuzlyUIhCytXdetKu+trSlTLnJeVHIh1cRevnGEVBWN/YHId/KuFISFUotb+0ratDS8vhD+QDw=="/>
         </item>
     </channel>
 </rss>
