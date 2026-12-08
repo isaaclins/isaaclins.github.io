@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.186</title>
-            <pubDate>Tue, 08 Dec 2026 06:59:09 +0100</pubDate>
-            <sparkle:version>197</sparkle:version>
-            <sparkle:shortVersionString>0.8.186</sparkle:shortVersionString>
+            <title>0.8.187</title>
+            <pubDate>Tue, 08 Dec 2026 07:03:18 +0100</pubDate>
+            <sparkle:version>198</sparkle:version>
+            <sparkle:shortVersionString>0.8.187</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.186
+            <description sparkle:format="plain-text"><![CDATA[0.8.187
+• Log files you attach to bug reports no longer contain sign-in tokens.
+• Spotify cookies no longer appear in the log file or in copied error details.
+
+0.8.186
 • The player bar has a single heart beside Next, and the pop-out keeps its own.
 • A heart beside the playing song in the player bar and the pop-out likes or unlikes it, and every open window shows the change.
 • Keep on top is in the pop-out's right-click menu now, not a pin in the corner.
@@ -544,7 +548,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.186/Wax-0.8.186.zip" length="20181767" type="application/octet-stream" sparkle:edSignature="faUufbiv3FfDApHhARfRkkv7I5sAeO07qkjcDGLoJ5hiDlz72G/ydpzr1o5AwMoLiT06rJi67OcQbDGDlI0VAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.187/Wax-0.8.187.zip" length="20247851" type="application/octet-stream" sparkle:edSignature="aTQzDlqdaRmlENFoDnQEjqj7S9z/zCcFaEwFAj2gEOrMGvg4gbc5O/akAH5976hctNR1YCwManq96G0yUqSrDw=="/>
         </item>
     </channel>
 </rss>
