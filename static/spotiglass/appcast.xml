@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.195</title>
-            <pubDate>Tue, 08 Dec 2026 11:51:36 +0100</pubDate>
-            <sparkle:version>206</sparkle:version>
-            <sparkle:shortVersionString>0.8.195</sparkle:shortVersionString>
+            <title>0.8.196</title>
+            <pubDate>Tue, 08 Dec 2026 12:01:20 +0100</pubDate>
+            <sparkle:version>207</sparkle:version>
+            <sparkle:shortVersionString>0.8.196</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.195
+            <description sparkle:format="plain-text"><![CDATA[0.8.196
+• Autoplay keeps adding songs after your last song when a repeat starts again on a phone that Wax only reads, even when reads have slowed down.
+
+0.8.195
 • Liking or unliking a song from its menu and the heart beside the playing song no longer fight each other; the last one you did wins everywhere.
 • On Apple Music, liking a song from a menu and from the heart stays in sync even when the song was opened from Search or Home and from your library.
 • The heart beside the playing song fills or empties right away when you add or remove the song from Liked Songs in its menu.
@@ -574,7 +577,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.195/Wax-0.8.195.zip" length="20362510" type="application/octet-stream" sparkle:edSignature="RkfjcqNOUusXLJs+JrPzdeUJVM9p5n/rOY/1vA5GNdyymdR93oqD7appG9Ktgvlv3cRXupDSN3XzgZju0/mXBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.196/Wax-0.8.196.zip" length="20376673" type="application/octet-stream" sparkle:edSignature="+PVCyx/cIvc/BtKVKte6CWM0vIyn5siZ9ossX+Bt6nyxADIVy7ZjiSe7zgxp2vazunGSkDbYPOwSEHTlZTElAA=="/>
         </item>
     </channel>
 </rss>
