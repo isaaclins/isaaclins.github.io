@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.202</title>
-            <pubDate>Tue, 08 Dec 2026 16:30:23 +0100</pubDate>
-            <sparkle:version>213</sparkle:version>
-            <sparkle:shortVersionString>0.8.202</sparkle:shortVersionString>
+            <title>0.8.203</title>
+            <pubDate>Tue, 08 Dec 2026 18:46:01 +0100</pubDate>
+            <sparkle:version>214</sparkle:version>
+            <sparkle:shortVersionString>0.8.203</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.202
+            <description sparkle:format="plain-text"><![CDATA[0.8.203
+• A pinned library playlist that is off this Mac is marked Not on this Mac as soon as Wax opens, instead of opening an error page.
+
+0.8.202
 • Pinned playlists that Music removed with Sync Library show Not on this Mac instead of an error page.
 
 0.8.201
@@ -596,7 +599,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.202/Wax-0.8.202.zip" length="20380770" type="application/octet-stream" sparkle:edSignature="6qMOD7f3+vIGCWFI2fFaVKZwZDhoofj4exBroY12M8U8rQV+zR3LSQ5JYSLusMUGRxEDUYosxNMva37sKnmpAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.203/Wax-0.8.203.zip" length="20411829" type="application/octet-stream" sparkle:edSignature="3Kze/uRIqtBZ/BZIzBZnBP+uIfX0AXqJHU0i+bAh9T4wTnLYvFjYaP2q9DnHg17EEJAe79ZaYV5IqZXFlUotAA=="/>
         </item>
     </channel>
 </rss>
