@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.201</title>
-            <pubDate>Tue, 08 Dec 2026 15:59:34 +0100</pubDate>
-            <sparkle:version>212</sparkle:version>
-            <sparkle:shortVersionString>0.8.201</sparkle:shortVersionString>
+            <title>0.8.202</title>
+            <pubDate>Tue, 08 Dec 2026 16:30:23 +0100</pubDate>
+            <sparkle:version>213</sparkle:version>
+            <sparkle:shortVersionString>0.8.202</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.201
+            <description sparkle:format="plain-text"><![CDATA[0.8.202
+• Pinned playlists that Music removed with Sync Library show Not on this Mac instead of an error page.
+
+0.8.201
 • Quick clicks on the player bar heart all go through, and a failed like shows its note right at the heart.
 • Liking a song from the player bar no longer pops up a toast, just like the heart in the pop-out.
 
@@ -593,7 +596,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.201/Wax-0.8.201.zip" length="20375918" type="application/octet-stream" sparkle:edSignature="sHW/f26wVZelnqb8CXdR2Iq1ELYoTBAiBbnmJnR+Uj5zDbaBEP+XJ/3jMHJNlqQvn1LhlOo9gntXI+zty3UkCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.202/Wax-0.8.202.zip" length="20380770" type="application/octet-stream" sparkle:edSignature="6qMOD7f3+vIGCWFI2fFaVKZwZDhoofj4exBroY12M8U8rQV+zR3LSQ5JYSLusMUGRxEDUYosxNMva37sKnmpAw=="/>
         </item>
     </channel>
 </rss>
