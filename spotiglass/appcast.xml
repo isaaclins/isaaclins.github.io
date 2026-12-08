@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.194</title>
-            <pubDate>Tue, 08 Dec 2026 11:43:20 +0100</pubDate>
-            <sparkle:version>205</sparkle:version>
-            <sparkle:shortVersionString>0.8.194</sparkle:shortVersionString>
+            <title>0.8.195</title>
+            <pubDate>Tue, 08 Dec 2026 11:51:36 +0100</pubDate>
+            <sparkle:version>206</sparkle:version>
+            <sparkle:shortVersionString>0.8.195</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.194
+            <description sparkle:format="plain-text"><![CDATA[0.8.195
+• Liking or unliking a song from its menu and the heart beside the playing song no longer fight each other; the last one you did wins everywhere.
+• On Apple Music, liking a song from a menu and from the heart stays in sync even when the song was opened from Search or Home and from your library.
+• The heart beside the playing song fills or empties right away when you add or remove the song from Liked Songs in its menu.
+
+0.8.194
 • Loading all your songs no longer keeps the menu bar busy.
 
 0.8.193
@@ -569,7 +574,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.194/Wax-0.8.194.zip" length="20318648" type="application/octet-stream" sparkle:edSignature="Ca5WMV8yuHne/7YN1yzvXelJrryvxoznU5+1U2AgWsw6E0sFczlJKzwTo4hz8IKopudyiCkWjm6XUTZjZrTxAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.195/Wax-0.8.195.zip" length="20362510" type="application/octet-stream" sparkle:edSignature="RkfjcqNOUusXLJs+JrPzdeUJVM9p5n/rOY/1vA5GNdyymdR93oqD7appG9Ktgvlv3cRXupDSN3XzgZju0/mXBw=="/>
         </item>
     </channel>
 </rss>
