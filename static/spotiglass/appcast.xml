@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.185</title>
-            <pubDate>Tue, 08 Dec 2026 03:17:47 +0100</pubDate>
-            <sparkle:version>196</sparkle:version>
-            <sparkle:shortVersionString>0.8.185</sparkle:shortVersionString>
+            <title>0.8.186</title>
+            <pubDate>Tue, 08 Dec 2026 06:59:09 +0100</pubDate>
+            <sparkle:version>197</sparkle:version>
+            <sparkle:shortVersionString>0.8.186</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.185
+            <description sparkle:format="plain-text"><![CDATA[0.8.186
+• The player bar has a single heart beside Next, and the pop-out keeps its own.
+• A heart beside the playing song in the player bar and the pop-out likes or unlikes it, and every open window shows the change.
+• Keep on top is in the pop-out's right-click menu now, not a pin in the corner.
+
+0.8.185
 • With shuffle on, the songs you queued stay in order right after the current song, even when Autoplay adds songs at the same time.
 
 0.8.184
@@ -539,7 +544,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.185/Wax-0.8.185.zip" length="20014644" type="application/octet-stream" sparkle:edSignature="uTQMmmfqHcZKmlXu86WaIPV9gt4i++CJLZZ2sdFbzSSraV8LLV9iYEV27q9z2d37qJFN2OUUToPwg4P7aS80DA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.186/Wax-0.8.186.zip" length="20181767" type="application/octet-stream" sparkle:edSignature="faUufbiv3FfDApHhARfRkkv7I5sAeO07qkjcDGLoJ5hiDlz72G/ydpzr1o5AwMoLiT06rJi67OcQbDGDlI0VAg=="/>
         </item>
     </channel>
 </rss>
