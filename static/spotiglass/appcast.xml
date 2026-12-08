@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.204</title>
-            <pubDate>Tue, 08 Dec 2026 19:36:24 +0100</pubDate>
-            <sparkle:version>215</sparkle:version>
-            <sparkle:shortVersionString>0.8.204</sparkle:shortVersionString>
+            <title>0.8.205</title>
+            <pubDate>Tue, 08 Dec 2026 22:01:23 +0100</pubDate>
+            <sparkle:version>216</sparkle:version>
+            <sparkle:shortVersionString>0.8.205</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.204
+            <description sparkle:format="plain-text"><![CDATA[0.8.205
+• Clicking a playlist in the sidebar, ⌘F and Back now show the new page sooner.
+• Pressing Return on a command palette result opens the page faster.
+
+0.8.204
 • Starting a song on Apple Music goes straight from the spinner to Pause, with no Play in between.
 
 0.8.203
@@ -602,7 +606,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.204/Wax-0.8.204.zip" length="20415099" type="application/octet-stream" sparkle:edSignature="F+YNtsV+mdawRqp0xkU01A1mR577Hx1FvS1xIDFNSVaDTl/r1THxSunHNqHBCO+4DML2JqpLhVPwq8fb5i1vBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.205/Wax-0.8.205.zip" length="20422952" type="application/octet-stream" sparkle:edSignature="I+Vc7Sjae/Qm6ICOl7Z8EeaMQyrUR3jDrguq192Ye49JCn0igkVLBhVL2Syyq8ZiDHR/iikys9RPh1w8wBWKBQ=="/>
         </item>
     </channel>
 </rss>
