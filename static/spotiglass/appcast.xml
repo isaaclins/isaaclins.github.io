@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.188</title>
-            <pubDate>Tue, 08 Dec 2026 07:11:24 +0100</pubDate>
-            <sparkle:version>199</sparkle:version>
-            <sparkle:shortVersionString>0.8.188</sparkle:shortVersionString>
+            <title>0.8.189</title>
+            <pubDate>Tue, 08 Dec 2026 08:02:50 +0100</pubDate>
+            <sparkle:version>200</sparkle:version>
+            <sparkle:shortVersionString>0.8.189</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.188
+            <description sparkle:format="plain-text"><![CDATA[0.8.189
+• Pin (⌥⌘P) and Add to Queue (⌥⌘E) respond right away after you select a song.
+
+0.8.188
 • Esc closes the command palette quickly, even when the Mac is busy.
 
 0.8.187
@@ -551,7 +554,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.188/Wax-0.8.188.zip" length="20261397" type="application/octet-stream" sparkle:edSignature="F5mZhFD9FdGoVJAPFFgVdLAjCWP7R0k3/iL7ko6tf7SmJtQXz66ZFZ0c9kZuMPy+v4je8XBG/909G6zmFny5Aw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.189/Wax-0.8.189.zip" length="20281426" type="application/octet-stream" sparkle:edSignature="9mif7ovsBPpsaAnv6wG1yrWgd3rH8DjhIxReMwegHEzm8/7MZWT+P5hDQ9m4g+4jJ3Ksx0zWTZQDn++BWfXBCQ=="/>
         </item>
     </channel>
 </rss>
