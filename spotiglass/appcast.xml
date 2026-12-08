@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.203</title>
-            <pubDate>Tue, 08 Dec 2026 18:46:01 +0100</pubDate>
-            <sparkle:version>214</sparkle:version>
-            <sparkle:shortVersionString>0.8.203</sparkle:shortVersionString>
+            <title>0.8.204</title>
+            <pubDate>Tue, 08 Dec 2026 19:36:24 +0100</pubDate>
+            <sparkle:version>215</sparkle:version>
+            <sparkle:shortVersionString>0.8.204</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.203
+            <description sparkle:format="plain-text"><![CDATA[0.8.204
+• Starting a song on Apple Music goes straight from the spinner to Pause, with no Play in between.
+
+0.8.203
 • A pinned library playlist that is off this Mac is marked Not on this Mac as soon as Wax opens, instead of opening an error page.
 
 0.8.202
@@ -599,7 +602,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.203/Wax-0.8.203.zip" length="20411829" type="application/octet-stream" sparkle:edSignature="3Kze/uRIqtBZ/BZIzBZnBP+uIfX0AXqJHU0i+bAh9T4wTnLYvFjYaP2q9DnHg17EEJAe79ZaYV5IqZXFlUotAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.204/Wax-0.8.204.zip" length="20415099" type="application/octet-stream" sparkle:edSignature="F+YNtsV+mdawRqp0xkU01A1mR577Hx1FvS1xIDFNSVaDTl/r1THxSunHNqHBCO+4DML2JqpLhVPwq8fb5i1vBA=="/>
         </item>
     </channel>
 </rss>
