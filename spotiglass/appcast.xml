@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.183</title>
-            <pubDate>Tue, 08 Dec 2026 02:20:16 +0100</pubDate>
-            <sparkle:version>194</sparkle:version>
-            <sparkle:shortVersionString>0.8.183</sparkle:shortVersionString>
+            <title>0.8.184</title>
+            <pubDate>Tue, 08 Dec 2026 02:33:32 +0100</pubDate>
+            <sparkle:version>195</sparkle:version>
+            <sparkle:shortVersionString>0.8.184</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.183
+            <description sparkle:format="plain-text"><![CDATA[0.8.184
+• Spotify sign-in no longer gets lost when you cancel Reconnect during a token refresh.
+
+0.8.183
 • The Lyrics title is easy to read in the light appearance.
 
 0.8.182
@@ -533,7 +536,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.183/Wax-0.8.183.zip" length="20011605" type="application/octet-stream" sparkle:edSignature="EKvETkRJJhusyfXQRWFN4zZjgx+ZRxQOMH1A8Na4pbeTmnepv1D2KjXsKyUoqACQpsLrYNBPS34+CInvjuYoBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.184/Wax-0.8.184.zip" length="20011682" type="application/octet-stream" sparkle:edSignature="RvXQT6wlsPw2PqLyNPgIA0yz6b8cBU+f0iYe/Fda6MsJqxaEGj+yeUkP0h7ueYP0M9O9q+Qnf74j/5qp1ILFCQ=="/>
         </item>
     </channel>
 </rss>
