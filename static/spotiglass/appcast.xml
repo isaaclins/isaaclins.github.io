@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.189</title>
-            <pubDate>Tue, 08 Dec 2026 08:02:50 +0100</pubDate>
-            <sparkle:version>200</sparkle:version>
-            <sparkle:shortVersionString>0.8.189</sparkle:shortVersionString>
+            <title>0.8.190</title>
+            <pubDate>Tue, 08 Dec 2026 08:12:23 +0100</pubDate>
+            <sparkle:version>201</sparkle:version>
+            <sparkle:shortVersionString>0.8.190</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.189
+            <description sparkle:format="plain-text"><![CDATA[0.8.190
+• Albums waiting for their songs after an offline stretch now load in a few batched requests instead of hundreds.
+
+0.8.189
 • Pin (⌥⌘P) and Add to Queue (⌥⌘E) respond right away after you select a song.
 
 0.8.188
@@ -554,7 +557,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.189/Wax-0.8.189.zip" length="20281426" type="application/octet-stream" sparkle:edSignature="9mif7ovsBPpsaAnv6wG1yrWgd3rH8DjhIxReMwegHEzm8/7MZWT+P5hDQ9m4g+4jJ3Ksx0zWTZQDn++BWfXBCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.190/Wax-0.8.190.zip" length="20299861" type="application/octet-stream" sparkle:edSignature="Zesox6ERGHKjL9+QAKsvEI4CtaIWE4bpXcDwAB7to1jLa7jbRFMR5jsliRU/XtNY1GufnhQW4kL8MsAUK+rZAg=="/>
         </item>
     </channel>
 </rss>
