@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.212</title>
-            <pubDate>Wed, 09 Dec 2026 19:46:11 +0100</pubDate>
-            <sparkle:version>223</sparkle:version>
-            <sparkle:shortVersionString>0.8.212</sparkle:shortVersionString>
+            <title>0.8.213</title>
+            <pubDate>Wed, 09 Dec 2026 20:15:33 +0100</pubDate>
+            <sparkle:version>224</sparkle:version>
+            <sparkle:shortVersionString>0.8.213</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.212
+            <description sparkle:format="plain-text"><![CDATA[0.8.213
+• Right-clicking an album or artist card on Home or an artist page now opens that item's own menu.
+
+0.8.212
 • Playlists can now be sorted by title, artist, album or duration, in either direction.
 
 0.8.211
@@ -630,7 +633,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.212/Wax-0.8.212.zip" length="20705586" type="application/octet-stream" sparkle:edSignature="CRrvg7IlEb0jqE+IBDE2oyUAiHyMPv2HJoxYc8tjQqPwCXU9sb/JGIpBC/c4rElC9TM8KXFGLX8TwlXS+6lcCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.213/Wax-0.8.213.zip" length="20741714" type="application/octet-stream" sparkle:edSignature="8FYf+YaS32/qNlwX+fGyDAADH9273an41ufc2SqE9NzD7xaDslTxS+//GB+ZUKQpJkOJKE/cVIL5Kz83amKwDg=="/>
         </item>
     </channel>
 </rss>
