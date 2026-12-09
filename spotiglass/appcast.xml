@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.209</title>
-            <pubDate>Wed, 09 Dec 2026 11:05:58 +0100</pubDate>
-            <sparkle:version>220</sparkle:version>
-            <sparkle:shortVersionString>0.8.209</sparkle:shortVersionString>
+            <title>0.8.210</title>
+            <pubDate>Wed, 09 Dec 2026 15:57:34 +0100</pubDate>
+            <sparkle:version>221</sparkle:version>
+            <sparkle:shortVersionString>0.8.210</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.209
+            <description sparkle:format="plain-text"><![CDATA[0.8.210
+• Right-click Wax in the Dock to see the playing song and control playback with Play/Pause, Next and Previous.
+
+0.8.209
 • Sidebar tiles for Search, Home and Liked Songs now line up with the playlist covers below them.
 • The Liked Songs heart and the Home icon now share one style, and selecting a row no longer changes them.
 
@@ -621,7 +624,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.209/Wax-0.8.209.zip" length="20571539" type="application/octet-stream" sparkle:edSignature="1BofZxQub2GfDPNSXI8EbuNQZxo6T8wSXosSe9gspbg6INHPQ7vsJ9Rr0aHfuwD4qDdKfEhRGWRXr2vOvHBhCw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.210/Wax-0.8.210.zip" length="20589907" type="application/octet-stream" sparkle:edSignature="e5HAPO7RZ8ONbBFYQ2mJQKqbgVeLttq6yh2K1wSurA7Z0myC5OGsyf+co2SCh0J0W/nha1c2oWw/IoWHQXsyAw=="/>
         </item>
     </channel>
 </rss>
