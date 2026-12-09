@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.208</title>
-            <pubDate>Wed, 09 Dec 2026 04:35:50 +0100</pubDate>
-            <sparkle:version>219</sparkle:version>
-            <sparkle:shortVersionString>0.8.208</sparkle:shortVersionString>
+            <title>0.8.209</title>
+            <pubDate>Wed, 09 Dec 2026 11:05:58 +0100</pubDate>
+            <sparkle:version>220</sparkle:version>
+            <sparkle:shortVersionString>0.8.209</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.208
+            <description sparkle:format="plain-text"><![CDATA[0.8.209
+• Sidebar tiles for Search, Home and Liked Songs now line up with the playlist covers below them.
+• The Liked Songs heart and the Home icon now share one style, and selecting a row no longer changes them.
+
+0.8.208
 • Dragging the pop-out to the top now parks it flush under the menu bar again.
 
 0.8.207
@@ -617,7 +621,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.208/Wax-0.8.208.zip" length="20571957" type="application/octet-stream" sparkle:edSignature="TfLDdEdaQnTBf0aljlKrJ3ZIllkBNikVk1jBFFLbZnxPc2AS+r6NtiIgoC6iy9oWTmnaqVgGiHV6Ds+z/1URCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.209/Wax-0.8.209.zip" length="20571539" type="application/octet-stream" sparkle:edSignature="1BofZxQub2GfDPNSXI8EbuNQZxo6T8wSXosSe9gspbg6INHPQ7vsJ9Rr0aHfuwD4qDdKfEhRGWRXr2vOvHBhCw=="/>
         </item>
     </channel>
 </rss>
