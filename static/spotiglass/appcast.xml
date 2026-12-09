@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.216</title>
-            <pubDate>Thu, 10 Dec 2026 00:04:37 +0100</pubDate>
-            <sparkle:version>227</sparkle:version>
-            <sparkle:shortVersionString>0.8.216</sparkle:shortVersionString>
+            <title>0.8.217</title>
+            <pubDate>Thu, 10 Dec 2026 00:45:39 +0100</pubDate>
+            <sparkle:version>228</sparkle:version>
+            <sparkle:shortVersionString>0.8.217</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.216
+            <description sparkle:format="plain-text"><![CDATA[0.8.217
+• Press ⌘L to jump to the song that's playing, in its playlist or album.
+
+0.8.216
 • Add to Queue on a long playlist now adds the first 100 songs and tells you so.
 • Right-clicking a playlist or album now offers Play, Shuffle and Add to Queue.
 • Right-click an album to go straight to its artist.
@@ -645,7 +648,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.216/Wax-0.8.216.zip" length="20892844" type="application/octet-stream" sparkle:edSignature="jZccL2nVRnUz0y217RYrnU6B8S+3iIkxocObKhKWZyRI9X0PlNKEy2yPbquVphI0RJiB7IXnmm/a4hbFJz4OAQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.217/Wax-0.8.217.zip" length="20946118" type="application/octet-stream" sparkle:edSignature="B8QilC5EDZUjH4+Nd2RkH4oL06o8sfAQLaZUFkMrDhrQ1iXOV2Mzz3Y1efFkyFWeOE1ve2sOgiMsNaTl5D58AA=="/>
         </item>
     </channel>
 </rss>
