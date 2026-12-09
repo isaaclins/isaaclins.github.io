@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.214</title>
-            <pubDate>Wed, 09 Dec 2026 20:19:55 +0100</pubDate>
-            <sparkle:version>225</sparkle:version>
-            <sparkle:shortVersionString>0.8.214</sparkle:shortVersionString>
+            <title>0.8.215</title>
+            <pubDate>Wed, 09 Dec 2026 21:49:40 +0100</pubDate>
+            <sparkle:version>226</sparkle:version>
+            <sparkle:shortVersionString>0.8.215</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.214
+            <description sparkle:format="plain-text"><![CDATA[0.8.215
+• Clicking the highlighted Home in the sidebar takes you back to Home after you open an album from it.
+
+0.8.214
 • Drag songs onto a playlist in the sidebar to add them to it.
 
 0.8.213
@@ -636,7 +639,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.214/Wax-0.8.214.zip" length="20770040" type="application/octet-stream" sparkle:edSignature="6v4Zc3JyJ3AHs4r6OvxuzJblgMw4YiFXcyWefZ9V/MvNWekqyJx/fvfsvSwmpjF0kWdFWNpQiUh/yLv5yB4BDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.215/Wax-0.8.215.zip" length="20808912" type="application/octet-stream" sparkle:edSignature="2/d5CWjJeO71ijnXlQEvfS6bluZux7mD2y4mm89YZcMiO5FmjsP7gVF0N0J5JXf3T/XT9YqTRrol2WK0OZECCw=="/>
         </item>
     </channel>
 </rss>
