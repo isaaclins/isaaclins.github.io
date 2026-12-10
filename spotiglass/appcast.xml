@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.235</title>
-            <pubDate>Thu, 10 Dec 2026 19:33:16 +0100</pubDate>
-            <sparkle:version>246</sparkle:version>
-            <sparkle:shortVersionString>0.8.235</sparkle:shortVersionString>
+            <title>0.8.236</title>
+            <pubDate>Thu, 10 Dec 2026 19:58:44 +0100</pubDate>
+            <sparkle:version>247</sparkle:version>
+            <sparkle:shortVersionString>0.8.236</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.235
+            <description sparkle:format="plain-text"><![CDATA[0.8.236
+• Songs you remove from a playlist disappear at once, and come back with a message if the service refuses.
+
+0.8.235
 • Drag any edge or corner of the pop-out lyrics window to resize it.
 
 0.8.234
@@ -682,12 +685,9 @@
 0.8.8
 • The player bar stays visible while lyrics are open, and the top bar shows only lyrics controls.
 
-0.8.7
-• The lyrics backdrop now shows album art for songs from your Apple Music library, instead of staying black.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.235/Wax-0.8.235.zip" length="21567120" type="application/octet-stream" sparkle:edSignature="f828tG8Gv6d2mC99vvm/uOeUxjURyL9Zy+7z9f8ogZhtcm7V0LHQFFHrf3LBy4ICAXRvfLlSkvBGlsAnqGUzCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.236/Wax-0.8.236.zip" length="21622999" type="application/octet-stream" sparkle:edSignature="MbBt/bPxamOEhmhieap/LvhHeCd4345x8JotqfmCuf/GeJQ/8Y/aPcxq6xewaJQiPV4PQc3JXlOaAyxgR3kNDw=="/>
         </item>
     </channel>
 </rss>
