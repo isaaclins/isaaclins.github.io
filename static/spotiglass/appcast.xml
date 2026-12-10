@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.230</title>
-            <pubDate>Thu, 10 Dec 2026 13:12:52 +0100</pubDate>
-            <sparkle:version>241</sparkle:version>
-            <sparkle:shortVersionString>0.8.230</sparkle:shortVersionString>
+            <title>0.8.231</title>
+            <pubDate>Thu, 10 Dec 2026 13:17:40 +0100</pubDate>
+            <sparkle:version>242</sparkle:version>
+            <sparkle:shortVersionString>0.8.231</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.230
+            <description sparkle:format="plain-text"><![CDATA[0.8.231
+• ⌘⌫ removes selected songs right away in Liked Songs, and plain Delete still asks first.
+
+0.8.230
 • Add to Queue on a long playlist now names its real song count.
 
 0.8.229
@@ -686,12 +689,9 @@
 • The lyrics button in the player bar is centred again.
 • Apple Music covers in Recently played are sharp instead of blurry.
 
-0.8.2
-• The Spotiglass website now shows the real app.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.230/Wax-0.8.230.zip" length="21411898" type="application/octet-stream" sparkle:edSignature="sYJkL0XhpngWKkSzwe+Augv4mG0aC6/+FPgnPfb3oDEh+7r9/S7EAlrHXq6XW6ZAgA6fPoBRsHFe2gzrPvyqBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.231/Wax-0.8.231.zip" length="21468652" type="application/octet-stream" sparkle:edSignature="/7SH6/rsuDx/J+BhtfWprMK7YV2pstTNugal91oR3xegOvdpMmP8cvXW6hfLHK5OR4OWN0Xg2gFyX6NmaAfNDw=="/>
         </item>
     </channel>
 </rss>
