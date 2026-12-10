@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.223</title>
-            <pubDate>Thu, 10 Dec 2026 06:51:10 +0100</pubDate>
-            <sparkle:version>234</sparkle:version>
-            <sparkle:shortVersionString>0.8.223</sparkle:shortVersionString>
+            <title>0.8.224</title>
+            <pubDate>Thu, 10 Dec 2026 08:21:07 +0100</pubDate>
+            <sparkle:version>235</sparkle:version>
+            <sparkle:shortVersionString>0.8.224</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.223
+            <description sparkle:format="plain-text"><![CDATA[0.8.224
+• Copy Link now works on songs, albums, playlists and artists, and copies one link per line when several songs are selected.
+
+0.8.223
 • Changing the sort order of a long playlist updates the list a little faster.
 
 0.8.222
@@ -672,7 +675,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.223/Wax-0.8.223.zip" length="21265673" type="application/octet-stream" sparkle:edSignature="M2b+6xwgznuiMbCBoS/NVrpAp1/mqayBKny6hOSVjPL+3zE4y7lhG9S3gwVx3pVNGBtDja9yNuBtocyFV4fJBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.224/Wax-0.8.224.zip" length="21334361" type="application/octet-stream" sparkle:edSignature="jVb/CKN3JkOp0A0EWkCnXaSz2x2hvpOCv2XwVDIzcfV02owiZOXVAsIh732A+IUmKnW7oIb1ypIs6XviQPagDw=="/>
         </item>
     </channel>
 </rss>
