@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.234</title>
-            <pubDate>Thu, 10 Dec 2026 16:53:06 +0100</pubDate>
-            <sparkle:version>245</sparkle:version>
-            <sparkle:shortVersionString>0.8.234</sparkle:shortVersionString>
+            <title>0.8.235</title>
+            <pubDate>Thu, 10 Dec 2026 19:33:16 +0100</pubDate>
+            <sparkle:version>246</sparkle:version>
+            <sparkle:shortVersionString>0.8.235</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.234
+            <description sparkle:format="plain-text"><![CDATA[0.8.235
+• Drag any edge or corner of the pop-out lyrics window to resize it.
+
+0.8.234
 • Remove from this playlist works on your own Spotify playlists, and Delete removes the selected songs there too.
 
 0.8.233
@@ -682,12 +685,9 @@
 0.8.7
 • The lyrics backdrop now shows album art for songs from your Apple Music library, instead of staying black.
 
-0.8.6
-• The sidebar now looks consistent, with matching rows, headers and tiles.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.234/Wax-0.8.234.zip" length="21517266" type="application/octet-stream" sparkle:edSignature="VQ465A1p5nyku+Sk1SEhgcq9+sRhRiOuH2R498jxt21ldJGP5wySy9CHg+961xL7lrEj4otNKT2hgogvn5+KAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.235/Wax-0.8.235.zip" length="21567120" type="application/octet-stream" sparkle:edSignature="f828tG8Gv6d2mC99vvm/uOeUxjURyL9Zy+7z9f8ogZhtcm7V0LHQFFHrf3LBy4ICAXRvfLlSkvBGlsAnqGUzCQ=="/>
         </item>
     </channel>
 </rss>
