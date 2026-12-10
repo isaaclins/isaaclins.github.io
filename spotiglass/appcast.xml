@@ -3,12 +3,18 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.217</title>
-            <pubDate>Thu, 10 Dec 2026 00:45:39 +0100</pubDate>
-            <sparkle:version>228</sparkle:version>
-            <sparkle:shortVersionString>0.8.217</sparkle:shortVersionString>
+            <title>0.8.218</title>
+            <pubDate>Thu, 10 Dec 2026 03:50:45 +0100</pubDate>
+            <sparkle:version>229</sparkle:version>
+            <sparkle:shortVersionString>0.8.218</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.217
+            <description sparkle:format="plain-text"><![CDATA[0.8.218
+• Go to Artist now shows for songs saved in your Apple Music library.
+• Go to Album from an Apple Music playlist opens the album even when it isn't in your library.
+• Go to Artist from saved Apple Music songs opens the artist page, Travis Scott included.
+• Song menus now have Go to Artist and Go to Album, with a choice of artist for songs by several.
+
+0.8.217
 • Press ⌘L to jump to the song that's playing, in its playlist or album.
 
 0.8.216
@@ -648,7 +654,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.217/Wax-0.8.217.zip" length="20946118" type="application/octet-stream" sparkle:edSignature="B8QilC5EDZUjH4+Nd2RkH4oL06o8sfAQLaZUFkMrDhrQ1iXOV2Mzz3Y1efFkyFWeOE1ve2sOgiMsNaTl5D58AA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.218/Wax-0.8.218.zip" length="21039099" type="application/octet-stream" sparkle:edSignature="f7rZgA0o8KyPDlwY9j+pCFJyW4LSPiMNvO37bm0Kl0VmRnzuVA1jhGpKtZJMEhBnYELOYG9RVxBASZMRPkA9Cg=="/>
         </item>
     </channel>
 </rss>
