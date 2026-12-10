@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.222</title>
-            <pubDate>Thu, 10 Dec 2026 06:04:19 +0100</pubDate>
-            <sparkle:version>233</sparkle:version>
-            <sparkle:shortVersionString>0.8.222</sparkle:shortVersionString>
+            <title>0.8.223</title>
+            <pubDate>Thu, 10 Dec 2026 06:51:10 +0100</pubDate>
+            <sparkle:version>234</sparkle:version>
+            <sparkle:shortVersionString>0.8.223</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.222
+            <description sparkle:format="plain-text"><![CDATA[0.8.223
+• Changing the sort order of a long playlist updates the list a little faster.
+
+0.8.222
 • In Apple Music, pressing ⌫ with songs selected in your playlists or Liked Songs removes them, just like right-click Remove.
 
 0.8.221
@@ -669,7 +672,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.222/Wax-0.8.222.zip" length="21187815" type="application/octet-stream" sparkle:edSignature="XI2pknM9Kc9HSzBeF7kDK67A6qE6RH1OzGyuOLPCfUffNBeibmd2eMKAOqgiNJ+9N+hQmsPhELYheiDqtQA1AA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.223/Wax-0.8.223.zip" length="21265673" type="application/octet-stream" sparkle:edSignature="M2b+6xwgznuiMbCBoS/NVrpAp1/mqayBKny6hOSVjPL+3zE4y7lhG9S3gwVx3pVNGBtDja9yNuBtocyFV4fJBw=="/>
         </item>
     </channel>
 </rss>
