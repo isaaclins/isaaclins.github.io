@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.233</title>
-            <pubDate>Thu, 10 Dec 2026 14:20:41 +0100</pubDate>
-            <sparkle:version>244</sparkle:version>
-            <sparkle:shortVersionString>0.8.233</sparkle:shortVersionString>
+            <title>0.8.234</title>
+            <pubDate>Thu, 10 Dec 2026 16:53:06 +0100</pubDate>
+            <sparkle:version>245</sparkle:version>
+            <sparkle:shortVersionString>0.8.234</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.233
+            <description sparkle:format="plain-text"><![CDATA[0.8.234
+• Remove from this playlist works on your own Spotify playlists, and Delete removes the selected songs there too.
+
+0.8.233
 • Typing right after ⌘K goes straight into the command palette, even when the app is busy.
 
 0.8.232
@@ -682,12 +685,9 @@
 0.8.6
 • The sidebar now looks consistent, with matching rows, headers and tiles.
 
-0.8.5
-• Play, pause and track changes are smoother, because only the rows and the player bar that change get redrawn.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.233/Wax-0.8.233.zip" length="21501377" type="application/octet-stream" sparkle:edSignature="JioTJkX6VC6d1JQU4F9cfM4Sw9o4WaQx0C7nxHk5H/OrnJLIneEsy/Q2Nn+lV/a9ujYS6+ZrLKTGE0T+9AvmBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.234/Wax-0.8.234.zip" length="21517266" type="application/octet-stream" sparkle:edSignature="VQ465A1p5nyku+Sk1SEhgcq9+sRhRiOuH2R498jxt21ldJGP5wySy9CHg+961xL7lrEj4otNKT2hgogvn5+KAA=="/>
         </item>
     </channel>
 </rss>
