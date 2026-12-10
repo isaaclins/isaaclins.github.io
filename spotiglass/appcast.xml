@@ -3,12 +3,18 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.238</title>
-            <pubDate>Thu, 10 Dec 2026 21:29:49 +0100</pubDate>
-            <sparkle:version>249</sparkle:version>
-            <sparkle:shortVersionString>0.8.238</sparkle:shortVersionString>
+            <title>0.8.239</title>
+            <pubDate>Thu, 10 Dec 2026 22:47:56 +0100</pubDate>
+            <sparkle:version>250</sparkle:version>
+            <sparkle:shortVersionString>0.8.239</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.238
+            <description sparkle:format="plain-text"><![CDATA[0.8.239
+• You can drag albums and playlists from Home into Library to pin them.
+• You can drag artist, album and playlist cards from search results to Library to pin them.
+• Drop an album on one of your playlists to add all of its songs in order.
+• Pressing a Recently played or search card now shrinks just its cover and title.
+
+0.8.238
 • Moving songs out of a playlist works again when someone else has changed that playlist in the meantime.
 • Removing a song while a move out of the same playlist is still finishing removes the song you picked.
 
@@ -683,12 +689,9 @@
 0.8.11
 • The back button now uses a normal label that says where it goes, instead of tiny "Spotiglass" text.
 
-0.8.10
-• Play and pause now show up the moment you press them, instead of taking about 5 seconds.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.238/Wax-0.8.238.zip" length="21646051" type="application/octet-stream" sparkle:edSignature="TDFohDat1vaK9ZKZEXmblHe0ENK9bjfQHcomCB+Np/6SkfKXDxa1EZrhLwLeugZ08msRD2mIhgst3G4BdFsJAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.239/Wax-0.8.239.zip" length="21690087" type="application/octet-stream" sparkle:edSignature="39CzxxIKwWUUykbBlA0xgflwZA4AO/wXaeNvwFS9ItK5nAE/D4cBOvtOoeWNIZ2OGdugY73iyaW6RQfMIkZbBA=="/>
         </item>
     </channel>
 </rss>
