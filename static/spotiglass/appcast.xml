@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.218</title>
-            <pubDate>Thu, 10 Dec 2026 03:50:45 +0100</pubDate>
-            <sparkle:version>229</sparkle:version>
-            <sparkle:shortVersionString>0.8.218</sparkle:shortVersionString>
+            <title>0.8.219</title>
+            <pubDate>Thu, 10 Dec 2026 04:30:31 +0100</pubDate>
+            <sparkle:version>230</sparkle:version>
+            <sparkle:shortVersionString>0.8.219</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.218
+            <description sparkle:format="plain-text"><![CDATA[0.8.219
+• Dropping a song from a track list on the sidebar pins it to your Library.
+• Albums, artists and playlists can be dropped on the sidebar to pin them, and the row under the pointer lights up as you hover.
+
+0.8.218
 • Go to Artist now shows for songs saved in your Apple Music library.
 • Go to Album from an Apple Music playlist opens the album even when it isn't in your library.
 • Go to Artist from saved Apple Music songs opens the artist page, Travis Scott included.
@@ -654,7 +658,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.218/Wax-0.8.218.zip" length="21039099" type="application/octet-stream" sparkle:edSignature="f7rZgA0o8KyPDlwY9j+pCFJyW4LSPiMNvO37bm0Kl0VmRnzuVA1jhGpKtZJMEhBnYELOYG9RVxBASZMRPkA9Cg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.219/Wax-0.8.219.zip" length="21061826" type="application/octet-stream" sparkle:edSignature="MEmhAePRT0i5IZIsiDi3RoKWyKCCDLy/dimf+5Y2QdLQRupwxgMISCo+o/8dfbghKxi0M8sFoYBgXIv+U4cBBQ=="/>
         </item>
     </channel>
 </rss>
