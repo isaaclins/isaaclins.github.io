@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.225</title>
-            <pubDate>Thu, 10 Dec 2026 08:25:21 +0100</pubDate>
-            <sparkle:version>236</sparkle:version>
-            <sparkle:shortVersionString>0.8.225</sparkle:shortVersionString>
+            <title>0.8.226</title>
+            <pubDate>Thu, 10 Dec 2026 08:36:33 +0100</pubDate>
+            <sparkle:version>237</sparkle:version>
+            <sparkle:shortVersionString>0.8.226</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.225
+            <description sparkle:format="plain-text"><![CDATA[0.8.226
+• You can like or unlike the playing song with ⌥⇧B or from the Playback menu.
+
+0.8.225
 • Opening an Apple Music playlist loads its artist links in one quick batch instead of dozens of separate requests.
 • When a lookup fails, for example while offline, artist links are retried after a growing wait instead of on every hover.
 
@@ -679,7 +682,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.225/Wax-0.8.225.zip" length="21379633" type="application/octet-stream" sparkle:edSignature="rdWTjOFx+4HSJRn/ReG9CWZyT9SPQx0K+K08LRyM5SIdjATup8mrFP+4I89ibz8NHVZL0m4ZNSP1pf3xAQj1Dw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.226/Wax-0.8.226.zip" length="21409510" type="application/octet-stream" sparkle:edSignature="HqoAWCJAZvFQDP4uLCf+MPqTJ5vjg2yAVF9pQEIpW5mSfh4C85IKuWj9nUiC7ZH6JW+IvBS9PRpemuQXZeG4Dg=="/>
         </item>
     </channel>
 </rss>
