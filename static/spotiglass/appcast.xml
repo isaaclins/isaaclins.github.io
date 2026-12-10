@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.232</title>
-            <pubDate>Thu, 10 Dec 2026 13:43:17 +0100</pubDate>
-            <sparkle:version>243</sparkle:version>
-            <sparkle:shortVersionString>0.8.232</sparkle:shortVersionString>
+            <title>0.8.233</title>
+            <pubDate>Thu, 10 Dec 2026 14:20:41 +0100</pubDate>
+            <sparkle:version>244</sparkle:version>
+            <sparkle:shortVersionString>0.8.233</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.232
+            <description sparkle:format="plain-text"><![CDATA[0.8.233
+• Typing right after ⌘K goes straight into the command palette, even when the app is busy.
+
+0.8.232
 • Song lists show each song's album name when the window is wide enough, and clicking it opens the album.
 
 0.8.231
@@ -682,15 +685,9 @@
 0.8.5
 • Play, pause and track changes are smoother, because only the rows and the player bar that change get redrawn.
 
-0.8.4
-• Spacing and alignment now follow one grid, so elements in the app line up.
-• The Reconnect button no longer shows up in the player bar when you use Apple Music.
-• Updates now install by themselves, and the app checks for them every few hours.
-• Playlists with explicit songs play on a Mac set to allow only clean music, including Your top tracks.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.232/Wax-0.8.232.zip" length="21500920" type="application/octet-stream" sparkle:edSignature="T8P8Zl/4vQ22RtQNaVux1PiFNfHUCA7QBFVEGEZ4XoNNd2MRA1iWncEX7qYM7Gh8PpNLMi3MOaDdd9MW5F0jDg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.233/Wax-0.8.233.zip" length="21501377" type="application/octet-stream" sparkle:edSignature="JioTJkX6VC6d1JQU4F9cfM4Sw9o4WaQx0C7nxHk5H/OrnJLIneEsy/Q2Nn+lV/a9ujYS6+ZrLKTGE0T+9AvmBA=="/>
         </item>
     </channel>
 </rss>
