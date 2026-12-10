@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.237</title>
-            <pubDate>Thu, 10 Dec 2026 20:03:28 +0100</pubDate>
-            <sparkle:version>248</sparkle:version>
-            <sparkle:shortVersionString>0.8.237</sparkle:shortVersionString>
+            <title>0.8.238</title>
+            <pubDate>Thu, 10 Dec 2026 21:29:49 +0100</pubDate>
+            <sparkle:version>249</sparkle:version>
+            <sparkle:shortVersionString>0.8.238</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.237
+            <description sparkle:format="plain-text"><![CDATA[0.8.238
+• Moving songs out of a playlist works again when someone else has changed that playlist in the meantime.
+• Removing a song while a move out of the same playlist is still finishing removes the song you picked.
+
+0.8.237
 • Add to Queue on a long playlist now adds up to 100 playable songs, even when many of the first ones are local files or unavailable.
 
 0.8.236
@@ -682,12 +686,9 @@
 0.8.10
 • Play and pause now show up the moment you press them, instead of taking about 5 seconds.
 
-0.8.9
-• ⌘S now shows and hides the sidebar.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.237/Wax-0.8.237.zip" length="21646965" type="application/octet-stream" sparkle:edSignature="f89UbcU9KZN3pm56leA9F+lR6M+HzxsX/KxO5nkU9mEHgsx4kZXUSXymrqswSO6PNWJqxs0loHn5+pVOeSz7BA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.238/Wax-0.8.238.zip" length="21646051" type="application/octet-stream" sparkle:edSignature="TDFohDat1vaK9ZKZEXmblHe0ENK9bjfQHcomCB+Np/6SkfKXDxa1EZrhLwLeugZ08msRD2mIhgst3G4BdFsJAw=="/>
         </item>
     </channel>
 </rss>
