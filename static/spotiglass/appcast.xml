@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.229</title>
-            <pubDate>Thu, 10 Dec 2026 10:17:52 +0100</pubDate>
-            <sparkle:version>240</sparkle:version>
-            <sparkle:shortVersionString>0.8.229</sparkle:shortVersionString>
+            <title>0.8.230</title>
+            <pubDate>Thu, 10 Dec 2026 13:12:52 +0100</pubDate>
+            <sparkle:version>241</sparkle:version>
+            <sparkle:shortVersionString>0.8.230</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.229
+            <description sparkle:format="plain-text"><![CDATA[0.8.230
+• Add to Queue on a long playlist now names its real song count.
+
+0.8.229
 • Song lists do less work while music plays.
 
 0.8.228
@@ -686,12 +689,9 @@
 0.8.2
 • The Spotiglass website now shows the real app.
 
-0.8.1
-Small fixes behind the scenes that make sign-in more reliable.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.229/Wax-0.8.229.zip" length="21411453" type="application/octet-stream" sparkle:edSignature="X4afNIIbtSHb1pXfHZHgf8TX/M13fm850NeytVTO8fRSS0+xXd1BSPeA8THes/Wc17h8VPi4E138WEa47B9EBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.230/Wax-0.8.230.zip" length="21411898" type="application/octet-stream" sparkle:edSignature="sYJkL0XhpngWKkSzwe+Augv4mG0aC6/+FPgnPfb3oDEh+7r9/S7EAlrHXq6XW6ZAgA6fPoBRsHFe2gzrPvyqBQ=="/>
         </item>
     </channel>
 </rss>
