@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.228</title>
-            <pubDate>Thu, 10 Dec 2026 09:55:58 +0100</pubDate>
-            <sparkle:version>239</sparkle:version>
-            <sparkle:shortVersionString>0.8.228</sparkle:shortVersionString>
+            <title>0.8.229</title>
+            <pubDate>Thu, 10 Dec 2026 10:17:52 +0100</pubDate>
+            <sparkle:version>240</sparkle:version>
+            <sparkle:shortVersionString>0.8.229</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.228
+            <description sparkle:format="plain-text"><![CDATA[0.8.229
+• Song lists do less work while music plays.
+
+0.8.228
 • On Spotify, a playlist's song count in the sidebar updates right after you add or drop songs.
 
 0.8.227
@@ -688,7 +691,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.228/Wax-0.8.228.zip" length="21410172" type="application/octet-stream" sparkle:edSignature="HhZTHQODbYGLTsrjnry+Nw0mB6wNhYXv8W/qpDvBAWivLtS938D5mta6KIDr7lMFUC46vWUADbVM5gQaXqd0AA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.229/Wax-0.8.229.zip" length="21411453" type="application/octet-stream" sparkle:edSignature="X4afNIIbtSHb1pXfHZHgf8TX/M13fm850NeytVTO8fRSS0+xXd1BSPeA8THes/Wc17h8VPi4E138WEa47B9EBw=="/>
         </item>
     </channel>
 </rss>
