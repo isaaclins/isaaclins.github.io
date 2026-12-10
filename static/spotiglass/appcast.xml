@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.221</title>
-            <pubDate>Thu, 10 Dec 2026 05:46:59 +0100</pubDate>
-            <sparkle:version>232</sparkle:version>
-            <sparkle:shortVersionString>0.8.221</sparkle:shortVersionString>
+            <title>0.8.222</title>
+            <pubDate>Thu, 10 Dec 2026 06:04:19 +0100</pubDate>
+            <sparkle:version>233</sparkle:version>
+            <sparkle:shortVersionString>0.8.222</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.221
+            <description sparkle:format="plain-text"><![CDATA[0.8.222
+• In Apple Music, pressing ⌫ with songs selected in your playlists or Liked Songs removes them, just like right-click Remove.
+
+0.8.221
 • Artist names under songs in Apple Music mode now open the artist's page when you click them.
 • Artist names on songs in Apple Music playlists are clickable and open the artist page.
 • Songs with several artists have a clickable link for each one.
@@ -666,7 +669,7 @@ Small fixes behind the scenes that make sign-in more reliable.
 
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.221/Wax-0.8.221.zip" length="21170941" type="application/octet-stream" sparkle:edSignature="wG9G0WVFofHA1UtVm1ro403JFkwNJQ7aLc/7hbQ/eBHMmDTmO+QoJvQHAZjI69zc0G/NhZ5JvQJwIsYlGt/QAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.222/Wax-0.8.222.zip" length="21187815" type="application/octet-stream" sparkle:edSignature="XI2pknM9Kc9HSzBeF7kDK67A6qE6RH1OzGyuOLPCfUffNBeibmd2eMKAOqgiNJ+9N+hQmsPhELYheiDqtQA1AA=="/>
         </item>
     </channel>
 </rss>
