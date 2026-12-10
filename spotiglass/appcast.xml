@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.239</title>
-            <pubDate>Thu, 10 Dec 2026 22:47:56 +0100</pubDate>
-            <sparkle:version>250</sparkle:version>
-            <sparkle:shortVersionString>0.8.239</sparkle:shortVersionString>
+            <title>0.8.240</title>
+            <pubDate>Thu, 10 Dec 2026 23:32:44 +0100</pubDate>
+            <sparkle:version>251</sparkle:version>
+            <sparkle:shortVersionString>0.8.240</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.239
+            <description sparkle:format="plain-text"><![CDATA[0.8.240
+• Dragging songs onto sidebar playlists works every time, and a drag ends when you let go.
+
+0.8.239
 • You can drag albums and playlists from Home into Library to pin them.
 • You can drag artist, album and playlist cards from search results to Library to pin them.
 • Drop an album on one of your playlists to add all of its songs in order.
@@ -686,12 +689,9 @@
 0.8.12
 • Big Apple Music playlists and Liked Songs now open without a long wait.
 
-0.8.11
-• The back button now uses a normal label that says where it goes, instead of tiny "Spotiglass" text.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.239/Wax-0.8.239.zip" length="21690087" type="application/octet-stream" sparkle:edSignature="39CzxxIKwWUUykbBlA0xgflwZA4AO/wXaeNvwFS9ItK5nAE/D4cBOvtOoeWNIZ2OGdugY73iyaW6RQfMIkZbBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.240/Wax-0.8.240.zip" length="21693082" type="application/octet-stream" sparkle:edSignature="nRfllyVyCqC0KzOng7Y7C7D3MhklTCXK1gnlRkToiSEivyYjCQvGgBEBD38mywRkS2B4CjSlsBd+k8nvh7hbDw=="/>
         </item>
     </channel>
 </rss>
