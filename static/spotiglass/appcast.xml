@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.236</title>
-            <pubDate>Thu, 10 Dec 2026 19:58:44 +0100</pubDate>
-            <sparkle:version>247</sparkle:version>
-            <sparkle:shortVersionString>0.8.236</sparkle:shortVersionString>
+            <title>0.8.237</title>
+            <pubDate>Thu, 10 Dec 2026 20:03:28 +0100</pubDate>
+            <sparkle:version>248</sparkle:version>
+            <sparkle:shortVersionString>0.8.237</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.236
+            <description sparkle:format="plain-text"><![CDATA[0.8.237
+• Add to Queue on a long playlist now adds up to 100 playable songs, even when many of the first ones are local files or unavailable.
+
+0.8.236
 • Songs you remove from a playlist disappear at once, and come back with a message if the service refuses.
 
 0.8.235
@@ -682,12 +685,9 @@
 0.8.9
 • ⌘S now shows and hides the sidebar.
 
-0.8.8
-• The player bar stays visible while lyrics are open, and the top bar shows only lyrics controls.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.236/Wax-0.8.236.zip" length="21622999" type="application/octet-stream" sparkle:edSignature="MbBt/bPxamOEhmhieap/LvhHeCd4345x8JotqfmCuf/GeJQ/8Y/aPcxq6xewaJQiPV4PQc3JXlOaAyxgR3kNDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.237/Wax-0.8.237.zip" length="21646965" type="application/octet-stream" sparkle:edSignature="f89UbcU9KZN3pm56leA9F+lR6M+HzxsX/KxO5nkU9mEHgsx4kZXUSXymrqswSO6PNWJqxs0loHn5+pVOeSz7BA=="/>
         </item>
     </channel>
 </rss>
