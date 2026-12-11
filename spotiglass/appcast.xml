@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.251</title>
-            <pubDate>Fri, 11 Dec 2026 11:34:22 +0100</pubDate>
-            <sparkle:version>262</sparkle:version>
-            <sparkle:shortVersionString>0.8.251</sparkle:shortVersionString>
+            <title>0.8.252</title>
+            <pubDate>Fri, 11 Dec 2026 12:41:56 +0100</pubDate>
+            <sparkle:version>263</sparkle:version>
+            <sparkle:shortVersionString>0.8.252</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.251
+            <description sparkle:format="plain-text"><![CDATA[0.8.252
+• Deleting a song from a long playlist now closes the gap right away.
+• Dragging a song to a new place in a long playlist now updates almost instantly.
+
+0.8.251
 • Dropping songs on a big Spotify playlist a second time in a row is quick now.
 
 0.8.250
@@ -685,12 +689,9 @@
 0.8.24
 • Album and playlist covers on Home and Search now open the right-click menu, and their artist names are clickable.
 
-0.8.23
-• Apple Music playlists without their own picture now show the cover from the Music app instead of a grey tile.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.251/Wax-0.8.251.zip" length="21844561" type="application/octet-stream" sparkle:edSignature="rgISfR1eqXqzpTQDRki8UpXRcVyFOYbWy7L3ECEfwHXX+9vbaqlylca/NQxgujdIGBu90PGI72bcMzwsh86HDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.252/Wax-0.8.252.zip" length="21902638" type="application/octet-stream" sparkle:edSignature="uM8Q6NiDvVCHjCz+8ekhr0jFvsk3jhNel3ow1E1ZlUi/WTUknUdSsVoP2APNtrfWZ/fHUiFnuzUHDEJS+OJiDQ=="/>
         </item>
     </channel>
 </rss>
