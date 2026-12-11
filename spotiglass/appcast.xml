@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.244</title>
-            <pubDate>Fri, 11 Dec 2026 06:07:37 +0100</pubDate>
-            <sparkle:version>255</sparkle:version>
-            <sparkle:shortVersionString>0.8.244</sparkle:shortVersionString>
+            <title>0.8.245</title>
+            <pubDate>Fri, 11 Dec 2026 07:00:28 +0100</pubDate>
+            <sparkle:version>256</sparkle:version>
+            <sparkle:shortVersionString>0.8.245</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.244
+            <description sparkle:format="plain-text"><![CDATA[0.8.245
+• Go to Artist lists each artist for songs in long lists, not just the whole credit.
+
+0.8.244
 • Song counts of 1,000 or more now show a thousands separator in your app language, like 2,000 tracks.
 
 0.8.243
@@ -686,12 +689,9 @@
 0.8.17
 • Shelves on Home and artist pages now scroll smoothly with a mouse wheel, including Shift-scrolling, instead of jumping.
 
-0.8.16
-• Home has its own greeting after midnight, so it no longer says "Good evening" overnight.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.244/Wax-0.8.244.zip" length="21719016" type="application/octet-stream" sparkle:edSignature="B4K9xWBK38nP1veJbQz2CBHQHlucC1f3YcmwZnunh3l3Hyii09jrNxqnoQQWld+yu+igmRwu5pgYdrPqqjjsDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.245/Wax-0.8.245.zip" length="21735335" type="application/octet-stream" sparkle:edSignature="WmJKQNx4FLexiqJcFJ0JyU2cQYF3cNwX0PQwMhWsx1udxlgudxEiTMnbWAyky73GAvmeh3kOmbcC7uBYC2o3Dw=="/>
         </item>
     </channel>
 </rss>
