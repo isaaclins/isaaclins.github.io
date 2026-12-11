@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.242</title>
-            <pubDate>Fri, 11 Dec 2026 04:35:35 +0100</pubDate>
-            <sparkle:version>253</sparkle:version>
-            <sparkle:shortVersionString>0.8.242</sparkle:shortVersionString>
+            <title>0.8.243</title>
+            <pubDate>Fri, 11 Dec 2026 05:23:23 +0100</pubDate>
+            <sparkle:version>254</sparkle:version>
+            <sparkle:shortVersionString>0.8.243</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.242
+            <description sparkle:format="plain-text"><![CDATA[0.8.243
+• Dropping an album, artist, playlist or song in the gap between Library rows now pins it right there.
+
+0.8.242
 • Signing out or switching services now stops song menu lookups for the old account right away.
 
 0.8.241
@@ -686,12 +689,9 @@
 0.8.15
 • The player bar now stays on the song you paused, even when the other service is on screen.
 
-0.8.14
-• Lyrics can now pop out into a small window that stays on top of your other apps.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.242/Wax-0.8.242.zip" length="21708767" type="application/octet-stream" sparkle:edSignature="3G08AVEbm1t2SOdiH7jlP/Q3oHUpM0TDYH+wO6rbkao+CXdW/4ko4OBpQV51LL+fZ0czaI6dcHDTAg8j3OiBAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.243/Wax-0.8.243.zip" length="21721685" type="application/octet-stream" sparkle:edSignature="AEi5ye7l6/DuPRElAmRoEeN6LQmmu0ku/NpBkGC68bnytD8qN6m8tJcMGMNymBLjjQOCzMCYccgdAaK7CtioAA=="/>
         </item>
     </channel>
 </rss>
