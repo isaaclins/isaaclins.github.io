@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.245</title>
-            <pubDate>Fri, 11 Dec 2026 07:00:28 +0100</pubDate>
-            <sparkle:version>256</sparkle:version>
-            <sparkle:shortVersionString>0.8.245</sparkle:shortVersionString>
+            <title>0.8.246</title>
+            <pubDate>Fri, 11 Dec 2026 08:08:00 +0100</pubDate>
+            <sparkle:version>257</sparkle:version>
+            <sparkle:shortVersionString>0.8.246</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.245
+            <description sparkle:format="plain-text"><![CDATA[0.8.246
+• Go to Artist on a saved Apple Music song now lists each credited artist, so you can pick which one to open.
+
+0.8.245
 • Go to Artist lists each artist for songs in long lists, not just the whole credit.
 
 0.8.244
@@ -686,12 +689,9 @@
 0.8.18
 • Appearance option labels now switch to your new language right away when you change the app's language.
 
-0.8.17
-• Shelves on Home and artist pages now scroll smoothly with a mouse wheel, including Shift-scrolling, instead of jumping.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.245/Wax-0.8.245.zip" length="21735335" type="application/octet-stream" sparkle:edSignature="WmJKQNx4FLexiqJcFJ0JyU2cQYF3cNwX0PQwMhWsx1udxlgudxEiTMnbWAyky73GAvmeh3kOmbcC7uBYC2o3Dw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.246/Wax-0.8.246.zip" length="21752619" type="application/octet-stream" sparkle:edSignature="Nzv/Eas+N4tjL3fPN6m8HCFAIeeIDybqRos0euiEiiICYahWpc8yM0LeEvoOEKPzX8XY01LhtTnNKpGohqY8Bg=="/>
         </item>
     </channel>
 </rss>
