@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.250</title>
-            <pubDate>Fri, 11 Dec 2026 10:35:04 +0100</pubDate>
-            <sparkle:version>261</sparkle:version>
-            <sparkle:shortVersionString>0.8.250</sparkle:shortVersionString>
+            <title>0.8.251</title>
+            <pubDate>Fri, 11 Dec 2026 11:34:22 +0100</pubDate>
+            <sparkle:version>262</sparkle:version>
+            <sparkle:shortVersionString>0.8.251</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.250
+            <description sparkle:format="plain-text"><![CDATA[0.8.251
+• Dropping songs on a big Spotify playlist a second time in a row is quick now.
+
+0.8.250
 • Adding songs a playlist already has now asks whether to add them again or skip them.
 
 0.8.249
@@ -685,12 +688,9 @@
 0.8.23
 • Apple Music playlists without their own picture now show the cover from the Music app instead of a grey tile.
 
-0.8.22
-• Lyrics now follow the song in the player bar, even when you're browsing the other service.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.250/Wax-0.8.250.zip" length="21831360" type="application/octet-stream" sparkle:edSignature="x5ZLR9NYn85w2w30/VKSqpekr4jdtLTrqjrX6EWWmw6OOwVnzqEI1GuLNdyf894cbt58eiHu1tyJrDuBL9ZRBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.251/Wax-0.8.251.zip" length="21844561" type="application/octet-stream" sparkle:edSignature="rgISfR1eqXqzpTQDRki8UpXRcVyFOYbWy7L3ECEfwHXX+9vbaqlylca/NQxgujdIGBu90PGI72bcMzwsh86HDA=="/>
         </item>
     </channel>
 </rss>
