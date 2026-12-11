@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.253</title>
-            <pubDate>Fri, 11 Dec 2026 15:34:12 +0100</pubDate>
-            <sparkle:version>264</sparkle:version>
-            <sparkle:shortVersionString>0.8.253</sparkle:shortVersionString>
+            <title>0.8.254</title>
+            <pubDate>Fri, 11 Dec 2026 16:42:18 +0100</pubDate>
+            <sparkle:version>265</sparkle:version>
+            <sparkle:shortVersionString>0.8.254</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.253
+            <description sparkle:format="plain-text"><![CDATA[0.8.254
+• Album notes stay on the page when the catalog can't be reached, such as when you're offline.
+• An open Spotify playlist shows an edited or deleted description after your playlists refresh, without reopening it.
+• Opening an Apple Music playlist whose name matches another playlist no longer reloads your whole playlist list each time.
+
+0.8.253
 • Playlist and album pages show their description or notes under the name, with More for long text.
 
 0.8.252
@@ -686,12 +691,9 @@
 0.8.26
 • Apple Music albums can no longer be pinned to the sidebar twice.
 
-0.8.25
-• Pressing a top track in Apple Music now plays instead of failing and showing as Paused.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.253/Wax-0.8.253.zip" length="22061565" type="application/octet-stream" sparkle:edSignature="J6oYFbF2bp8tsZsO6GaEBbiQGlnccYDmmOCr//Z+pAKSZgL6O1MMI4dMto/3kcbFZt4qgqlTKvJ5vBkbBgQqCg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.254/Wax-0.8.254.zip" length="22076755" type="application/octet-stream" sparkle:edSignature="94AhyeT9xobRxRpGjjrLaVUyAhaE0hlTwncNx/KwSeXbJA/u4kYsyEmz4OCAFIDHiOmNodHzsnX0fa3gLN2TCA=="/>
         </item>
     </channel>
 </rss>
