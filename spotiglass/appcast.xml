@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.241</title>
-            <pubDate>Fri, 11 Dec 2026 02:30:23 +0100</pubDate>
-            <sparkle:version>252</sparkle:version>
-            <sparkle:shortVersionString>0.8.241</sparkle:shortVersionString>
+            <title>0.8.242</title>
+            <pubDate>Fri, 11 Dec 2026 04:35:35 +0100</pubDate>
+            <sparkle:version>253</sparkle:version>
+            <sparkle:shortVersionString>0.8.242</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.241
+            <description sparkle:format="plain-text"><![CDATA[0.8.242
+• Signing out or switching services now stops song menu lookups for the old account right away.
+
+0.8.241
 • Spotify playlists that hold a song twice only let you remove or move it when you select every copy.
 
 0.8.240
@@ -686,12 +689,9 @@
 0.8.14
 • Lyrics can now pop out into a small window that stays on top of your other apps.
 
-0.8.13
-• Opening an Apple Music artist page no longer closes Spotiglass.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.241/Wax-0.8.241.zip" length="21705935" type="application/octet-stream" sparkle:edSignature="9K6Yj8Jub6W+2ZbfQDT8lDAbH3Dl+pA1ETqk8MicTqFbDySxsRtPaxKr8BgW9u7hP8G130lshoD4Pj7TPhG5Bw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.242/Wax-0.8.242.zip" length="21708767" type="application/octet-stream" sparkle:edSignature="3G08AVEbm1t2SOdiH7jlP/Q3oHUpM0TDYH+wO6rbkao+CXdW/4ko4OBpQV51LL+fZ0czaI6dcHDTAg8j3OiBAg=="/>
         </item>
     </channel>
 </rss>
