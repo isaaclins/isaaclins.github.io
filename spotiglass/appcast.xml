@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.247</title>
-            <pubDate>Fri, 11 Dec 2026 08:12:01 +0100</pubDate>
-            <sparkle:version>258</sparkle:version>
-            <sparkle:shortVersionString>0.8.247</sparkle:shortVersionString>
+            <title>0.8.248</title>
+            <pubDate>Fri, 11 Dec 2026 09:30:00 +0100</pubDate>
+            <sparkle:version>259</sparkle:version>
+            <sparkle:shortVersionString>0.8.248</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.247
+            <description sparkle:format="plain-text"><![CDATA[0.8.248
+• Moving songs again after a partly failed move or add no longer adds songs twice.
+
+0.8.247
 • Lyrics open on the current line when you reopen them, even after you scrolled away before closing.
 
 0.8.246
@@ -684,14 +687,9 @@
 0.8.20
 • Network errors in the Spotify queue now show in the app's language, so German users see them in German.
 
-0.8.19
-• Command palette filters stay visible when the window is short.
-• The selected filter in the command palette keeps its label in narrow windows.
-• The search palette is now one clean panel near the top of the window.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.247/Wax-0.8.247.zip" length="21776760" type="application/octet-stream" sparkle:edSignature="tl1+JNC2OAncN1R4OfzrI0JZlimjpkv9H92d8Fwb+aDvHrL9Dh/2xrrtlRI/LOeYyBfAFqP4RQ1AHIjezHGjBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.248/Wax-0.8.248.zip" length="21776199" type="application/octet-stream" sparkle:edSignature="XzcVxNem6fSkWTmKtq5yvyH4kIqbXpwOwV89GU13YGSruDc5t3W+x6PoNyAPgYR39TOIJI4V6H97Bnmmh//xCw=="/>
         </item>
     </channel>
 </rss>
