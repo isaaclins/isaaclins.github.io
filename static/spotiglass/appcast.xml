@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.248</title>
-            <pubDate>Fri, 11 Dec 2026 09:30:00 +0100</pubDate>
-            <sparkle:version>259</sparkle:version>
-            <sparkle:shortVersionString>0.8.248</sparkle:shortVersionString>
+            <title>0.8.249</title>
+            <pubDate>Fri, 11 Dec 2026 10:21:49 +0100</pubDate>
+            <sparkle:version>260</sparkle:version>
+            <sparkle:shortVersionString>0.8.249</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.248
+            <description sparkle:format="plain-text"><![CDATA[0.8.249
+• Dragging songs in an Apple Music playlist now tells you when Music quit partway through, and holds back further edits until the playlist's real order has been read.
+• A slow playlist read can no longer turn editing back on for an out-of-date Apple Music playlist after a failed reorder.
+
+0.8.248
 • Moving songs again after a partly failed move or add no longer adds songs twice.
 
 0.8.247
@@ -684,12 +688,9 @@
 0.8.21
 • The sidebar now collapses when there isn't room for it at narrow window widths, so the main content is no longer cut off.
 
-0.8.20
-• Network errors in the Spotify queue now show in the app's language, so German users see them in German.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.248/Wax-0.8.248.zip" length="21776199" type="application/octet-stream" sparkle:edSignature="XzcVxNem6fSkWTmKtq5yvyH4kIqbXpwOwV89GU13YGSruDc5t3W+x6PoNyAPgYR39TOIJI4V6H97Bnmmh//xCw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.249/Wax-0.8.249.zip" length="21782871" type="application/octet-stream" sparkle:edSignature="bdW92nthwr2uSKtliRYAlQ+iC+zkF4DwxJQoxcHbq2wrZTSboEUqBIDQ741l67zWGphTf1ArI0lnDk7/s6bBBg=="/>
         </item>
     </channel>
 </rss>
