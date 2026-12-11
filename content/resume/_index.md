@@ -104,18 +104,18 @@ summary = "Started as a developer, moved into security, kept both. I build appli
     print = true
     link = "https://github.com/isaaclins/rental-law-navigator"
 [[projects]]
-  name = "FreeSnitch"
+  name = "FreeFirewall"
   when = "Aug 2026"
   print = true
   text = "Open-source macOS application firewall: per-app rules, connection alerts, a live traffic map, DNS over HTTPS. Signed and notarized 1.0 release."
   stack = "Swift, SwiftUI, Network Extension, XPC"
   [[projects.links]]
-    text = "isaaclins.com/freesnitch"
-    link = "https://isaaclins.com/freesnitch/"
+    text = "isaaclins.com/freefirewall"
+    link = "https://isaaclins.com/freefirewall/"
   [[projects.links]]
-    text = "github.com/isaaclins/freesnitch"
+    text = "github.com/isaaclins/freefirewall"
     print = true
-    link = "https://github.com/isaaclins/freesnitch"
+    link = "https://github.com/isaaclins/freefirewall"
 [[projects]]
   name = "pi-vault"
   when = "Aug 2026"
