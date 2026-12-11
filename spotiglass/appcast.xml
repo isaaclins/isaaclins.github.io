@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.252</title>
-            <pubDate>Fri, 11 Dec 2026 12:41:56 +0100</pubDate>
-            <sparkle:version>263</sparkle:version>
-            <sparkle:shortVersionString>0.8.252</sparkle:shortVersionString>
+            <title>0.8.253</title>
+            <pubDate>Fri, 11 Dec 2026 15:34:12 +0100</pubDate>
+            <sparkle:version>264</sparkle:version>
+            <sparkle:shortVersionString>0.8.253</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.252
+            <description sparkle:format="plain-text"><![CDATA[0.8.253
+• Playlist and album pages show their description or notes under the name, with More for long text.
+
+0.8.252
 • Deleting a song from a long playlist now closes the gap right away.
 • Dragging a song to a new place in a long playlist now updates almost instantly.
 
@@ -686,12 +689,9 @@
 0.8.25
 • Pressing a top track in Apple Music now plays instead of failing and showing as Paused.
 
-0.8.24
-• Album and playlist covers on Home and Search now open the right-click menu, and their artist names are clickable.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.252/Wax-0.8.252.zip" length="21902638" type="application/octet-stream" sparkle:edSignature="uM8Q6NiDvVCHjCz+8ekhr0jFvsk3jhNel3ow1E1ZlUi/WTUknUdSsVoP2APNtrfWZ/fHUiFnuzUHDEJS+OJiDQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.253/Wax-0.8.253.zip" length="22061565" type="application/octet-stream" sparkle:edSignature="J6oYFbF2bp8tsZsO6GaEBbiQGlnccYDmmOCr//Z+pAKSZgL6O1MMI4dMto/3kcbFZt4qgqlTKvJ5vBkbBgQqCg=="/>
         </item>
     </channel>
 </rss>
