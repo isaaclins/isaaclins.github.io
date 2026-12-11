@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.249</title>
-            <pubDate>Fri, 11 Dec 2026 10:21:49 +0100</pubDate>
-            <sparkle:version>260</sparkle:version>
-            <sparkle:shortVersionString>0.8.249</sparkle:shortVersionString>
+            <title>0.8.250</title>
+            <pubDate>Fri, 11 Dec 2026 10:35:04 +0100</pubDate>
+            <sparkle:version>261</sparkle:version>
+            <sparkle:shortVersionString>0.8.250</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.249
+            <description sparkle:format="plain-text"><![CDATA[0.8.250
+• Adding songs a playlist already has now asks whether to add them again or skip them.
+
+0.8.249
 • Dragging songs in an Apple Music playlist now tells you when Music quit partway through, and holds back further edits until the playlist's real order has been read.
 • A slow playlist read can no longer turn editing back on for an out-of-date Apple Music playlist after a failed reorder.
 
@@ -685,12 +688,9 @@
 0.8.22
 • Lyrics now follow the song in the player bar, even when you're browsing the other service.
 
-0.8.21
-• The sidebar now collapses when there isn't room for it at narrow window widths, so the main content is no longer cut off.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.249/Wax-0.8.249.zip" length="21782871" type="application/octet-stream" sparkle:edSignature="bdW92nthwr2uSKtliRYAlQ+iC+zkF4DwxJQoxcHbq2wrZTSboEUqBIDQ741l67zWGphTf1ArI0lnDk7/s6bBBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.250/Wax-0.8.250.zip" length="21831360" type="application/octet-stream" sparkle:edSignature="x5ZLR9NYn85w2w30/VKSqpekr4jdtLTrqjrX6EWWmw6OOwVnzqEI1GuLNdyf894cbt58eiHu1tyJrDuBL9ZRBw=="/>
         </item>
     </channel>
 </rss>
