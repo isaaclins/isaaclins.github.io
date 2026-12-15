@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.257</title>
-            <pubDate>Tue, 15 Dec 2026 20:31:24 +0100</pubDate>
-            <sparkle:version>268</sparkle:version>
-            <sparkle:shortVersionString>0.8.257</sparkle:shortVersionString>
+            <title>0.8.258</title>
+            <pubDate>Tue, 15 Dec 2026 21:11:45 +0100</pubDate>
+            <sparkle:version>269</sparkle:version>
+            <sparkle:shortVersionString>0.8.258</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.257
+            <description sparkle:format="plain-text"><![CDATA[0.8.258
+• Wax stalls less at launch, so the window appears sooner.
+• Spotify's hidden player starts later, so the main window can appear sooner at launch.
+
+0.8.257
 • Sidebar tiles, covers and pinned artists are now the same size and shape.
 • Search, Home and Liked Songs in the sidebar now share one blue tile and symbol style.
 
@@ -688,12 +692,9 @@
 0.8.32
 • Search palette no longer shows old results when its list updates, and Return now runs the item you see.
 
-0.8.31
-• Apple Music search no longer lists a saved album twice, but other versions of it, such as the clean edit, still show.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.257/Wax-0.8.257.zip" length="22154419" type="application/octet-stream" sparkle:edSignature="+inLKvnNiHxb2B6P0stdnCIRtjIsodVeVpQApJu9otFiZGaNvjLbJgjroVcbi/4pG7RSzlTl0NZMtJwJo4vpCw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.258/Wax-0.8.258.zip" length="22153297" type="application/octet-stream" sparkle:edSignature="KWpOU6fRwkCjl4zT0+IVU5+wKoF6A8iGsm3tO31zBx4glRdlEzrK8JnYfpFOA4bOhB8D6sbB0LiEsQrxHm7HCA=="/>
         </item>
     </channel>
 </rss>
