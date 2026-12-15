@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.256</title>
-            <pubDate>Tue, 15 Dec 2026 15:47:55 +0100</pubDate>
-            <sparkle:version>267</sparkle:version>
-            <sparkle:shortVersionString>0.8.256</sparkle:shortVersionString>
+            <title>0.8.257</title>
+            <pubDate>Tue, 15 Dec 2026 20:31:24 +0100</pubDate>
+            <sparkle:version>268</sparkle:version>
+            <sparkle:shortVersionString>0.8.257</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.256
+            <description sparkle:format="plain-text"><![CDATA[0.8.257
+• Sidebar tiles, covers and pinned artists are now the same size and shape.
+• Search, Home and Liked Songs in the sidebar now share one blue tile and symbol style.
+
+0.8.256
 • When Apple Music can't play a song, Wax stops there and says so instead of skipping ahead.
 
 0.8.255
@@ -687,12 +691,9 @@
 0.8.31
 • Apple Music search no longer lists a saved album twice, but other versions of it, such as the clean edit, still show.
 
-0.8.29
-• The search palette no longer offers Next Track or Previous Track when nothing is loaded.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.256/Wax-0.8.256.zip" length="22151219" type="application/octet-stream" sparkle:edSignature="DcAGfQjL24gNZhoBSWljM+8AsHuEWxPjrCMy2Jg35ivNjVm3cHs2bXUZpR93V79N4HNyYET817PZfdFi6fGwCw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.257/Wax-0.8.257.zip" length="22154419" type="application/octet-stream" sparkle:edSignature="+inLKvnNiHxb2B6P0stdnCIRtjIsodVeVpQApJu9otFiZGaNvjLbJgjroVcbi/4pG7RSzlTl0NZMtJwJo4vpCw=="/>
         </item>
     </channel>
 </rss>
