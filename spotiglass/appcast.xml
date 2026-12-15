@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.259</title>
-            <pubDate>Tue, 15 Dec 2026 21:32:09 +0100</pubDate>
-            <sparkle:version>270</sparkle:version>
-            <sparkle:shortVersionString>0.8.259</sparkle:shortVersionString>
+            <title>0.8.260</title>
+            <pubDate>Tue, 15 Dec 2026 22:29:37 +0100</pubDate>
+            <sparkle:version>271</sparkle:version>
+            <sparkle:shortVersionString>0.8.260</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.259
+            <description sparkle:format="plain-text"><![CDATA[0.8.260
+• An open "You're up to date" alert is no longer logged as a freeze, and real freezes are still logged.
+• An error alert from saving a log copy no longer stops the rest of the app until you dismiss it.
+
+0.8.259
 • Wax no longer checks Spotify when you only use Apple Music, so it stays quiet and error-free.
 
 0.8.258
@@ -689,12 +693,9 @@
 0.8.34
 • The play controls are centred in the player bar again.
 
-0.8.33
-• Resizing the Spotiglass window with a window manager is now as fast as resizing a Finder window.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.259/Wax-0.8.259.zip" length="22154432" type="application/octet-stream" sparkle:edSignature="dmLHrM1war9Zk/KrpWKtxLGFB8OAPGBik0CTpdwyPgauWDiRKqFLhNRfr8Tl0Ycz5EOrcIH52DFCXLrT8uXXCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.260/Wax-0.8.260.zip" length="22155531" type="application/octet-stream" sparkle:edSignature="vcLDh1LmXc+M2sAajmRocrZacHt02R8y6DENqRlTvANQf8OGQ4AKGw74pGPr3P6y+k7bYJdI9txHwXlQcA7zCg=="/>
         </item>
     </channel>
 </rss>
