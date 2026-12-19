@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.265</title>
-            <pubDate>Sat, 19 Dec 2026 12:55:06 +0100</pubDate>
-            <sparkle:version>276</sparkle:version>
-            <sparkle:shortVersionString>0.8.265</sparkle:shortVersionString>
+            <title>0.8.266</title>
+            <pubDate>Sat, 19 Dec 2026 13:36:11 +0100</pubDate>
+            <sparkle:version>277</sparkle:version>
+            <sparkle:shortVersionString>0.8.266</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.265
+            <description sparkle:format="plain-text"><![CDATA[0.8.266
+• You can now make Wax your own look with colors, transparency and grain from the View menu, the command palette, or Settings › Appearance.
+
+0.8.265
 • The pop-out player no longer shows up as a separate Lyrics window in window switchers like AltTab.
 
 0.8.264
@@ -695,12 +698,9 @@
 • The song info and the headphones button are centred in the player bar.
 • Keyboard settings work like Raycast's, and the Disconnect Spotify row is gone.
 
-0.8.41
-• Saved Apple Music songs that are explicit now show the Explicit label, and the clean-only setting hides them.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.265/Wax-0.8.265.zip" length="22241920" type="application/octet-stream" sparkle:edSignature="Agz4esTs1Un72E1ltabCjPRk/cU9p4dOIAIwx3ncbZUMvMZUIwUWlVbOwB8d5t6uZ4ZW5OZgn2uuvviUxg+dDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.266/Wax-0.8.266.zip" length="22686368" type="application/octet-stream" sparkle:edSignature="Uft2xDeAjJx9O0jFY+1MyKU4aRVDmca54+SufUgFnW5+IyZtDGAftA8kBnKOJSLs3SoN8qlCEQb9xBqOPu1/Dw=="/>
         </item>
     </channel>
 </rss>
