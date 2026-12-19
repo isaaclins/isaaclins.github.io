@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.263</title>
-            <pubDate>Sat, 19 Dec 2026 07:22:33 +0100</pubDate>
-            <sparkle:version>274</sparkle:version>
-            <sparkle:shortVersionString>0.8.263</sparkle:shortVersionString>
+            <title>0.8.264</title>
+            <pubDate>Sat, 19 Dec 2026 10:10:04 +0100</pubDate>
+            <sparkle:version>275</sparkle:version>
+            <sparkle:shortVersionString>0.8.264</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.263
+            <description sparkle:format="plain-text"><![CDATA[0.8.264
+• The playing song in the queue can be selected with a click or with the arrow keys.
+• The selected playing song in the queue shows just the blue highlight, with no grey over it.
+• Clicking a song in the queue selects it immediately.
+
+0.8.263
 • The account row at the top of Settings shows the name of your signed-in account.
 • The output button in the player bar is now just its icon, like the buttons next to it.
 
@@ -693,12 +698,9 @@
 0.8.38
 • Dragging an Apple Music library pin now shows its cover.
 
-0.8.37
-• Pinned Apple Music playlists show their cover again, even while they stay saved.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.263/Wax-0.8.263.zip" length="22221531" type="application/octet-stream" sparkle:edSignature="z8SM3O94zjAu5WzK7OMxE5anUFhJQhUBMZddzFo8VWSyWznc5ZazuJvuZe6ggeGOm6bnBd3gunqhuyb5RC3mAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.264/Wax-0.8.264.zip" length="22242150" type="application/octet-stream" sparkle:edSignature="4xHTMCgpIQzKo1CijRqsQhvEIe9t8I4t3q1rl4VE9cg8GUZT61OsLqwmcQzn/GJLXExjba5hLruXmzbvplJvCQ=="/>
         </item>
     </channel>
 </rss>
