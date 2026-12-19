@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.264</title>
-            <pubDate>Sat, 19 Dec 2026 10:10:04 +0100</pubDate>
-            <sparkle:version>275</sparkle:version>
-            <sparkle:shortVersionString>0.8.264</sparkle:shortVersionString>
+            <title>0.8.265</title>
+            <pubDate>Sat, 19 Dec 2026 12:55:06 +0100</pubDate>
+            <sparkle:version>276</sparkle:version>
+            <sparkle:shortVersionString>0.8.265</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.264
+            <description sparkle:format="plain-text"><![CDATA[0.8.265
+• The pop-out player no longer shows up as a separate Lyrics window in window switchers like AltTab.
+
+0.8.264
 • The playing song in the queue can be selected with a click or with the arrow keys.
 • The selected playing song in the queue shows just the blue highlight, with no grey over it.
 • Clicking a song in the queue selects it immediately.
@@ -695,12 +698,9 @@
 0.8.41
 • Saved Apple Music songs that are explicit now show the Explicit label, and the clean-only setting hides them.
 
-0.8.38
-• Dragging an Apple Music library pin now shows its cover.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.264/Wax-0.8.264.zip" length="22242150" type="application/octet-stream" sparkle:edSignature="4xHTMCgpIQzKo1CijRqsQhvEIe9t8I4t3q1rl4VE9cg8GUZT61OsLqwmcQzn/GJLXExjba5hLruXmzbvplJvCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.265/Wax-0.8.265.zip" length="22241920" type="application/octet-stream" sparkle:edSignature="Agz4esTs1Un72E1ltabCjPRk/cU9p4dOIAIwx3ncbZUMvMZUIwUWlVbOwB8d5t6uZ4ZW5OZgn2uuvviUxg+dDA=="/>
         </item>
     </channel>
 </rss>
