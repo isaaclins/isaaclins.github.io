@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.262</title>
-            <pubDate>Sat, 19 Dec 2026 04:31:41 +0100</pubDate>
-            <sparkle:version>273</sparkle:version>
-            <sparkle:shortVersionString>0.8.262</sparkle:shortVersionString>
+            <title>0.8.263</title>
+            <pubDate>Sat, 19 Dec 2026 07:22:33 +0100</pubDate>
+            <sparkle:version>274</sparkle:version>
+            <sparkle:shortVersionString>0.8.263</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.262
+            <description sparkle:format="plain-text"><![CDATA[0.8.263
+• The account row at the top of Settings shows the name of your signed-in account.
+• The output button in the player bar is now just its icon, like the buttons next to it.
+
+0.8.262
 • Song lists keep the playing song's highlight the same width as the selected row.
 • Queue rows for the playing, selected and hovered song now line up in size and shape.
 • Song lists now highlight the row under your pointer.
@@ -692,12 +696,9 @@
 0.8.37
 • Pinned Apple Music playlists show their cover again, even while they stay saved.
 
-0.8.36
-• The command palette no longer shows a saved Apple Music playlist twice, once next to its catalog copy.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.262/Wax-0.8.262.zip" length="22195534" type="application/octet-stream" sparkle:edSignature="MsphN4N/1SxNicSX1K4Ah2YpyO4H3jwLQZH26nBE/s1L8vuAPNPEPc8bFdjYiMKCUZMYyGX4tpT70XFNWf18Ag=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.263/Wax-0.8.263.zip" length="22221531" type="application/octet-stream" sparkle:edSignature="z8SM3O94zjAu5WzK7OMxE5anUFhJQhUBMZddzFo8VWSyWznc5ZazuJvuZe6ggeGOm6bnBd3gunqhuyb5RC3mAw=="/>
         </item>
     </channel>
 </rss>
