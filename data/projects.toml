@@ -17,7 +17,7 @@
 #              one partial each in layouts/partials/home/stage-<kind>.html
 #              (chat = the lines it replays; the vault flow is in its partial)
 # Internal links start with "/", other isaaclins.com project sites
-# (/freesnitch/, /wax/, ...) are separate repos: use the full URL.
+# (/freefirewall/, /wax/, ...) are separate repos: use the full URL.
 
 [[commit]]
 id = "stewie"
@@ -172,7 +172,7 @@ why = "You land in a lobby and pick challenges with a nether star: shared hearts
 
 [[commit]]
 id = "freesnitch"
-name = "FreeSnitch"
+name = "FreeFirewall"
 color = "#34d399"
 date = "Aug 2026"
 hash = "cc88217"
@@ -188,17 +188,17 @@ why = "A free, open-source application firewall for macOS: rules per app, alerts
   v = "in 6 languages"
   [[commit.links]]
   label = "Download"
-  url = "https://isaaclins.com/freesnitch/"
+  url = "https://isaaclins.com/freefirewall/"
   primary = true
   [[commit.links]]
   label = "Source"
-  url = "https://github.com/isaaclins/freesnitch"
+  url = "https://github.com/isaaclins/freefirewall"
   [commit.stage]
   kind = "shot"
   img = "home/freesnitch.webp"
   width = 1600
   height = 870
-  alt = "FreeSnitch 1.0: apps with their traffic, a world map of where it goes and a summary"
+  alt = "FreeFirewall: apps with their traffic, a world map of where it goes and a summary"
 
 [[commit]]
 id = "pi-vault"
