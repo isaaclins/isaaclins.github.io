@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.260</title>
-            <pubDate>Tue, 15 Dec 2026 22:29:37 +0100</pubDate>
-            <sparkle:version>271</sparkle:version>
-            <sparkle:shortVersionString>0.8.260</sparkle:shortVersionString>
+            <title>0.8.261</title>
+            <pubDate>Sat, 19 Dec 2026 03:25:34 +0100</pubDate>
+            <sparkle:version>272</sparkle:version>
+            <sparkle:shortVersionString>0.8.261</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.260
+            <description sparkle:format="plain-text"><![CDATA[0.8.261
+• Buttons and filter pills across Wax now share the same glass look as the top bar.
+
+0.8.260
 • An open "You're up to date" alert is no longer logged as a freeze, and real freezes are still logged.
 • An error alert from saving a log copy no longer stops the rest of the app until you dismiss it.
 
@@ -690,12 +693,9 @@
 0.8.35
 • VoiceOver now stays inside the search palette while it is open, so it no longer reaches the page behind it.
 
-0.8.34
-• The play controls are centred in the player bar again.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.260/Wax-0.8.260.zip" length="22155531" type="application/octet-stream" sparkle:edSignature="vcLDh1LmXc+M2sAajmRocrZacHt02R8y6DENqRlTvANQf8OGQ4AKGw74pGPr3P6y+k7bYJdI9txHwXlQcA7zCg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.261/Wax-0.8.261.zip" length="22189913" type="application/octet-stream" sparkle:edSignature="K0JcFs2SsHLiyt5zmTqIiqE8sTKQbIx87PbHO2O1lI57DW6IeNUpfadzXHLBi73kugAiJ8f+K/ssHfVc6f8xBw=="/>
         </item>
     </channel>
 </rss>
