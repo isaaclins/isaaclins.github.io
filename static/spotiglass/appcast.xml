@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.261</title>
-            <pubDate>Sat, 19 Dec 2026 03:25:34 +0100</pubDate>
-            <sparkle:version>272</sparkle:version>
-            <sparkle:shortVersionString>0.8.261</sparkle:shortVersionString>
+            <title>0.8.262</title>
+            <pubDate>Sat, 19 Dec 2026 04:31:41 +0100</pubDate>
+            <sparkle:version>273</sparkle:version>
+            <sparkle:shortVersionString>0.8.262</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.261
+            <description sparkle:format="plain-text"><![CDATA[0.8.262
+• Song lists keep the playing song's highlight the same width as the selected row.
+• Queue rows for the playing, selected and hovered song now line up in size and shape.
+• Song lists now highlight the row under your pointer.
+
+0.8.261
 • Buttons and filter pills across Wax now share the same glass look as the top bar.
 
 0.8.260
@@ -690,12 +695,9 @@
 0.8.36
 • The command palette no longer shows a saved Apple Music playlist twice, once next to its catalog copy.
 
-0.8.35
-• VoiceOver now stays inside the search palette while it is open, so it no longer reaches the page behind it.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.261/Wax-0.8.261.zip" length="22189913" type="application/octet-stream" sparkle:edSignature="K0JcFs2SsHLiyt5zmTqIiqE8sTKQbIx87PbHO2O1lI57DW6IeNUpfadzXHLBi73kugAiJ8f+K/ssHfVc6f8xBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.262/Wax-0.8.262.zip" length="22195534" type="application/octet-stream" sparkle:edSignature="MsphN4N/1SxNicSX1K4Ah2YpyO4H3jwLQZH26nBE/s1L8vuAPNPEPc8bFdjYiMKCUZMYyGX4tpT70XFNWf18Ag=="/>
         </item>
     </channel>
 </rss>
