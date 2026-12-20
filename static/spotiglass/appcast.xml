@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.269</title>
-            <pubDate>Sat, 19 Dec 2026 19:21:52 +0100</pubDate>
-            <sparkle:version>280</sparkle:version>
-            <sparkle:shortVersionString>0.8.269</sparkle:shortVersionString>
+            <title>0.8.270</title>
+            <pubDate>Sun, 20 Dec 2026 22:21:32 +0100</pubDate>
+            <sparkle:version>281</sparkle:version>
+            <sparkle:shortVersionString>0.8.270</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.269
+            <description sparkle:format="plain-text"><![CDATA[0.8.270
+• With a look of your own, the selected row in the library and Settings sidebars now uses the look's color.
+
+0.8.269
 • After an update, Wax removes the old Wax EQ equalizer driver it left behind on some Macs.
 
 0.8.268
@@ -683,12 +686,9 @@
 • Apple Music no longer offers a song that can't play after you reopen the app.
 • When there's nothing to resume on Apple Music, the app now says so instead of doing nothing.
 
-0.8.45
-• Sound now goes back to your normal output device when the equalizer isn't processing anything, instead of staying routed through it.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.269/Wax-0.8.269.zip" length="22526922" type="application/octet-stream" sparkle:edSignature="lnlTe2Ci68IaxV6R46fodWEyf+Thcfy3IHYeuDlCXkNEREYdStBMEobEBR583tF290ooDHhvk9AQyGTQiftVAA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.270/Wax-0.8.270.zip" length="22681278" type="application/octet-stream" sparkle:edSignature="GD2zO+/LgOvueBylSF3QA5/xkvbUPWLLeaINKEbhZsQHX+54MUZ8ugyHr55qp8+5QTTUu+C7PbXku74XJZfUCg=="/>
         </item>
     </channel>
 </rss>
