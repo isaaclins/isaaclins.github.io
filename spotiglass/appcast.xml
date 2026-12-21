@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.275</title>
-            <pubDate>Mon, 21 Dec 2026 18:05:52 +0100</pubDate>
-            <sparkle:version>286</sparkle:version>
-            <sparkle:shortVersionString>0.8.275</sparkle:shortVersionString>
+            <title>0.8.276</title>
+            <pubDate>Mon, 21 Dec 2026 18:40:39 +0100</pubDate>
+            <sparkle:version>287</sparkle:version>
+            <sparkle:shortVersionString>0.8.276</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.275
+            <description sparkle:format="plain-text"><![CDATA[0.8.276
+• Albums waiting to be removed from Music stay removed, even after you remove hundreds of other songs or albums.
+
+0.8.275
 • Edit Look… opens faster.
 • Play/Pause in the pop-out window responds faster, even when the Mac is busy.
 
@@ -688,12 +691,9 @@
 • Spotify sign-in stays active through brief network drops and Spotify rate limits instead of signing you out.
 • Reconnecting to Spotify no longer discards a sign-in that still works.
 
-0.8.53
-• Your settings, shortcuts and pins are no longer wiped out when one entry can't be read. Wax keeps a copy of the unreadable file first.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.275/Wax-0.8.275.zip" length="23002517" type="application/octet-stream" sparkle:edSignature="vdIo1O01kcNqnj05cvrOIzyfgR3pL/QJi52WdCUy1mkQE7rro4DGByeQp6AFgCZyOed1xhZPZOYStdNKLPdSBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.276/Wax-0.8.276.zip" length="23002534" type="application/octet-stream" sparkle:edSignature="g4wPNpuuft6zNVYXyhwDwBnoQ9MiIpQnVOW9gVpxfXedRecbvSeU/Q4K1eTS/FuuPWBLLu9iHWqVIApMLBlTAw=="/>
         </item>
     </channel>
 </rss>
