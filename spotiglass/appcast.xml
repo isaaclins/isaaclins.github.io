@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.270</title>
-            <pubDate>Sun, 20 Dec 2026 22:21:32 +0100</pubDate>
-            <sparkle:version>281</sparkle:version>
-            <sparkle:shortVersionString>0.8.270</sparkle:shortVersionString>
+            <title>0.8.271</title>
+            <pubDate>Mon, 21 Dec 2026 01:28:57 +0100</pubDate>
+            <sparkle:version>282</sparkle:version>
+            <sparkle:shortVersionString>0.8.271</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.270
+            <description sparkle:format="plain-text"><![CDATA[0.8.271
+• Albums you just added can be removed again straight away, and the removal finishes once Music has the songs.
+• If Music on this Mac doesn't have an album's songs, the message says why and what you can do about it.
+
+0.8.270
 • With a look of your own, the selected row in the library and Settings sidebars now uses the look's color.
 
 0.8.269
@@ -682,13 +686,9 @@
 0.8.48
 • Apple Music playback no longer stops, cuts out or speeds up.
 
-0.8.46
-• Apple Music no longer offers a song that can't play after you reopen the app.
-• When there's nothing to resume on Apple Music, the app now says so instead of doing nothing.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.270/Wax-0.8.270.zip" length="22681278" type="application/octet-stream" sparkle:edSignature="GD2zO+/LgOvueBylSF3QA5/xkvbUPWLLeaINKEbhZsQHX+54MUZ8ugyHr55qp8+5QTTUu+C7PbXku74XJZfUCg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.271/Wax-0.8.271.zip" length="22807838" type="application/octet-stream" sparkle:edSignature="9hO3v1Lzn1c4uDWVzbMyXF4Q8FvutDiKY4dY8JQabCFyPAPHCfNaSvfN0Dh6RADYJk4C7z3S5t3x5jNvyimFAg=="/>
         </item>
     </channel>
 </rss>
