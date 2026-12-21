@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.272</title>
-            <pubDate>Mon, 21 Dec 2026 05:37:56 +0100</pubDate>
-            <sparkle:version>283</sparkle:version>
-            <sparkle:shortVersionString>0.8.272</sparkle:shortVersionString>
+            <title>0.8.273</title>
+            <pubDate>Mon, 21 Dec 2026 05:53:59 +0100</pubDate>
+            <sparkle:version>284</sparkle:version>
+            <sparkle:shortVersionString>0.8.273</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.272
+            <description sparkle:format="plain-text"><![CDATA[0.8.273
+• Removing several songs from Liked Songs works again, even when some were just added.
+• Songs you just added and removed from Liked Songs are removed once Music on this Mac catches up, and you're told if it never does.
+
+0.8.272
 • Clicking the playing song in the queue, or moving up to it from Up next, responds instantly again.
 
 0.8.271
@@ -683,12 +687,9 @@
 0.8.50
 • When the equalizer can't start, Wax now tells you why it's off.
 
-0.8.49
-• The app is now called Wax, and it keeps receiving updates from your existing install.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.272/Wax-0.8.272.zip" length="22822707" type="application/octet-stream" sparkle:edSignature="vTq4AcsDHf1OrjDpp6KSZLrIZUQFaCktDFK2ZZUuHITtlMqus3QLUsmTb2VEo0xpnAyFvNiSWndgqBcLRzdvBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.273/Wax-0.8.273.zip" length="22978751" type="application/octet-stream" sparkle:edSignature="Uhixt5VLU9Jgk2rqbmdcEDdqWH/4cZlAIqviSqyhwwFXPshgOJuX0Xe/2jFuJpAa3pdliOZtRQ4XULRMbjbHBg=="/>
         </item>
     </channel>
 </rss>
