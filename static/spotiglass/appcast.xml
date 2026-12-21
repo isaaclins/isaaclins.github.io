@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.271</title>
-            <pubDate>Mon, 21 Dec 2026 01:28:57 +0100</pubDate>
-            <sparkle:version>282</sparkle:version>
-            <sparkle:shortVersionString>0.8.271</sparkle:shortVersionString>
+            <title>0.8.272</title>
+            <pubDate>Mon, 21 Dec 2026 05:37:56 +0100</pubDate>
+            <sparkle:version>283</sparkle:version>
+            <sparkle:shortVersionString>0.8.272</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.271
+            <description sparkle:format="plain-text"><![CDATA[0.8.272
+• Clicking the playing song in the queue, or moving up to it from Up next, responds instantly again.
+
+0.8.271
 • Albums you just added can be removed again straight away, and the removal finishes once Music has the songs.
 • If Music on this Mac doesn't have an album's songs, the message says why and what you can do about it.
 
@@ -683,12 +686,9 @@
 0.8.49
 • The app is now called Wax, and it keeps receiving updates from your existing install.
 
-0.8.48
-• Apple Music playback no longer stops, cuts out or speeds up.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.271/Wax-0.8.271.zip" length="22807838" type="application/octet-stream" sparkle:edSignature="9hO3v1Lzn1c4uDWVzbMyXF4Q8FvutDiKY4dY8JQabCFyPAPHCfNaSvfN0Dh6RADYJk4C7z3S5t3x5jNvyimFAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.272/Wax-0.8.272.zip" length="22822707" type="application/octet-stream" sparkle:edSignature="vTq4AcsDHf1OrjDpp6KSZLrIZUQFaCktDFK2ZZUuHITtlMqus3QLUsmTb2VEo0xpnAyFvNiSWndgqBcLRzdvBA=="/>
         </item>
     </channel>
 </rss>
