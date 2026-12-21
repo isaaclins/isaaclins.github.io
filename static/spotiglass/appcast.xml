@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.276</title>
-            <pubDate>Mon, 21 Dec 2026 18:40:39 +0100</pubDate>
-            <sparkle:version>287</sparkle:version>
-            <sparkle:shortVersionString>0.8.276</sparkle:shortVersionString>
+            <title>0.8.277</title>
+            <pubDate>Mon, 21 Dec 2026 20:42:08 +0100</pubDate>
+            <sparkle:version>288</sparkle:version>
+            <sparkle:shortVersionString>0.8.277</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.276
+            <description sparkle:format="plain-text"><![CDATA[0.8.277
+• Albums waiting to be removed check Music less often, so they no longer keep asking it for the same songs.
+• An album that Music on this Mac can't remove now says why and how to fix it.
+
+0.8.276
 • Albums waiting to be removed from Music stay removed, even after you remove hundreds of other songs or albums.
 
 0.8.275
@@ -687,13 +691,9 @@
 • You can select several songs at once in every list and act on them together.
 • Removed songs can be brought back with undo.
 
-0.8.55
-• Spotify sign-in stays active through brief network drops and Spotify rate limits instead of signing you out.
-• Reconnecting to Spotify no longer discards a sign-in that still works.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.276/Wax-0.8.276.zip" length="23002534" type="application/octet-stream" sparkle:edSignature="g4wPNpuuft6zNVYXyhwDwBnoQ9MiIpQnVOW9gVpxfXedRecbvSeU/Q4K1eTS/FuuPWBLLu9iHWqVIApMLBlTAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.277/Wax-0.8.277.zip" length="23020692" type="application/octet-stream" sparkle:edSignature="Ut/s3763JdKpLbwCykkCa0idxERbhGrvl2UlT+lvaQ50PJZ9QaSAzruqwvArTpeNpGBXDGCZVYRsGG6sge+8DA=="/>
         </item>
     </channel>
 </rss>
