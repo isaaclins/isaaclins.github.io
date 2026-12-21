@@ -3,12 +3,18 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.273</title>
-            <pubDate>Mon, 21 Dec 2026 05:53:59 +0100</pubDate>
-            <sparkle:version>284</sparkle:version>
-            <sparkle:shortVersionString>0.8.273</sparkle:shortVersionString>
+            <title>0.8.274</title>
+            <pubDate>Mon, 21 Dec 2026 16:10:34 +0100</pubDate>
+            <sparkle:version>285</sparkle:version>
+            <sparkle:shortVersionString>0.8.274</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.273
+            <description sparkle:format="plain-text"><![CDATA[0.8.274
+• Adding an album in Apple Music no longer fills Liked Songs with its songs, and Liked Songs shows only the songs you favourited.
+• Albums you add to your library now show in a new Albums section in the sidebar.
+• The album button now reads Add to Library.
+• Unliking a song no longer asks whether to remove it from your library.
+
+0.8.273
 • Removing several songs from Liked Songs works again, even when some were just added.
 • Songs you just added and removed from Liked Songs are removed once Music on this Mac catches up, and you're told if it never does.
 
@@ -684,12 +690,9 @@
 0.8.52
 • When your queue runs out on Apple Music, it keeps playing new songs in the style of what you were just listening to.
 
-0.8.50
-• When the equalizer can't start, Wax now tells you why it's off.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.273/Wax-0.8.273.zip" length="22978751" type="application/octet-stream" sparkle:edSignature="Uhixt5VLU9Jgk2rqbmdcEDdqWH/4cZlAIqviSqyhwwFXPshgOJuX0Xe/2jFuJpAa3pdliOZtRQ4XULRMbjbHBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.274/Wax-0.8.274.zip" length="22947149" type="application/octet-stream" sparkle:edSignature="9oWjCS0AYqwnZYmvAAk4aqUAYgP2ULg2lREmM3SQrH2Vj6r3RndC8+O/n+7Qun16pAXQHgayEp6wqk46VD4vBw=="/>
         </item>
     </channel>
 </rss>
