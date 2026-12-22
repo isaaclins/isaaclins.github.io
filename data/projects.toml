@@ -171,7 +171,8 @@ why = "You land in a lobby and pick challenges with a nether star: shared hearts
   caption = "The lobby, in game"
 
 [[commit]]
-id = "freesnitch"
+id = "freefirewall"
+aliases = ["freesnitch"]
 name = "FreeFirewall"
 color = "#34d399"
 date = "Aug 2026"
@@ -195,9 +196,9 @@ why = "A free, open-source application firewall for macOS: rules per app, alerts
   url = "https://github.com/isaaclins/freefirewall"
   [commit.stage]
   kind = "shot"
-  img = "home/freesnitch.webp"
+  img = "home/freefirewall.webp"
   width = 1600
-  height = 870
+  height = 978
   alt = "FreeFirewall: apps with their traffic, a world map of where it goes and a summary"
 
 [[commit]]

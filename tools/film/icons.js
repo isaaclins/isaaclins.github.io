@@ -109,7 +109,7 @@
     return '';
   });
 
-  // FreeSnitch: a shield with a check.
+  // FreeFirewall: a shield with a check.
   const CHECK = new Set(['4,8', '4,9', '5,9', '5,10', '6,10', '6,11', '7,10', '7,9', '8,9', '8,8', '9,8', '9,7', '10,7', '10,6', '11,6', '11,5']);
   const SHIELD = fromShape((px, py, x, y) => {
     if (py < 1.2 || py > 15) return '';
@@ -152,7 +152,7 @@
     navigator: { k: K, L: '#8fb1ff', w: '#ecebe7', c: '#ffd36b', d: '#4a6fe0' },
     'demo-video': { k: K, w: '#ecebe7', y: '#f5b83d', Y: '#c98a17' },
     minecraft: { k: K, g: '#79c94a', G: '#559c33', H: '#467f2a', d: '#916038', D: '#6f4727', E: '#55361d' },
-    freesnitch: { k: K, m: '#34d399', M: '#1ea372', w: '#f5f4ef' },
+    freefirewall: { k: K, m: '#34d399', M: '#1ea372', w: '#f5f4ef' },
     'pi-vault': { k: K, c: '#3fd0ff', C: '#1f9ccb', s: '#d4d3cd', S: '#8f8e88' },
     wax: { k: K, v: '#1c1c22', V: '#2b2b34', h: '#6a6a78', p: '#e8522b', P: '#b83d1c' },
   };
@@ -170,7 +170,7 @@
       case 'navigator': rows = HOUSE; break;
       case 'demo-video': rows = CLAP; break;
       case 'minecraft': rows = GRASS; break;
-      case 'freesnitch': rows = SHIELD; break;
+      case 'freefirewall': rows = SHIELD; break;
       case 'pi-vault': rows = LOCK; break;
       case 'wax': rows = vinyl(t); break;
       default: throw new Error('no icon ' + name);
@@ -184,7 +184,7 @@
     { id: 'navigator', name: 'Rental Law Navigator', hash: '417d035' },
     { id: 'demo-video', name: 'demo-video-skill', hash: '1b623a3' },
     { id: 'minecraft', name: 'Challenge Server', hash: '851cf10' },
-    { id: 'freesnitch', name: 'FreeSnitch', hash: 'cc88217' },
+    { id: 'freefirewall', name: 'FreeFirewall', hash: 'cc88217' },
     { id: 'pi-vault', name: 'pi-vault', hash: '977842a' },
     { id: 'wax', name: 'Wax', hash: 'c4b5615' },
   ];
