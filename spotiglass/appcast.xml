@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.280</title>
-            <pubDate>Tue, 22 Dec 2026 05:51:18 +0100</pubDate>
-            <sparkle:version>291</sparkle:version>
-            <sparkle:shortVersionString>0.8.280</sparkle:shortVersionString>
+            <title>0.8.281</title>
+            <pubDate>Tue, 22 Dec 2026 06:06:13 +0100</pubDate>
+            <sparkle:version>292</sparkle:version>
+            <sparkle:shortVersionString>0.8.281</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.280
+            <description sparkle:format="plain-text"><![CDATA[0.8.281
+• The app no longer reacts to audio output changes after it has stopped watching them.
+
+0.8.280
 • Choose the font Wax uses in Settings › Appearance, including any font installed on your Mac.
 
 0.8.279
@@ -686,12 +689,9 @@
 0.8.63
 • Screenshot mode now resizes its time window correctly on Spotify playlists with 1000 songs.
 
-0.8.62
-• Pause and play now show right away when you use the media keys or in long lists, instead of still saying "playing" for 20+ seconds.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.280/Wax-0.8.280.zip" length="23430202" type="application/octet-stream" sparkle:edSignature="drE2me1TDRhYSytxm8Y43mYT3pgLcN6F2n6IsAEuA9i/0GMThzbQMsFZbbmplEZfh9xYbEKpItMuJ/SAbpvyBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.281/Wax-0.8.281.zip" length="23442635" type="application/octet-stream" sparkle:edSignature="GRnVNc34ZUfo5cG6QtDKjs4jzeCrIlwrCdcG4Haps7RU7Ro2GxAwJqjoSmDZKO+RaGzeCMf6AMitN/ATOOOEDg=="/>
         </item>
     </channel>
 </rss>
