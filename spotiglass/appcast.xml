@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.285</title>
-            <pubDate>Tue, 22 Dec 2026 22:35:48 +0100</pubDate>
-            <sparkle:version>296</sparkle:version>
-            <sparkle:shortVersionString>0.8.285</sparkle:shortVersionString>
+            <title>0.8.286</title>
+            <pubDate>Tue, 22 Dec 2026 23:00:59 +0100</pubDate>
+            <sparkle:version>297</sparkle:version>
+            <sparkle:shortVersionString>0.8.286</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.285
+            <description sparkle:format="plain-text"><![CDATA[0.8.286
+• Focus rings on search results are no longer cut off at the top or bottom edge.
+
+0.8.285
 • Selecting the playing song in the queue responds at once, even when your Mac is busy.
 • The queue's title, song count, ∞ button and Autoplay line follow the app's language right away.
 • VoiceOver users can open the menu of any song in the queue.
@@ -690,12 +693,9 @@
 0.8.71
 • Next and previous now show the new song right away instead of waiting for Spotify to report it.
 
-0.8.69
-• When something fails to load, Wax now says it failed instead of showing "No results" or an empty playlist.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.285/Wax-0.8.285.zip" length="23463655" type="application/octet-stream" sparkle:edSignature="40f6dOL+VCrqfiKLM4BCSZXts/fYB1lChisJZVAqcAqgvK4XLhjVtBK1S8XQVXs98Loa7iX4f/8n0pTwA0fiCg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.286/Wax-0.8.286.zip" length="23493497" type="application/octet-stream" sparkle:edSignature="loOs3EbAwbfsu9W4iwsWTRUwxIMIK5CwmZi1WWZy5aGsBWxeELbgnpR2Nj9CHxex19r4lcbA9GLG92sxlmOjCQ=="/>
         </item>
     </channel>
 </rss>
