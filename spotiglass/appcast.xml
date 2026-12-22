@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.279</title>
-            <pubDate>Tue, 22 Dec 2026 04:41:05 +0100</pubDate>
-            <sparkle:version>290</sparkle:version>
-            <sparkle:shortVersionString>0.8.279</sparkle:shortVersionString>
+            <title>0.8.280</title>
+            <pubDate>Tue, 22 Dec 2026 05:51:18 +0100</pubDate>
+            <sparkle:version>291</sparkle:version>
+            <sparkle:shortVersionString>0.8.280</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.279
+            <description sparkle:format="plain-text"><![CDATA[0.8.280
+• Choose the font Wax uses in Settings › Appearance, including any font installed on your Mac.
+
+0.8.279
 • The equalizer's keyboard focus ring follows your look's accent color.
 • Focus rings in Edit Look follow your look's accent color.
 
@@ -686,13 +689,9 @@
 0.8.62
 • Pause and play now show right away when you use the media keys or in long lists, instead of still saying "playing" for 20+ seconds.
 
-0.8.60
-• Hold the lyrics and drag the line being sung into the middle to fix a song's lyric timing, and the fix is saved for each song.
-• Clicking a lyrics line now jumps to the right spot when a song has a timing shift.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.279/Wax-0.8.279.zip" length="23064022" type="application/octet-stream" sparkle:edSignature="Z1t5DIjHBeqiH+41Eukm8ysqo4NTwCJF8vw4Rq7ejOLNLSndzTjd9tGt1uk9xfLJqMJYHhqFLrQa31GeUQQbBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.280/Wax-0.8.280.zip" length="23430202" type="application/octet-stream" sparkle:edSignature="drE2me1TDRhYSytxm8Y43mYT3pgLcN6F2n6IsAEuA9i/0GMThzbQMsFZbbmplEZfh9xYbEKpItMuJ/SAbpvyBw=="/>
         </item>
     </channel>
 </rss>
