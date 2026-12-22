@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.283</title>
-            <pubDate>Tue, 22 Dec 2026 19:52:11 +0100</pubDate>
-            <sparkle:version>294</sparkle:version>
-            <sparkle:shortVersionString>0.8.283</sparkle:shortVersionString>
+            <title>0.8.284</title>
+            <pubDate>Tue, 22 Dec 2026 21:10:23 +0100</pubDate>
+            <sparkle:version>295</sparkle:version>
+            <sparkle:shortVersionString>0.8.284</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.283
+            <description sparkle:format="plain-text"><![CDATA[0.8.284
+• Search result rows show a focus ring when you move to them with the keyboard.
+
+0.8.283
 • With a look of your own, the focus ring on song rows uses the look's color instead of macOS blue.
 
 0.8.282
@@ -685,13 +688,9 @@
 0.8.68
 • Removing a song from a long Apple Music playlist now removes the copy you picked, and your edits stay correct while the rest of the list loads.
 
-0.8.66
-• Wax now tells you when Apple Music isn't signed in, instead of showing an empty library.
-• After signing in to Apple Music, your playlists and covers appear right away, without restarting Wax.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.283/Wax-0.8.283.zip" length="23465020" type="application/octet-stream" sparkle:edSignature="dKzO95wl0mJaNsPIDBDhZS2ua125RRyE0Wr9YAu7gI1lIyN1bSmITWkpVzqwW4Sgxc6ugyHaAzSe82rJNVscBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.284/Wax-0.8.284.zip" length="23468384" type="application/octet-stream" sparkle:edSignature="ihEXs/EmRFHTDKO3oQdJe5unFPjixg0zp1XHbfH/E++NYp24uCrIvm0+booxyYOyK9nnEEAWV/zQ34qPd/HpDw=="/>
         </item>
     </channel>
 </rss>
