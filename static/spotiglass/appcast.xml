@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.278</title>
-            <pubDate>Mon, 21 Dec 2026 23:03:05 +0100</pubDate>
-            <sparkle:version>289</sparkle:version>
-            <sparkle:shortVersionString>0.8.278</sparkle:shortVersionString>
+            <title>0.8.279</title>
+            <pubDate>Tue, 22 Dec 2026 04:41:05 +0100</pubDate>
+            <sparkle:version>290</sparkle:version>
+            <sparkle:shortVersionString>0.8.279</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.278
+            <description sparkle:format="plain-text"><![CDATA[0.8.279
+• The equalizer's keyboard focus ring follows your look's accent color.
+• Focus rings in Edit Look follow your look's accent color.
+
+0.8.278
 • Wax shows its main window when it launches in the background after a crash or force quit.
 
 0.8.277
@@ -686,12 +690,9 @@
 • Hold the lyrics and drag the line being sung into the middle to fix a song's lyric timing, and the fix is saved for each song.
 • Clicking a lyrics line now jumps to the right spot when a song has a timing shift.
 
-0.8.59
-• Clicking a song's artist now opens that artist's own page, not the first search result.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.278/Wax-0.8.278.zip" length="23033244" type="application/octet-stream" sparkle:edSignature="Q0ozw5f+NFIfi959qZfAIsKOMf36JHjJsSkqRiKegk9S5mlt1wOAUqCab1whu2yb/CrjrWuOtqIyyHoI13f6Bg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.279/Wax-0.8.279.zip" length="23064022" type="application/octet-stream" sparkle:edSignature="Z1t5DIjHBeqiH+41Eukm8ysqo4NTwCJF8vw4Rq7ejOLNLSndzTjd9tGt1uk9xfLJqMJYHhqFLrQa31GeUQQbBg=="/>
         </item>
     </channel>
 </rss>
