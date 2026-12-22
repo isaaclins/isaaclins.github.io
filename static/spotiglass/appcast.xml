@@ -3,12 +3,20 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.284</title>
-            <pubDate>Tue, 22 Dec 2026 21:10:23 +0100</pubDate>
-            <sparkle:version>295</sparkle:version>
-            <sparkle:shortVersionString>0.8.284</sparkle:shortVersionString>
+            <title>0.8.285</title>
+            <pubDate>Tue, 22 Dec 2026 22:35:48 +0100</pubDate>
+            <sparkle:version>296</sparkle:version>
+            <sparkle:shortVersionString>0.8.285</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.284
+            <description sparkle:format="plain-text"><![CDATA[0.8.285
+• Selecting the playing song in the queue responds at once, even when your Mac is busy.
+• The queue's title, song count, ∞ button and Autoplay line follow the app's language right away.
+• VoiceOver users can open the menu of any song in the queue.
+• You can remove selected upcoming songs from the menu of the playing song in the queue.
+• Play Now on a selection of songs plays the first song you selected.
+• The queue row whose menu is open gets an outline, as in the song lists.
+
+0.8.284
 • Search result rows show a focus ring when you move to them with the keyboard.
 
 0.8.283
@@ -685,12 +693,9 @@
 0.8.69
 • When something fails to load, Wax now says it failed instead of showing "No results" or an empty playlist.
 
-0.8.68
-• Removing a song from a long Apple Music playlist now removes the copy you picked, and your edits stay correct while the rest of the list loads.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.284/Wax-0.8.284.zip" length="23468384" type="application/octet-stream" sparkle:edSignature="ihEXs/EmRFHTDKO3oQdJe5unFPjixg0zp1XHbfH/E++NYp24uCrIvm0+booxyYOyK9nnEEAWV/zQ34qPd/HpDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.285/Wax-0.8.285.zip" length="23463655" type="application/octet-stream" sparkle:edSignature="40f6dOL+VCrqfiKLM4BCSZXts/fYB1lChisJZVAqcAqgvK4XLhjVtBK1S8XQVXs98Loa7iX4f/8n0pTwA0fiCg=="/>
         </item>
     </channel>
 </rss>
