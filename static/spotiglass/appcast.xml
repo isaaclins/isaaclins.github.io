@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.282</title>
-            <pubDate>Tue, 22 Dec 2026 16:46:43 +0100</pubDate>
-            <sparkle:version>293</sparkle:version>
-            <sparkle:shortVersionString>0.8.282</sparkle:shortVersionString>
+            <title>0.8.283</title>
+            <pubDate>Tue, 22 Dec 2026 19:52:11 +0100</pubDate>
+            <sparkle:version>294</sparkle:version>
+            <sparkle:shortVersionString>0.8.283</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.282
+            <description sparkle:format="plain-text"><![CDATA[0.8.283
+• With a look of your own, the focus ring on song rows uses the look's color instead of macOS blue.
+
+0.8.282
 • The equalizer keeps filtering when the Mac's sound service restarts, without you doing anything.
 
 0.8.281
@@ -686,12 +689,9 @@
 • Wax now tells you when Apple Music isn't signed in, instead of showing an empty library.
 • After signing in to Apple Music, your playlists and covers appear right away, without restarting Wax.
 
-0.8.65
-• Menu bar commands now act on the tracks you select in Home's top tracks.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.282/Wax-0.8.282.zip" length="23464608" type="application/octet-stream" sparkle:edSignature="UvwOz4kKwznepPj/fyZslM/yp/WXFxaLAC5KZUTqCBQQkodiyhUOthjFR8ZoLaS4f24Dyeg8rmnXj+srMrT1BQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.283/Wax-0.8.283.zip" length="23465020" type="application/octet-stream" sparkle:edSignature="dKzO95wl0mJaNsPIDBDhZS2ua125RRyE0Wr9YAu7gI1lIyN1bSmITWkpVzqwW4Sgxc6ugyHaAzSe82rJNVscBw=="/>
         </item>
     </channel>
 </rss>
