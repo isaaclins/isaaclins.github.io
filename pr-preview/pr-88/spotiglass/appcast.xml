@@ -3,12 +3,170 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.233</title>
-            <pubDate>Thu, 10 Dec 2026 14:20:41 +0100</pubDate>
-            <sparkle:version>244</sparkle:version>
-            <sparkle:shortVersionString>0.8.233</sparkle:shortVersionString>
+            <title>0.8.278</title>
+            <pubDate>Mon, 21 Dec 2026 23:03:05 +0100</pubDate>
+            <sparkle:version>289</sparkle:version>
+            <sparkle:shortVersionString>0.8.278</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.233
+            <description sparkle:format="plain-text"><![CDATA[0.8.278
+• Wax shows its main window when it launches in the background after a crash or force quit.
+
+0.8.277
+• Albums waiting to be removed check Music less often, so they no longer keep asking it for the same songs.
+• An album that Music on this Mac can't remove now says why and how to fix it.
+
+0.8.276
+• Albums waiting to be removed from Music stay removed, even after you remove hundreds of other songs or albums.
+
+0.8.275
+• Edit Look… opens faster.
+• Play/Pause in the pop-out window responds faster, even when the Mac is busy.
+
+0.8.274
+• Adding an album in Apple Music no longer fills Liked Songs with its songs, and Liked Songs shows only the songs you favourited.
+• Albums you add to your library now show in a new Albums section in the sidebar.
+• The album button now reads Add to Library.
+• Unliking a song no longer asks whether to remove it from your library.
+
+0.8.273
+• Removing several songs from Liked Songs works again, even when some were just added.
+• Songs you just added and removed from Liked Songs are removed once Music on this Mac catches up, and you're told if it never does.
+
+0.8.272
+• Clicking the playing song in the queue, or moving up to it from Up next, responds instantly again.
+
+0.8.271
+• Albums you just added can be removed again straight away, and the removal finishes once Music has the songs.
+• If Music on this Mac doesn't have an album's songs, the message says why and what you can do about it.
+
+0.8.270
+• With a look of your own, the selected row in the library and Settings sidebars now uses the look's color.
+
+0.8.269
+• After an update, Wax removes the old Wax EQ equalizer driver it left behind on some Macs.
+
+0.8.268
+• The equalizer now filters only Wax's music, with no admin password or driver, and macOS asks one permission question the first time you turn it on.
+
+0.8.267
+• In unfocused song lists and the queue, the selected song now shows in soft blue instead of looking like the playing song.
+
+0.8.266
+• You can now make Wax your own look with colors, transparency and grain from the View menu, the command palette, or Settings › Appearance.
+
+0.8.265
+• The pop-out player no longer shows up as a separate Lyrics window in window switchers like AltTab.
+
+0.8.264
+• The playing song in the queue can be selected with a click or with the arrow keys.
+• The selected playing song in the queue shows just the blue highlight, with no grey over it.
+• Clicking a song in the queue selects it immediately.
+
+0.8.263
+• The account row at the top of Settings shows the name of your signed-in account.
+• The output button in the player bar is now just its icon, like the buttons next to it.
+
+0.8.262
+• Song lists keep the playing song's highlight the same width as the selected row.
+• Queue rows for the playing, selected and hovered song now line up in size and shape.
+• Song lists now highlight the row under your pointer.
+
+0.8.261
+• Buttons and filter pills across Wax now share the same glass look as the top bar.
+
+0.8.260
+• An open "You're up to date" alert is no longer logged as a freeze, and real freezes are still logged.
+• An error alert from saving a log copy no longer stops the rest of the app until you dismiss it.
+
+0.8.259
+• Wax no longer checks Spotify when you only use Apple Music, so it stays quiet and error-free.
+
+0.8.258
+• Wax stalls less at launch, so the window appears sooner.
+• Spotify's hidden player starts later, so the main window can appear sooner at launch.
+
+0.8.257
+• Sidebar tiles, covers and pinned artists are now the same size and shape.
+• Search, Home and Liked Songs in the sidebar now share one blue tile and symbol style.
+
+0.8.256
+• When Apple Music can't play a song, Wax stops there and says so instead of skipping ahead.
+
+0.8.255
+• Playlist descriptions in Apple Music show again after you sign out or switch Apple Accounts.
+
+0.8.254
+• Album notes stay on the page when the catalog can't be reached, such as when you're offline.
+• An open Spotify playlist shows an edited or deleted description after your playlists refresh, without reopening it.
+• Opening an Apple Music playlist whose name matches another playlist no longer reloads your whole playlist list each time.
+
+0.8.253
+• Playlist and album pages show their description or notes under the name, with More for long text.
+
+0.8.252
+• Deleting a song from a long playlist now closes the gap right away.
+• Dragging a song to a new place in a long playlist now updates almost instantly.
+
+0.8.251
+• Dropping songs on a big Spotify playlist a second time in a row is quick now.
+
+0.8.250
+• Adding songs a playlist already has now asks whether to add them again or skip them.
+
+0.8.249
+• Dragging songs in an Apple Music playlist now tells you when Music quit partway through, and holds back further edits until the playlist's real order has been read.
+• A slow playlist read can no longer turn editing back on for an out-of-date Apple Music playlist after a failed reorder.
+
+0.8.248
+• Moving songs again after a partly failed move or add no longer adds songs twice.
+
+0.8.247
+• Lyrics open on the current line when you reopen them, even after you scrolled away before closing.
+
+0.8.246
+• Go to Artist on a saved Apple Music song now lists each credited artist, so you can pick which one to open.
+
+0.8.245
+• Go to Artist lists each artist for songs in long lists, not just the whole credit.
+
+0.8.244
+• Song counts of 1,000 or more now show a thousands separator in your app language, like 2,000 tracks.
+
+0.8.243
+• Dropping an album, artist, playlist or song in the gap between Library rows now pins it right there.
+
+0.8.242
+• Signing out or switching services now stops song menu lookups for the old account right away.
+
+0.8.241
+• Spotify playlists that hold a song twice only let you remove or move it when you select every copy.
+
+0.8.240
+• Dragging songs onto sidebar playlists works every time, and a drag ends when you let go.
+
+0.8.239
+• You can drag albums and playlists from Home into Library to pin them.
+• You can drag artist, album and playlist cards from search results to Library to pin them.
+• Drop an album on one of your playlists to add all of its songs in order.
+• Pressing a Recently played or search card now shrinks just its cover and title.
+
+0.8.238
+• Moving songs out of a playlist works again when someone else has changed that playlist in the meantime.
+• Removing a song while a move out of the same playlist is still finishing removes the song you picked.
+
+0.8.237
+• Add to Queue on a long playlist now adds up to 100 playable songs, even when many of the first ones are local files or unavailable.
+
+0.8.236
+• Songs you remove from a playlist disappear at once, and come back with a message if the service refuses.
+
+0.8.235
+• Drag any edge or corner of the pop-out lyrics window to resize it.
+
+0.8.234
+• Remove from this playlist works on your own Spotify playlists, and Delete removes the selected songs there too.
+
+0.8.233
 • Typing right after ⌘K goes straight into the command palette, even when the app is busy.
 
 0.8.232
@@ -531,163 +689,9 @@
 0.8.59
 • Clicking a song's artist now opens that artist's own page, not the first search result.
 
-0.8.56
-• You can now remove songs from the queue.
-• You can select several songs at once in every list and act on them together.
-• Removed songs can be brought back with undo.
-
-0.8.55
-• Spotify sign-in stays active through brief network drops and Spotify rate limits instead of signing you out.
-• Reconnecting to Spotify no longer discards a sign-in that still works.
-
-0.8.53
-• Your settings, shortcuts and pins are no longer wiped out when one entry can't be read. Wax keeps a copy of the unreadable file first.
-
-0.8.52
-• When your queue runs out on Apple Music, it keeps playing new songs in the style of what you were just listening to.
-
-0.8.50
-• When the equalizer can't start, Wax now tells you why it's off.
-
-0.8.49
-• The app is now called Wax, and it keeps receiving updates from your existing install.
-
-0.8.48
-• Apple Music playback no longer stops, cuts out or speeds up.
-
-0.8.46
-• Apple Music no longer offers a song that can't play after you reopen the app.
-• When there's nothing to resume on Apple Music, the app now says so instead of doing nothing.
-
-0.8.45
-• Sound now goes back to your normal output device when the equalizer isn't processing anything, instead of staying routed through it.
-
-0.8.44
-• Apple Music artist pages no longer show the clean and explicit versions of an album as two identical tiles. Each edition now gets its own tile, and the explicit one is marked Explicit.
-
-0.8.43
-• Apple Music artist pages list each album once, even when Apple repeats it on their page.
-
-0.8.42
-• Messages already on screen, like the device-lost line and sign-in errors, now switch language along with the rest of the app.
-• The sidebar stays below the window buttons when you change the language while the app is open.
-• Changing the language no longer sends you back to Home.
-• Apple Music previews show the right copies when several edits to the same song come in quickly.
-• Retry after a failed Spotify command runs that command again.
-• You can reorder tracks in a playlist by dragging them.
-• Items without a name show their placeholder in German and Spanish too.
-• Connect Playback is no longer offered for Apple Music.
-• The bar above Home is empty now instead of saying Spotiglass.
-• Screenshot mode no longer changes your saved Spotify settings.
-• Unavailable playlist rows explain why in German and Spanish.
-• The song info and the headphones button are centred in the player bar.
-• Keyboard settings work like Raycast's, and the Disconnect Spotify row is gone.
-
-0.8.41
-• Saved Apple Music songs that are explicit now show the Explicit label, and the clean-only setting hides them.
-
-0.8.38
-• Dragging an Apple Music library pin now shows its cover.
-
-0.8.37
-• Pinned Apple Music playlists show their cover again, even while they stay saved.
-
-0.8.36
-• The command palette no longer shows a saved Apple Music playlist twice, once next to its catalog copy.
-
-0.8.35
-• VoiceOver now stays inside the search palette while it is open, so it no longer reaches the page behind it.
-
-0.8.34
-• The play controls are centred in the player bar again.
-
-0.8.33
-• Resizing the Spotiglass window with a window manager is now as fast as resizing a Finder window.
-
-0.8.32
-• Search palette no longer shows old results when its list updates, and Return now runs the item you see.
-
-0.8.31
-• Apple Music search no longer lists a saved album twice, but other versions of it, such as the clean edit, still show.
-
-0.8.29
-• The search palette no longer offers Next Track or Previous Track when nothing is loaded.
-
-0.8.28
-• The sidebar's glass now runs all the way behind the player bar instead of stopping at its edge.
-• The lyrics backdrop now fades smoothly behind the player bar instead of ending in a hard line above it.
-
-0.8.26
-• Apple Music albums can no longer be pinned to the sidebar twice.
-
-0.8.25
-• Pressing a top track in Apple Music now plays instead of failing and showing as Paused.
-
-0.8.24
-• Album and playlist covers on Home and Search now open the right-click menu, and their artist names are clickable.
-
-0.8.23
-• Apple Music playlists without their own picture now show the cover from the Music app instead of a grey tile.
-
-0.8.22
-• Lyrics now follow the song in the player bar, even when you're browsing the other service.
-
-0.8.21
-• The sidebar now collapses when there isn't room for it at narrow window widths, so the main content is no longer cut off.
-
-0.8.20
-• Network errors in the Spotify queue now show in the app's language, so German users see them in German.
-
-0.8.19
-• Command palette filters stay visible when the window is short.
-• The selected filter in the command palette keeps its label in narrow windows.
-• The search palette is now one clean panel near the top of the window.
-
-0.8.18
-• Appearance option labels now switch to your new language right away when you change the app's language.
-
-0.8.17
-• Shelves on Home and artist pages now scroll smoothly with a mouse wheel, including Shift-scrolling, instead of jumping.
-
-0.8.16
-• Home has its own greeting after midnight, so it no longer says "Good evening" overnight.
-
-0.8.15
-• The player bar now stays on the song you paused, even when the other service is on screen.
-
-0.8.14
-• Lyrics can now pop out into a small window that stays on top of your other apps.
-
-0.8.13
-• Opening an Apple Music artist page no longer closes Spotiglass.
-
-0.8.12
-• Big Apple Music playlists and Liked Songs now open without a long wait.
-
-0.8.11
-• The back button now uses a normal label that says where it goes, instead of tiny "Spotiglass" text.
-
-0.8.10
-• Play and pause now show up the moment you press them, instead of taking about 5 seconds.
-
-0.8.9
-• ⌘S now shows and hides the sidebar.
-
-0.8.8
-• The player bar stays visible while lyrics are open, and the top bar shows only lyrics controls.
-
-0.8.7
-• The lyrics backdrop now shows album art for songs from your Apple Music library, instead of staying black.
-
-0.8.6
-• The sidebar now looks consistent, with matching rows, headers and tiles.
-
-0.8.5
-• Play, pause and track changes are smoother, because only the rows and the player bar that change get redrawn.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.233/Wax-0.8.233.zip" length="21501377" type="application/octet-stream" sparkle:edSignature="JioTJkX6VC6d1JQU4F9cfM4Sw9o4WaQx0C7nxHk5H/OrnJLIneEsy/Q2Nn+lV/a9ujYS6+ZrLKTGE0T+9AvmBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.278/Wax-0.8.278.zip" length="23033244" type="application/octet-stream" sparkle:edSignature="Q0ozw5f+NFIfi959qZfAIsKOMf36JHjJsSkqRiKegk9S5mlt1wOAUqCab1whu2yb/CrjrWuOtqIyyHoI13f6Bg=="/>
         </item>
     </channel>
 </rss>
