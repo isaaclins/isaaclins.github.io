@@ -3,12 +3,17 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.297</title>
-            <pubDate>Wed, 23 Dec 2026 13:58:46 +0100</pubDate>
-            <sparkle:version>308</sparkle:version>
-            <sparkle:shortVersionString>0.8.297</sparkle:shortVersionString>
+            <title>0.8.298</title>
+            <pubDate>Wed, 23 Dec 2026 14:23:36 +0100</pubDate>
+            <sparkle:version>309</sparkle:version>
+            <sparkle:shortVersionString>0.8.298</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.297
+            <description sparkle:format="plain-text"><![CDATA[0.8.298
+• Picking another sidebar row while a pinned artist or playlist loads now sticks.
+• A pinned playlist or album no longer shows as missing after you open an album that isn't found.
+• A pinned song no longer jumps the sidebar back to an old row when you pick another one as it starts playing.
+
+0.8.297
 • Play/Pause in the pop-out window responds immediately, even when the Mac is busy.
 • Pinning with ⌥⌘P shows up at once, and the pin is kept even if you sign out right after.
 • Lyrics open with ⌥⌘L without the delay on a busy Mac.
@@ -696,12 +701,9 @@
 0.8.87
 • Volume keys now change the loudness with the equalizer on, even on USB DAC and HDMI outputs.
 
-0.8.86
-• You can remove the equalizer driver now, and your Mac's sound no longer gets stuck on a device that plays nothing.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.297/Wax-0.8.297.zip" length="23732344" type="application/octet-stream" sparkle:edSignature="WwzRgXAhss/4XF3ZzYSHnd5gTQGoiSFQMiqKmHcjf6/N+GdUqtZCuKR5Giom5GzwmePW5XmuwIavPot8AUXNCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.298/Wax-0.8.298.zip" length="23735049" type="application/octet-stream" sparkle:edSignature="xFQ8AKaGVPgLctoCEe/jgzMfqrtlz2EO4J4QBqxYRcIfGYWpROEsMg4mW7XLhVzUVd/iOs8+9A1jpsufoHt4Aw=="/>
         </item>
     </channel>
 </rss>
