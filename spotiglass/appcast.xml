@@ -3,12 +3,20 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.296</title>
-            <pubDate>Wed, 23 Dec 2026 12:58:39 +0100</pubDate>
-            <sparkle:version>307</sparkle:version>
-            <sparkle:shortVersionString>0.8.296</sparkle:shortVersionString>
+            <title>0.8.297</title>
+            <pubDate>Wed, 23 Dec 2026 13:58:46 +0100</pubDate>
+            <sparkle:version>308</sparkle:version>
+            <sparkle:shortVersionString>0.8.297</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.296
+            <description sparkle:format="plain-text"><![CDATA[0.8.297
+• Play/Pause in the pop-out window responds immediately, even when the Mac is busy.
+• Pinning with ⌥⌘P shows up at once, and the pin is kept even if you sign out right after.
+• Lyrics open with ⌥⌘L without the delay on a busy Mac.
+• Edit Look… opens at once, even when the Mac is busy.
+• Lyrics fade in over the page and open on the line that is playing now.
+• Typing in the command palette keeps up better, even when the Mac is busy.
+
+0.8.296
 • Liked Songs in Apple Music shows its first 100 songs right away, and the rest follow.
 
 0.8.295
@@ -691,12 +699,9 @@
 0.8.86
 • You can remove the equalizer driver now, and your Mac's sound no longer gets stuck on a device that plays nothing.
 
-0.8.84
-• Hiding or showing the sidebar with ⌘S now responds almost instantly.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.296/Wax-0.8.296.zip" length="23662324" type="application/octet-stream" sparkle:edSignature="4O9970fRViJ9YaFDHofOzfJUtGFnq5lfVBOCS+ZmGol5lczPM9yI9b4+TDDD2dlAIKiYpzBbL+EWl6LkEQi8Dw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.297/Wax-0.8.297.zip" length="23732344" type="application/octet-stream" sparkle:edSignature="WwzRgXAhss/4XF3ZzYSHnd5gTQGoiSFQMiqKmHcjf6/N+GdUqtZCuKR5Giom5GzwmePW5XmuwIavPot8AUXNCA=="/>
         </item>
     </channel>
 </rss>
