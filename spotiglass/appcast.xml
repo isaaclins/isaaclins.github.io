@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.299</title>
-            <pubDate>Wed, 23 Dec 2026 15:14:02 +0100</pubDate>
-            <sparkle:version>310</sparkle:version>
-            <sparkle:shortVersionString>0.8.299</sparkle:shortVersionString>
+            <title>0.8.300</title>
+            <pubDate>Wed, 23 Dec 2026 17:30:49 +0100</pubDate>
+            <sparkle:version>311</sparkle:version>
+            <sparkle:shortVersionString>0.8.300</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.299
+            <description sparkle:format="plain-text"><![CDATA[0.8.300
+• The Albums section now says when your saved albums can't be read, with a Retry or Reconnect button.
+
+0.8.299
 • A pinned album or artist that is gone no longer replays the song you clicked just before it.
 • Clicking a pinned song plays it and leaves the album or artist page you have open where it is.
 
@@ -699,12 +702,9 @@
 0.8.89
 • If an edit fails partway through, the app now shows which changes already went through, so your library and the screen match.
 
-0.8.88
-• Opening or closing the queue no longer makes the sidebar and page redraw.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.299/Wax-0.8.299.zip" length="23739110" type="application/octet-stream" sparkle:edSignature="W88xXRlzBVJnSyrs02hBwMkyD5Qf/NAfKXMTgol9zVh+Ju0ToxIF5kAQDQnZj0C0N9trsNxDhzK9uG9c6usVAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.300/Wax-0.8.300.zip" length="23769235" type="application/octet-stream" sparkle:edSignature="xCXdzLrBemuqFds0p9BUz4fGgiCI3Wpi4eAimqLJ6KYAEr4m/6HtWUBbxuqRzCPAvvf9CHmdSEdgIPGetLebCg=="/>
         </item>
     </channel>
 </rss>
