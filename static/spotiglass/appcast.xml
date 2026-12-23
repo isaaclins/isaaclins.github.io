@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.286</title>
-            <pubDate>Tue, 22 Dec 2026 23:00:59 +0100</pubDate>
-            <sparkle:version>297</sparkle:version>
-            <sparkle:shortVersionString>0.8.286</sparkle:shortVersionString>
+            <title>0.8.287</title>
+            <pubDate>Wed, 23 Dec 2026 04:22:10 +0100</pubDate>
+            <sparkle:version>298</sparkle:version>
+            <sparkle:shortVersionString>0.8.287</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.286
+            <description sparkle:format="plain-text"><![CDATA[0.8.287
+• Liked Songs in Apple Music mode stays filled even when a song's like is stored only on the catalog version.
+
+0.8.286
 • Focus rings on search results are no longer cut off at the top or bottom edge.
 
 0.8.285
@@ -690,12 +693,9 @@
 0.8.72
 • Lyrics that LRCLIB has now show up for singles and smaller artists, instead of "No lyrics found".
 
-0.8.71
-• Next and previous now show the new song right away instead of waiting for Spotify to report it.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.286/Wax-0.8.286.zip" length="23493497" type="application/octet-stream" sparkle:edSignature="loOs3EbAwbfsu9W4iwsWTRUwxIMIK5CwmZi1WWZy5aGsBWxeELbgnpR2Nj9CHxex19r4lcbA9GLG92sxlmOjCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.287/Wax-0.8.287.zip" length="23497054" type="application/octet-stream" sparkle:edSignature="tFfWGizsaXuPC1fHKZ3aZ+v87dBu1DtjARMJTS+2EUNwz/zdOEDzpJF/rvEYzLCVDiscxSVXsrzu8id8N4VPAA=="/>
         </item>
     </channel>
 </rss>
