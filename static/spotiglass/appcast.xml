@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.305</title>
-            <pubDate>Wed, 23 Dec 2026 23:45:40 +0100</pubDate>
-            <sparkle:version>316</sparkle:version>
-            <sparkle:shortVersionString>0.8.305</sparkle:shortVersionString>
+            <title>0.8.306</title>
+            <pubDate>Thu, 24 Dec 2026 00:54:59 +0100</pubDate>
+            <sparkle:version>317</sparkle:version>
+            <sparkle:shortVersionString>0.8.306</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.305
+            <description sparkle:format="plain-text"><![CDATA[0.8.306
+• The lyrics pop-out window now scrolls with the arrow, Page Up, Page Down, Home and End keys.
+• Home and End now take you all the way to the top and bottom of the lyrics.
+
+0.8.305
 • Deleted pins now show as unavailable in German and Spanish too.
 
 0.8.304
@@ -703,12 +707,9 @@
 0.8.96
 • Autoplay now skips a song that keeps failing to add, instead of stopping.
 
-0.8.95
-• On macOS 26, opening or closing the queue no longer makes the player controls and song rows redraw.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.305/Wax-0.8.305.zip" length="23854805" type="application/octet-stream" sparkle:edSignature="L6XRRXpIamDUF+cjTnuvJTMBsakJWXlaJajT3BD6bKENtQFvGgf4iSLRordOjam61JZ5O4ix/9GXOXsERI8CCw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.306/Wax-0.8.306.zip" length="23868984" type="application/octet-stream" sparkle:edSignature="DWVR60LijdL0ZZmcBzZCq0QS6sB60MF/o+kNmE8K0/jEuXGTFD9wE8yhfOq8rwPa+I0qrTFLhvk59y8Dv4lpBg=="/>
         </item>
     </channel>
 </rss>
