@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.293</title>
-            <pubDate>Wed, 23 Dec 2026 08:29:56 +0100</pubDate>
-            <sparkle:version>304</sparkle:version>
-            <sparkle:shortVersionString>0.8.293</sparkle:shortVersionString>
+            <title>0.8.294</title>
+            <pubDate>Wed, 23 Dec 2026 10:06:03 +0100</pubDate>
+            <sparkle:version>305</sparkle:version>
+            <sparkle:shortVersionString>0.8.294</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.293
+            <description sparkle:format="plain-text"><![CDATA[0.8.294
+• Quick arrow-key presses on an equalizer band now move it as far as you pressed.
+
+0.8.293
 • Allow Access for Apple Music shows the macOS prompt even while a permission check is still running.
 • Wax no longer waits on the main thread for the Apple Music permission check, so the window stays responsive while macOS is busy.
 
@@ -693,12 +696,9 @@
 • Covers no longer show as a black and white diagonal tile.
 • Covers load faster.
 
-0.8.80
-• The command palette opens, closes and shows what you type without the lag.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.293/Wax-0.8.293.zip" length="23605300" type="application/octet-stream" sparkle:edSignature="8xM7Ff2w6bimwpYsvSGw2HVB/2sKYWPC751glS6QgSGComWmfnXSBBXD08Yc6M7DWNmt1q5vYWeK+cEgmTVMBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.294/Wax-0.8.294.zip" length="23618479" type="application/octet-stream" sparkle:edSignature="VUznqaC0/ZB+UL4hEowGgTxxzOfHl/+HeXYhknVyzBTl2GxjHTydP8pb4xhLdtXRw/lalKXGWSB2KgEAmW29Aw=="/>
         </item>
     </channel>
 </rss>
