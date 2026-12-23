@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.290</title>
-            <pubDate>Wed, 23 Dec 2026 06:38:25 +0100</pubDate>
-            <sparkle:version>301</sparkle:version>
-            <sparkle:shortVersionString>0.8.290</sparkle:shortVersionString>
+            <title>0.8.291</title>
+            <pubDate>Wed, 23 Dec 2026 07:04:38 +0100</pubDate>
+            <sparkle:version>302</sparkle:version>
+            <sparkle:shortVersionString>0.8.291</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.290
+            <description sparkle:format="plain-text"><![CDATA[0.8.291
+• New sidebar rows take the look's highlight as soon as you press them, not the system blue.
+• The sidebar highlight now moves to the row you pick straight away.
+
+0.8.290
 • Pressing ⌘L on Home opens the playing song's album page noticeably faster.
 
 0.8.289
@@ -690,12 +694,9 @@
 0.8.77
 • The Spotify player bar now recovers on its own when it gets stuck on "connecting", loses its device list, or keeps showing an old song.
 
-0.8.75
-• Lyrics no longer stay hidden for 15 minutes after a short Wi-Fi drop.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.290/Wax-0.8.290.zip" length="23522941" type="application/octet-stream" sparkle:edSignature="OHdNnSl4s/h+reoajeVWqsn+JKjijPjMkvUp4FQid37DbSFMpAJ7RaS7KCBQ8wfURibJoJwlRJoVkCUaEIVSBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.291/Wax-0.8.291.zip" length="23531915" type="application/octet-stream" sparkle:edSignature="RhrfpeTjVKcR7xUXKGZpFiF4CWGMc5sQ0c0f1jWmmLE0PAv4C4Urx9i3jpBIJgQZACOC+yxfX6uvY9JaFda9Bw=="/>
         </item>
     </channel>
 </rss>
