@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.300</title>
-            <pubDate>Wed, 23 Dec 2026 17:30:49 +0100</pubDate>
-            <sparkle:version>311</sparkle:version>
-            <sparkle:shortVersionString>0.8.300</sparkle:shortVersionString>
+            <title>0.8.301</title>
+            <pubDate>Wed, 23 Dec 2026 19:25:53 +0100</pubDate>
+            <sparkle:version>312</sparkle:version>
+            <sparkle:shortVersionString>0.8.301</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.300
+            <description sparkle:format="plain-text"><![CDATA[0.8.301
+• Deleted pinned albums and playlists opened from an artist now show a "Not found" message instead of an empty page.
+
+0.8.300
 • The Albums section now says when your saved albums can't be read, with a Retry or Reconnect button.
 
 0.8.299
@@ -699,12 +702,9 @@
 0.8.90
 • Switching the equalizer on no longer freezes the app, and the window shows right away at launch even with the equalizer on.
 
-0.8.89
-• If an edit fails partway through, the app now shows which changes already went through, so your library and the screen match.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.300/Wax-0.8.300.zip" length="23769235" type="application/octet-stream" sparkle:edSignature="xCXdzLrBemuqFds0p9BUz4fGgiCI3Wpi4eAimqLJ6KYAEr4m/6HtWUBbxuqRzCPAvvf9CHmdSEdgIPGetLebCg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.301/Wax-0.8.301.zip" length="23774886" type="application/octet-stream" sparkle:edSignature="6XGqJ1J8MQMatUJ6jFkotHjU/gYwl8Dva3hMBj+3Fpr4XMeprAP//t36OjOTw3yvT3ylA0ucj2YnEJpYGe//CQ=="/>
         </item>
     </channel>
 </rss>
