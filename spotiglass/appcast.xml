@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.288</title>
-            <pubDate>Wed, 23 Dec 2026 05:08:41 +0100</pubDate>
-            <sparkle:version>299</sparkle:version>
-            <sparkle:shortVersionString>0.8.288</sparkle:shortVersionString>
+            <title>0.8.289</title>
+            <pubDate>Wed, 23 Dec 2026 06:06:09 +0100</pubDate>
+            <sparkle:version>300</sparkle:version>
+            <sparkle:shortVersionString>0.8.289</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.288
+            <description sparkle:format="plain-text"><![CDATA[0.8.289
+• Tab in search results now scrolls the highlighted song fully into view.
+
+0.8.288
 • Selected filter pills like All in Search are easy to read with any accent color, in every window.
 
 0.8.287
@@ -690,12 +693,9 @@
 0.8.74
 • Apple Music artist pages now show the artist's full catalog of songs and albums, with your saved music in its own section.
 
-0.8.73
-• Apple Music shows the song you start right away, before it begins playing.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.288/Wax-0.8.288.zip" length="23496461" type="application/octet-stream" sparkle:edSignature="wMIy5Ker0nQXUv0Pw2LPFYXWZT7NVY8U/4yPcXv+AT5b/UcWT1fRWgCxhxs4HdDFMWAlbZ6XeDtgtHqGT9xLBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.289/Wax-0.8.289.zip" length="23512501" type="application/octet-stream" sparkle:edSignature="D3fvuWUtqsUK7I5Z11lLPUGnnFW/Ea6l55zJI80FBmEef4ru7Y5EjKmVBQHrewlZEpH0wxeDk1/HhdWjPojXDA=="/>
         </item>
     </channel>
 </rss>
