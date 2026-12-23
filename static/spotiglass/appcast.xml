@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.294</title>
-            <pubDate>Wed, 23 Dec 2026 10:06:03 +0100</pubDate>
-            <sparkle:version>305</sparkle:version>
-            <sparkle:shortVersionString>0.8.294</sparkle:shortVersionString>
+            <title>0.8.295</title>
+            <pubDate>Wed, 23 Dec 2026 12:04:30 +0100</pubDate>
+            <sparkle:version>306</sparkle:version>
+            <sparkle:shortVersionString>0.8.295</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.294
+            <description sparkle:format="plain-text"><![CDATA[0.8.295
+• Tab and Shift-Tab now go through every song in search results, scrolling each one into view.
+
+0.8.294
 • Quick arrow-key presses on an equalizer band now move it as far as you pressed.
 
 0.8.293
@@ -691,14 +694,9 @@
 0.8.83
 • Clicking a song in an album keeps the rest of the album queued, even when Apple Music won't start that first song.
 
-0.8.82
-• Saved songs now show their proper album cover instead of the library artwork.
-• Covers no longer show as a black and white diagonal tile.
-• Covers load faster.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.294/Wax-0.8.294.zip" length="23618479" type="application/octet-stream" sparkle:edSignature="VUznqaC0/ZB+UL4hEowGgTxxzOfHl/+HeXYhknVyzBTl2GxjHTydP8pb4xhLdtXRw/lalKXGWSB2KgEAmW29Aw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.295/Wax-0.8.295.zip" length="23635418" type="application/octet-stream" sparkle:edSignature="ulGivSUQZGmfYeHRuNLSObz3PAz/3XwAJQ+PsZ5SEQBk/kvvX0eKfoUE7iJaTh8mWxiCDNs6T7xKOG5S1eMXDQ=="/>
         </item>
     </channel>
 </rss>
