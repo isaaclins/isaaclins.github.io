@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.295</title>
-            <pubDate>Wed, 23 Dec 2026 12:04:30 +0100</pubDate>
-            <sparkle:version>306</sparkle:version>
-            <sparkle:shortVersionString>0.8.295</sparkle:shortVersionString>
+            <title>0.8.296</title>
+            <pubDate>Wed, 23 Dec 2026 12:58:39 +0100</pubDate>
+            <sparkle:version>307</sparkle:version>
+            <sparkle:shortVersionString>0.8.296</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.295
+            <description sparkle:format="plain-text"><![CDATA[0.8.296
+• Liked Songs in Apple Music shows its first 100 songs right away, and the rest follow.
+
+0.8.295
 • Tab and Shift-Tab now go through every song in search results, scrolling each one into view.
 
 0.8.294
@@ -691,12 +694,9 @@
 0.8.84
 • Hiding or showing the sidebar with ⌘S now responds almost instantly.
 
-0.8.83
-• Clicking a song in an album keeps the rest of the album queued, even when Apple Music won't start that first song.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.295/Wax-0.8.295.zip" length="23635418" type="application/octet-stream" sparkle:edSignature="ulGivSUQZGmfYeHRuNLSObz3PAz/3XwAJQ+PsZ5SEQBk/kvvX0eKfoUE7iJaTh8mWxiCDNs6T7xKOG5S1eMXDQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.296/Wax-0.8.296.zip" length="23662324" type="application/octet-stream" sparkle:edSignature="4O9970fRViJ9YaFDHofOzfJUtGFnq5lfVBOCS+ZmGol5lczPM9yI9b4+TDDD2dlAIKiYpzBbL+EWl6LkEQi8Dw=="/>
         </item>
     </channel>
 </rss>
