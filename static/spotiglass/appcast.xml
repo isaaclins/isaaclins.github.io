@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.291</title>
-            <pubDate>Wed, 23 Dec 2026 07:04:38 +0100</pubDate>
-            <sparkle:version>302</sparkle:version>
-            <sparkle:shortVersionString>0.8.291</sparkle:shortVersionString>
+            <title>0.8.292</title>
+            <pubDate>Wed, 23 Dec 2026 07:29:10 +0100</pubDate>
+            <sparkle:version>303</sparkle:version>
+            <sparkle:shortVersionString>0.8.292</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.291
+            <description sparkle:format="plain-text"><![CDATA[0.8.292
+• Liked Songs in Apple Music mode shows your full favourites again, even after you unlike a song on another device.
+• Liked Songs in Apple Music mode loads quickly, even with thousands of favourites.
+
+0.8.291
 • New sidebar rows take the look's highlight as soon as you press them, not the system blue.
 • The sidebar highlight now moves to the row you pick straight away.
 
@@ -691,12 +695,9 @@
 0.8.78
 • Autoplay no longer jumps from song to song through a long playlist on its own.
 
-0.8.77
-• The Spotify player bar now recovers on its own when it gets stuck on "connecting", loses its device list, or keeps showing an old song.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.291/Wax-0.8.291.zip" length="23531915" type="application/octet-stream" sparkle:edSignature="RhrfpeTjVKcR7xUXKGZpFiF4CWGMc5sQ0c0f1jWmmLE0PAv4C4Urx9i3jpBIJgQZACOC+yxfX6uvY9JaFda9Bw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.292/Wax-0.8.292.zip" length="23601308" type="application/octet-stream" sparkle:edSignature="TeTplRP9xv1+u4DukM6N6hHz7BBTYUsbC6Ny09NLqZ4qC1Q3AT12GaIHhIfgYhLcj+nkLobo6MObaEiQ2McQCQ=="/>
         </item>
     </channel>
 </rss>
