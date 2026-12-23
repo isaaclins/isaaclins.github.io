@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.304</title>
-            <pubDate>Wed, 23 Dec 2026 22:43:17 +0100</pubDate>
-            <sparkle:version>315</sparkle:version>
-            <sparkle:shortVersionString>0.8.304</sparkle:shortVersionString>
+            <title>0.8.305</title>
+            <pubDate>Wed, 23 Dec 2026 23:45:40 +0100</pubDate>
+            <sparkle:version>316</sparkle:version>
+            <sparkle:shortVersionString>0.8.305</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.304
+            <description sparkle:format="plain-text"><![CDATA[0.8.305
+• Deleted pins now show as unavailable in German and Spanish too.
+
+0.8.304
 • Arrow keys, Page Up, Page Down, Home and End now scroll the open lyrics.
 • The lyrics respond right away when you press a scroll key.
 
@@ -703,12 +706,9 @@
 0.8.95
 • On macOS 26, opening or closing the queue no longer makes the player controls and song rows redraw.
 
-0.8.93
-• The log you attach to bug reports no longer includes your searches, songs or device IDs.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.304/Wax-0.8.304.zip" length="23851959" type="application/octet-stream" sparkle:edSignature="UHlJeMDIAKLBjClhLcv5js/KK3vyXjqF4h7gMQZ7Ft/PbZklelVu1waOmFxLw4aylMdk/FT5K2tUvnpRIFvPDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.305/Wax-0.8.305.zip" length="23854805" type="application/octet-stream" sparkle:edSignature="L6XRRXpIamDUF+cjTnuvJTMBsakJWXlaJajT3BD6bKENtQFvGgf4iSLRordOjam61JZ5O4ix/9GXOXsERI8CCw=="/>
         </item>
     </channel>
 </rss>
