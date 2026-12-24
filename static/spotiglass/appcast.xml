@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.309</title>
-            <pubDate>Thu, 24 Dec 2026 02:13:47 +0100</pubDate>
-            <sparkle:version>320</sparkle:version>
-            <sparkle:shortVersionString>0.8.309</sparkle:shortVersionString>
+            <title>0.8.310</title>
+            <pubDate>Thu, 24 Dec 2026 02:28:17 +0100</pubDate>
+            <sparkle:version>321</sparkle:version>
+            <sparkle:shortVersionString>0.8.310</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.309
+            <description sparkle:format="plain-text"><![CDATA[0.8.310
+• Lyrics reopened during their fade take the keyboard right away, so keys work in them.
+• Closing the lyrics puts you back in Search with your caret and selection where you left them.
+
+0.8.309
 • After you click a sidebar item, ↑ and ↓ move through the sidebar again.
 
 0.8.308
@@ -703,12 +707,9 @@
 0.8.103
 • Opening and closing the lyrics with ⌥⌘L now happens almost instantly.
 
-0.8.102
-• Autoplay on Spotify now keeps playing music from the artists in your queue and your playlists when the queue runs out.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.309/Wax-0.8.309.zip" length="23878517" type="application/octet-stream" sparkle:edSignature="hThVr/rBaqvuZbdXWxbKiXlS/SlRvI7jX6cd074wSgyDXQaH6WPheF+COH6DJk5c9+Mt5PJ7ctpGVkBj7zLDDQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.310/Wax-0.8.310.zip" length="23899407" type="application/octet-stream" sparkle:edSignature="JAz4EaHE9074ZM1wkbR4D1ZB+bqoEd7aMiv5UqzYQFTv1A7YwYusVj3/+O7iFUFDkqNmJ0pk+K+QWecPtY2FBw=="/>
         </item>
     </channel>
 </rss>
