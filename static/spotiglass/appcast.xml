@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.308</title>
-            <pubDate>Thu, 24 Dec 2026 02:08:45 +0100</pubDate>
-            <sparkle:version>319</sparkle:version>
-            <sparkle:shortVersionString>0.8.308</sparkle:shortVersionString>
+            <title>0.8.309</title>
+            <pubDate>Thu, 24 Dec 2026 02:13:47 +0100</pubDate>
+            <sparkle:version>320</sparkle:version>
+            <sparkle:shortVersionString>0.8.309</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.308
+            <description sparkle:format="plain-text"><![CDATA[0.8.309
+• After you click a sidebar item, ↑ and ↓ move through the sidebar again.
+
+0.8.308
 • ⌘F in Search puts the cursor back in the search field, even when Search is already open.
 
 0.8.307
@@ -703,12 +706,9 @@
 0.8.102
 • Autoplay on Spotify now keeps playing music from the artists in your queue and your playlists when the queue runs out.
 
-0.8.100
-• Settings saved by a newer version of Wax are no longer lost when an older version saves them.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.308/Wax-0.8.308.zip" length="23871205" type="application/octet-stream" sparkle:edSignature="W2XYEf/jB1aFIoVoWzQJZoP3T/k6LFz/UIGURKNoM3Z8vPjaIcyLtj+9pl5IzuNURfQ/DZXWZgNd3pgXIPy+BQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.309/Wax-0.8.309.zip" length="23878517" type="application/octet-stream" sparkle:edSignature="hThVr/rBaqvuZbdXWxbKiXlS/SlRvI7jX6cd074wSgyDXQaH6WPheF+COH6DJk5c9+Mt5PJ7ctpGVkBj7zLDDQ=="/>
         </item>
     </channel>
 </rss>
