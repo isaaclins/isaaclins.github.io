@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.307</title>
-            <pubDate>Thu, 24 Dec 2026 01:18:42 +0100</pubDate>
-            <sparkle:version>318</sparkle:version>
-            <sparkle:shortVersionString>0.8.307</sparkle:shortVersionString>
+            <title>0.8.308</title>
+            <pubDate>Thu, 24 Dec 2026 02:08:45 +0100</pubDate>
+            <sparkle:version>319</sparkle:version>
+            <sparkle:shortVersionString>0.8.308</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.307
+            <description sparkle:format="plain-text"><![CDATA[0.8.308
+• ⌘F in Search puts the cursor back in the search field, even when Search is already open.
+
+0.8.307
 • When your Spotify sign-in expires, the Albums section now tells you to reconnect in Settings, matching its Reconnect button.
 
 0.8.306
@@ -703,13 +706,9 @@
 0.8.100
 • Settings saved by a newer version of Wax are no longer lost when an older version saves them.
 
-0.8.97
-• Search opens almost instantly now.
-• When a page updates, screen readers announce only what changed.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.307/Wax-0.8.307.zip" length="23869160" type="application/octet-stream" sparkle:edSignature="G7AhhH5x1kxpqHCfLXNXzZP4i+dTuB7hyNZogprWXnnWAxXWTbKS5E5FUMh4spEhwa17ZMHfC65VxCB9vtltDg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.308/Wax-0.8.308.zip" length="23871205" type="application/octet-stream" sparkle:edSignature="W2XYEf/jB1aFIoVoWzQJZoP3T/k6LFz/UIGURKNoM3Z8vPjaIcyLtj+9pl5IzuNURfQ/DZXWZgNd3pgXIPy+BQ=="/>
         </item>
     </channel>
 </rss>
