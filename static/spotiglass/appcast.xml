@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.312</title>
-            <pubDate>Thu, 24 Dec 2026 03:29:25 +0100</pubDate>
-            <sparkle:version>323</sparkle:version>
-            <sparkle:shortVersionString>0.8.312</sparkle:shortVersionString>
+            <title>0.8.313</title>
+            <pubDate>Thu, 24 Dec 2026 04:08:17 +0100</pubDate>
+            <sparkle:version>324</sparkle:version>
+            <sparkle:shortVersionString>0.8.313</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.312
+            <description sparkle:format="plain-text"><![CDATA[0.8.313
+• Going back to an album or artist you unpinned no longer highlights a sidebar row that is gone.
+• Refreshing your playlists keeps an open album or artist page where it is.
+
+0.8.312
 • Arrow keys now move past pinned songs in the sidebar without starting them, and Return plays the one you've selected.
 
 0.8.311
@@ -704,12 +708,9 @@
 0.8.108
 • After shift-clicking a song to select upward, the arrow keys now continue from the song you clicked instead of the bottom of the range.
 
-0.8.106
-• Artist names with a comma, like Tyler, The Creator, now show in full in the queue, even past the first 25 songs.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.312/Wax-0.8.312.zip" length="23938852" type="application/octet-stream" sparkle:edSignature="3vwjqyzS8JUb6P4ilfXvF/x7t/lFvpH6DpEhIjEA1b62lajgsjpoyLefsHkoq+sSRX07l3EdddknGLHICKj8Cg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.313/Wax-0.8.313.zip" length="23952176" type="application/octet-stream" sparkle:edSignature="VFf2ArfoAp1VKj6njdME0LPfRhZzvDhcUfkBOMzAf+PMvJQFed4ESLctsX7A9evQz+2NNWk2O3XjwJycj68XDw=="/>
         </item>
     </channel>
 </rss>
