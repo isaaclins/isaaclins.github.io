@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.311</title>
-            <pubDate>Thu, 24 Dec 2026 03:04:30 +0100</pubDate>
-            <sparkle:version>322</sparkle:version>
-            <sparkle:shortVersionString>0.8.311</sparkle:shortVersionString>
+            <title>0.8.312</title>
+            <pubDate>Thu, 24 Dec 2026 03:29:25 +0100</pubDate>
+            <sparkle:version>323</sparkle:version>
+            <sparkle:shortVersionString>0.8.312</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.311
+            <description sparkle:format="plain-text"><![CDATA[0.8.312
+• Arrow keys now move past pinned songs in the sidebar without starting them, and Return plays the one you've selected.
+
+0.8.311
 • Going back to a pinned playlist keeps its pin selected, so the arrow keys move to the next row.
 
 0.8.310
@@ -704,12 +707,9 @@
 0.8.106
 • Artist names with a comma, like Tyler, The Creator, now show in full in the queue, even past the first 25 songs.
 
-0.8.104
-• Pressing ⌘A or shift-clicking in a long playlist no longer slows the app down.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.311/Wax-0.8.311.zip" length="23904102" type="application/octet-stream" sparkle:edSignature="6NVvcm4axDnRU/XTNuXpELy/5ldQGinZlQRpOhAPrv0R2kbD2zNolSfJ+wLXZBmp/cv10LQNgYb5A6F8ywPaBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.312/Wax-0.8.312.zip" length="23938852" type="application/octet-stream" sparkle:edSignature="3vwjqyzS8JUb6P4ilfXvF/x7t/lFvpH6DpEhIjEA1b62lajgsjpoyLefsHkoq+sSRX07l3EdddknGLHICKj8Cg=="/>
         </item>
     </channel>
 </rss>
