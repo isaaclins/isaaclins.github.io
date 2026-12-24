@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.310</title>
-            <pubDate>Thu, 24 Dec 2026 02:28:17 +0100</pubDate>
-            <sparkle:version>321</sparkle:version>
-            <sparkle:shortVersionString>0.8.310</sparkle:shortVersionString>
+            <title>0.8.311</title>
+            <pubDate>Thu, 24 Dec 2026 03:04:30 +0100</pubDate>
+            <sparkle:version>322</sparkle:version>
+            <sparkle:shortVersionString>0.8.311</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.310
+            <description sparkle:format="plain-text"><![CDATA[0.8.311
+• Going back to a pinned playlist keeps its pin selected, so the arrow keys move to the next row.
+
+0.8.310
 • Lyrics reopened during their fade take the keyboard right away, so keys work in them.
 • Closing the lyrics puts you back in Search with your caret and selection where you left them.
 
@@ -704,12 +707,9 @@
 0.8.104
 • Pressing ⌘A or shift-clicking in a long playlist no longer slows the app down.
 
-0.8.103
-• Opening and closing the lyrics with ⌥⌘L now happens almost instantly.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.310/Wax-0.8.310.zip" length="23899407" type="application/octet-stream" sparkle:edSignature="JAz4EaHE9074ZM1wkbR4D1ZB+bqoEd7aMiv5UqzYQFTv1A7YwYusVj3/+O7iFUFDkqNmJ0pk+K+QWecPtY2FBw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.311/Wax-0.8.311.zip" length="23904102" type="application/octet-stream" sparkle:edSignature="6NVvcm4axDnRU/XTNuXpELy/5ldQGinZlQRpOhAPrv0R2kbD2zNolSfJ+wLXZBmp/cv10LQNgYb5A6F8ywPaBA=="/>
         </item>
     </channel>
 </rss>
