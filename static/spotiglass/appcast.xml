@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.306</title>
-            <pubDate>Thu, 24 Dec 2026 00:54:59 +0100</pubDate>
-            <sparkle:version>317</sparkle:version>
-            <sparkle:shortVersionString>0.8.306</sparkle:shortVersionString>
+            <title>0.8.307</title>
+            <pubDate>Thu, 24 Dec 2026 01:18:42 +0100</pubDate>
+            <sparkle:version>318</sparkle:version>
+            <sparkle:shortVersionString>0.8.307</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.306
+            <description sparkle:format="plain-text"><![CDATA[0.8.307
+• When your Spotify sign-in expires, the Albums section now tells you to reconnect in Settings, matching its Reconnect button.
+
+0.8.306
 • The lyrics pop-out window now scrolls with the arrow, Page Up, Page Down, Home and End keys.
 • Home and End now take you all the way to the top and bottom of the lyrics.
 
@@ -704,12 +707,9 @@
 • Search opens almost instantly now.
 • When a page updates, screen readers announce only what changed.
 
-0.8.96
-• Autoplay now skips a song that keeps failing to add, instead of stopping.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.306/Wax-0.8.306.zip" length="23868984" type="application/octet-stream" sparkle:edSignature="DWVR60LijdL0ZZmcBzZCq0QS6sB60MF/o+kNmE8K0/jEuXGTFD9wE8yhfOq8rwPa+I0qrTFLhvk59y8Dv4lpBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.307/Wax-0.8.307.zip" length="23869160" type="application/octet-stream" sparkle:edSignature="G7AhhH5x1kxpqHCfLXNXzZP4i+dTuB7hyNZogprWXnnWAxXWTbKS5E5FUMh4spEhwa17ZMHfC65VxCB9vtltDg=="/>
         </item>
     </channel>
 </rss>
