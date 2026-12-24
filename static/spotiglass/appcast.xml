@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.313</title>
-            <pubDate>Thu, 24 Dec 2026 04:08:17 +0100</pubDate>
-            <sparkle:version>324</sparkle:version>
-            <sparkle:shortVersionString>0.8.313</sparkle:shortVersionString>
+            <title>0.8.314</title>
+            <pubDate>Thu, 24 Dec 2026 06:39:19 +0100</pubDate>
+            <sparkle:version>325</sparkle:version>
+            <sparkle:shortVersionString>0.8.314</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.313
+            <description sparkle:format="plain-text"><![CDATA[0.8.314
+• Arrow-key scrolling in the lyrics stays smooth on slower Macs.
+
+0.8.313
 • Going back to an album or artist you unpinned no longer highlights a sidebar row that is gone.
 • Refreshing your playlists keeps an open album or artist page where it is.
 
@@ -705,12 +708,9 @@
 0.8.109
 • Play/pause now always updates right away, instead of sometimes ignoring a press, and responds about 10 ms sooner.
 
-0.8.108
-• After shift-clicking a song to select upward, the arrow keys now continue from the song you clicked instead of the bottom of the range.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.313/Wax-0.8.313.zip" length="23952176" type="application/octet-stream" sparkle:edSignature="VFf2ArfoAp1VKj6njdME0LPfRhZzvDhcUfkBOMzAf+PMvJQFed4ESLctsX7A9evQz+2NNWk2O3XjwJycj68XDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.314/Wax-0.8.314.zip" length="23952369" type="application/octet-stream" sparkle:edSignature="2lIH8LOpYmvgjJ9l5Nc+3rmEaol1zY8j4jSdeWa73AQpZ4/OxC4tPC4P0wrDCTubayjlG5N9JoemL+82iAbxCw=="/>
         </item>
     </channel>
 </rss>
