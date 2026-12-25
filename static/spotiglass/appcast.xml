@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.317</title>
-            <pubDate>Fri, 25 Dec 2026 16:10:51 +0100</pubDate>
-            <sparkle:version>328</sparkle:version>
-            <sparkle:shortVersionString>0.8.317</sparkle:shortVersionString>
+            <title>0.8.318</title>
+            <pubDate>Fri, 25 Dec 2026 17:20:16 +0100</pubDate>
+            <sparkle:version>329</sparkle:version>
+            <sparkle:shortVersionString>0.8.318</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.317
+            <description sparkle:format="plain-text"><![CDATA[0.8.318
+• Shuffle with ⌥⌘S now shows about 7 ms sooner, and the queue order follows right after.
+
+0.8.317
 • Arrow keys, Page Up, Page Down, Home and End now scroll the lyrics all the way, even on a busy Mac.
 
 0.8.316
@@ -706,12 +709,9 @@
 • Apple Music playlists you just opened stay cached and don't reload.
 • Artist album lists and playlist song counts no longer reload for no reason after a clock change.
 
-0.8.116
-• Dragging the progress bar no longer makes the song jump back to old positions.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.317/Wax-0.8.317.zip" length="23985979" type="application/octet-stream" sparkle:edSignature="yp+wPWxzRSJTBPAcwqKnc+r3oOJsNPW/hqxXMPCw4IA2KPtPUFJmS6VzhUSchvA5gAtx/dELcVV/iH3+ZmqCBg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.318/Wax-0.8.318.zip" length="23991777" type="application/octet-stream" sparkle:edSignature="XAXGSl8CknBdPBfqvPbLugC44ngxe5AooeQYnx4Pxvxv5SZtfOOtEh258MFz6fUS9MDe0Ffak5mcGnTbqb7uBA=="/>
         </item>
     </channel>
 </rss>
