@@ -11,7 +11,8 @@ jobs:
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     outputs:
-      urls: ${{ steps.get_urls.outputs.urls }}
+      groups: ${{ steps.get_urls.outputs.groups }}
+      count: ${{ steps.get_urls.outputs.count }}
     steps:
       - name: Install yq (for parsing XML)
         run: sudo wget https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64 -O /usr/bin/yq && sudo chmod +x /usr/bin/yq
@@ -30,51 +31,87 @@ jobs:
             # Extract URLs, ensure they are absolute, and create a JSON array string
             URLS=$(yq -p=xml -o=json '.urlset.url[].loc' "$SITEMAP_PATH" | jq -r --arg BASE_URL "$BASE_URL" 'if type == "array" then .[] else . end | if test("^/") then $BASE_URL + . else . end' | jq -R . | jq -s -c .)
             echo "Found URLs: $URLS"
-            echo "urls=$URLS" >> $GITHUB_OUTPUT
           else
             echo "sitemap.xml not found at $SITEMAP_PATH!"
-            echo "urls=[]" >> $GITHUB_OUTPUT # Output empty array if sitemap not found
+            URLS="[]"
           fi
+          # A page takes about 8 seconds and they are audited one after the other, so four runners
+          # take a quarter of the list each. The parts stay in the sitemap's order.
+          GROUPS_JSON=$(echo "$URLS" | jq -c 'length as $n | . as $all
+            | [range(0; 4) | $all[(. * $n / 4 | ceil):((. + 1) * $n / 4 | ceil)] | select(length > 0)]
+            | to_entries | map({part: (.key + 1), urls: (.value | join(","))})')
+          echo "groups=$GROUPS_JSON" >> $GITHUB_OUTPUT
+          echo "count=$(echo "$URLS" | jq length)" >> $GITHUB_OUTPUT
         shell: bash
 
   lighthouse-test:
     needs: build-and-get-urls
-    # This condition ensures 'urls' output from previous job is a non-empty array when this job runs
-    if: fromJson(needs.build-and-get-urls.outputs.urls)[0] != null
+    if: needs.build-and-get-urls.outputs.count != '0'
     runs-on: ubuntu-latest
-    permissions: # Add this to grant write permissions for committing
+    strategy:
+      fail-fast: false
+      matrix:
+        group: ${{ fromJson(needs.build-and-get-urls.outputs.groups) }}
+    name: lighthouse-test (${{ matrix.group.part }})
+    permissions: {}
+    steps:
+      - name: Create Lighthouse reports directory
+        run: mkdir -p ./lighthouse-reports
+
+      - name: Run Lighthouse CI for this part of the pages
+        id: lighthouse_run
+        uses: foo-software/lighthouse-check-action@master
+        with:
+          urls: ${{ matrix.group.urls }}
+          outputDirectory: ./lighthouse-reports
+          # Optional: Set budget to fail the check if scores are below thresholds
+          # budgetPath: .github/lighthouse-budget.json
+
+      - name: Keep the scores for the report
+        env:
+          RESULTS: ${{ steps.lighthouse_run.outputs.lighthouseCheckResults }}
+        run: printf '%s' "$RESULTS" > "scores-${{ matrix.group.part }}.json"
+
+      - name: Upload this part's scores and reports
+        uses: actions/upload-artifact@v7
+        with:
+          name: lighthouse-part-${{ matrix.group.part }}
+          path: |
+            ./lighthouse-reports
+            ./scores-${{ matrix.group.part }}.json
+          retention-days: 1
+
+  report:
+    # Only when every part went through, so the report never covers half of the site.
+    needs: [build-and-get-urls, lighthouse-test]
+    runs-on: ubuntu-latest
+    permissions: # write, to commit the report
       contents: write
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Prepare URLs for Lighthouse
-        id: prepare_lighthouse_urls
-        run: |
-          JSON_URL_ARRAY='${{ needs.build-and-get-urls.outputs.urls }}'
-          COMMA_SEPARATED_URLS=$(echo "$JSON_URL_ARRAY" | jq -r '. | join(",")')
-          echo "Lighthouse URLs: $COMMA_SEPARATED_URLS"
-          echo "LIGHTHOUSE_URL_LIST=$COMMA_SEPARATED_URLS" >> $GITHUB_ENV
-        shell: bash
-
-      - name: Create Lighthouse reports directory
-        run: mkdir -p ./lighthouse-reports
-
-      - name: Run Lighthouse CI for all pages
-        id: lighthouse_run
-        uses: foo-software/lighthouse-check-action@master
+      - name: Download the parts
+        uses: actions/download-artifact@v7
         with:
-          urls: ${{ env.LIGHTHOUSE_URL_LIST }}
-          outputDirectory: ./lighthouse-reports
-          # Optional: Set budget to fail the check if scores are below thresholds
-          # budgetPath: .github/lighthouse-budget.json
+          pattern: lighthouse-part-*
+          path: ${{ runner.temp }}/parts
+          merge-multiple: true
+
+      - name: Put the parts together
+        env:
+          COUNT: ${{ needs.build-and-get-urls.outputs.count }}
+        run: |
+          jq -s '{data: map(.data[])}' "$RUNNER_TEMP"/parts/scores-*.json > "$RUNNER_TEMP/scores.json"
+          mv "$RUNNER_TEMP/parts/lighthouse-reports" ./lighthouse-reports
+          scored=$(jq '.data | length' "$RUNNER_TEMP/scores.json")
+          echo "$scored of $COUNT pages have scores"
+          [ "$scored" = "$COUNT" ]
 
       - name: Generate Lighthouse Summary Report File
-        # This condition makes the step always run, so you see the table even if some Lighthouse audits fail.
-        if: always()
         shell: bash
         run: |
-          RESULTS_JSON_CONTENT='${{ steps.lighthouse_run.outputs.lighthouseCheckResults || '{"data":[]}' }}'
+          RESULTS_JSON_CONTENT=$(cat "$RUNNER_TEMP/scores.json")
 
           ( # Start subshell to redirect all output to lighthousetest.md
             echo "### Lighthouse Score Summary"
