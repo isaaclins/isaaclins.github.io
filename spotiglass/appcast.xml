@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.319</title>
-            <pubDate>Fri, 25 Dec 2026 18:31:27 +0100</pubDate>
-            <sparkle:version>330</sparkle:version>
-            <sparkle:shortVersionString>0.8.319</sparkle:shortVersionString>
+            <title>0.8.320</title>
+            <pubDate>Fri, 25 Dec 2026 19:51:17 +0100</pubDate>
+            <sparkle:version>331</sparkle:version>
+            <sparkle:shortVersionString>0.8.320</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.319
+            <description sparkle:format="plain-text"><![CDATA[0.8.320
+• ⌘A and shift-click in long playlists show their selection faster.
+
+0.8.319
 • ⇧⌘→ now jumps to the next song without the occasional one-frame delay.
 
 0.8.318
@@ -705,12 +708,9 @@
 • A click right after a double-click selects its row again.
 • The song menu shows the right Liked Songs option the first time you right-click a song.
 
-0.8.119
-• Palette results switch language right away, even while Spotify is rate-limiting.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.319/Wax-0.8.319.zip" length="23999779" type="application/octet-stream" sparkle:edSignature="mEQ9fJKAN48HZjpBhsm/u3n4FKnW/7x4B50N1q89rH3VfoPVSPdjuH15bLzgqRgVI7kaVFPHKeW8SO60MQeRCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.320/Wax-0.8.320.zip" length="24010817" type="application/octet-stream" sparkle:edSignature="IScFIZ6aQ6fWALLZ7cjsUHzlBoJW1KMkgXezD1gDFTN7+R0jhkVz6+G++anefB+uI7ZIFIVxT0SrGR7LMDt5CA=="/>
         </item>
     </channel>
 </rss>
