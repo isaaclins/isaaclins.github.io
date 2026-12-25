@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.321</title>
-            <pubDate>Fri, 25 Dec 2026 20:46:47 +0100</pubDate>
-            <sparkle:version>332</sparkle:version>
-            <sparkle:shortVersionString>0.8.321</sparkle:shortVersionString>
+            <title>0.8.322</title>
+            <pubDate>Fri, 25 Dec 2026 22:44:59 +0100</pubDate>
+            <sparkle:version>333</sparkle:version>
+            <sparkle:shortVersionString>0.8.322</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.321
+            <description sparkle:format="plain-text"><![CDATA[0.8.322
+• The queue opens and closes with ⌥⌘Q right away.
+• The queue slides in and out cleanly, and Return or Delete can no longer act on a hidden song.
+
+0.8.321
 • The pop-out window resizes smoothly, without stutter.
 
 0.8.320
@@ -703,12 +707,9 @@
 0.8.123
 • The update window now shows what changed in every version you skipped, not just the newest one.
 
-0.8.122
-• Apple Music playlists show a song you unliked and added back once, at the end, while the library catches up.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.321/Wax-0.8.321.zip" length="24020404" type="application/octet-stream" sparkle:edSignature="kloK6OHpA7v/C0DTk+OKalYjjSltdlO5M1J/JuVJagkBHfDcUeO6RbkrJztV5NU8O6WKFD8ZmFqruNTmtVvUCQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.322/Wax-0.8.322.zip" length="24076602" type="application/octet-stream" sparkle:edSignature="1jRi7Y9Vx8CCxEl4jTS7KA2Nr1k+f/rOX39DzmKWfwRt2XlJreQUz1+Eb77TH7PNLgZgGYdPMuPIekKNgie8Cg=="/>
         </item>
     </channel>
 </rss>
