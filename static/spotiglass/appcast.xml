@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.320</title>
-            <pubDate>Fri, 25 Dec 2026 19:51:17 +0100</pubDate>
-            <sparkle:version>331</sparkle:version>
-            <sparkle:shortVersionString>0.8.320</sparkle:shortVersionString>
+            <title>0.8.321</title>
+            <pubDate>Fri, 25 Dec 2026 20:46:47 +0100</pubDate>
+            <sparkle:version>332</sparkle:version>
+            <sparkle:shortVersionString>0.8.321</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.320
+            <description sparkle:format="plain-text"><![CDATA[0.8.321
+• The pop-out window resizes smoothly, without stutter.
+
+0.8.320
 • ⌘A and shift-click in long playlists show their selection faster.
 
 0.8.319
@@ -703,14 +706,9 @@
 0.8.122
 • Apple Music playlists show a song you unliked and added back once, at the end, while the library catches up.
 
-0.8.121
-• The first click in a long playlist shows its selection right away.
-• A click right after a double-click selects its row again.
-• The song menu shows the right Liked Songs option the first time you right-click a song.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.320/Wax-0.8.320.zip" length="24010817" type="application/octet-stream" sparkle:edSignature="IScFIZ6aQ6fWALLZ7cjsUHzlBoJW1KMkgXezD1gDFTN7+R0jhkVz6+G++anefB+uI7ZIFIVxT0SrGR7LMDt5CA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.321/Wax-0.8.321.zip" length="24020404" type="application/octet-stream" sparkle:edSignature="kloK6OHpA7v/C0DTk+OKalYjjSltdlO5M1J/JuVJagkBHfDcUeO6RbkrJztV5NU8O6WKFD8ZmFqruNTmtVvUCQ=="/>
         </item>
     </channel>
 </rss>
