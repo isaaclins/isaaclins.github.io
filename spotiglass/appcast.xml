@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.318</title>
-            <pubDate>Fri, 25 Dec 2026 17:20:16 +0100</pubDate>
-            <sparkle:version>329</sparkle:version>
-            <sparkle:shortVersionString>0.8.318</sparkle:shortVersionString>
+            <title>0.8.319</title>
+            <pubDate>Fri, 25 Dec 2026 18:31:27 +0100</pubDate>
+            <sparkle:version>330</sparkle:version>
+            <sparkle:shortVersionString>0.8.319</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.318
+            <description sparkle:format="plain-text"><![CDATA[0.8.319
+• ⇧⌘→ now jumps to the next song without the occasional one-frame delay.
+
+0.8.318
 • Shuffle with ⌥⌘S now shows about 7 ms sooner, and the queue order follows right after.
 
 0.8.317
@@ -705,13 +708,9 @@
 0.8.119
 • Palette results switch language right away, even while Spotify is rate-limiting.
 
-0.8.117
-• Apple Music playlists you just opened stay cached and don't reload.
-• Artist album lists and playlist song counts no longer reload for no reason after a clock change.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.318/Wax-0.8.318.zip" length="23991777" type="application/octet-stream" sparkle:edSignature="XAXGSl8CknBdPBfqvPbLugC44ngxe5AooeQYnx4Pxvxv5SZtfOOtEh258MFz6fUS9MDe0Ffak5mcGnTbqb7uBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.319/Wax-0.8.319.zip" length="23999779" type="application/octet-stream" sparkle:edSignature="mEQ9fJKAN48HZjpBhsm/u3n4FKnW/7x4B50N1q89rH3VfoPVSPdjuH15bLzgqRgVI7kaVFPHKeW8SO60MQeRCA=="/>
         </item>
     </channel>
 </rss>
