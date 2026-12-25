@@ -76,8 +76,10 @@
   document.querySelectorAll('.shot.video video, video.gif').forEach(function (vid) {
     vid.controls = reduce;
     if (reduce) return;
+    /* autoplay refused (iOS Low Power Mode): let a tap play it */
+    var blocked = function (err) { if (err.name === 'NotAllowedError') vid.controls = true; };
     new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(function () {}); } else vid.pause(); });
+      es.forEach(function (e) { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(blocked); } else vid.pause(); });
     }, { threshold: .3 }).observe(vid);
   });
 })();
