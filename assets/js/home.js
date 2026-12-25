@@ -1,6 +1,6 @@
 /* Home page only: the name decrypt, the Zurich clock, scroll reveals, the
    git-log rail, j/k, Stewie's chat and dream countdown, the pi-vault loop,
-   the demo video and the click-to-copy address. */
+   the intro film and the click-to-copy address. */
 (function () {
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -138,14 +138,6 @@
         else if (!e.isIntersecting && t) { clearInterval(t); t = null; }
       });
     }, { threshold: .3 }).observe(shot);
-  });
-
-  /* demo video plays only while on screen; reduced motion gets controls instead */
-  document.querySelectorAll('.shot.video video').forEach(function (vid) {
-    if (reduce) { vid.controls = true; return; }
-    new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(function () {}); } else vid.pause(); });
-    }, { threshold: .3 }).observe(vid);
   });
 
   /* intro film: plays once while on screen, pauses off screen. Reduced motion

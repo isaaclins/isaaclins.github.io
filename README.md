@@ -39,6 +39,8 @@ hugo --gc --minify     # production build into ./public
    `description`, optional `image`). `description` should be under 160
    characters for SEO.
 3. Drop images in `images/` and reference them as `/images/<file>`.
+   For a GIF, also run `scripts/gif-to-video.sh images/<file>.gif` and commit
+   the `.mp4` and `.jpg` it makes: the post then shows the video.
 4. Optionally install the local hooks: `pip install pre-commit && pre-commit install`.
    They run markdownlint, cspell, and the validators in `scripts/`.
 

@@ -70,4 +70,14 @@
       } else toast(msg + 'Copy it from here.', 5000);
     });
   });
+
+  /* the home page's demo video and the videos that stand in for GIFs in posts
+     play only while on screen; reduced motion gets controls instead */
+  document.querySelectorAll('.shot.video video, video.gif').forEach(function (vid) {
+    vid.controls = reduce;
+    if (reduce) return;
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(function () {}); } else vid.pause(); });
+    }, { threshold: .3 }).observe(vid);
+  });
 })();

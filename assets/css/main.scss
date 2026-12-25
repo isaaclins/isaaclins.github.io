@@ -240,10 +240,15 @@ blockquote {
   }
 }
 
-img {
+img,
+video.gif {
   max-width: 100%;
   display: block;
   margin: 0 auto;
+}
+
+video.gif {
+  height: auto;
 }
 
 figcaption {
