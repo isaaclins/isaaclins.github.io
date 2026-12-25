@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.315</title>
-            <pubDate>Fri, 25 Dec 2026 11:39:17 +0100</pubDate>
-            <sparkle:version>326</sparkle:version>
-            <sparkle:shortVersionString>0.8.315</sparkle:shortVersionString>
+            <title>0.8.316</title>
+            <pubDate>Fri, 25 Dec 2026 14:19:26 +0100</pubDate>
+            <sparkle:version>327</sparkle:version>
+            <sparkle:shortVersionString>0.8.316</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.315
+            <description sparkle:format="plain-text"><![CDATA[0.8.316
+• Edit, Select All now selects a long playlist at once, as fast as ⌘A.
+• Sidebar playlists and Search (⌘F) open noticeably faster.
+
+0.8.315
 • ⌘, opens Settings almost instantly.
 
 0.8.314
@@ -705,12 +709,9 @@
 0.8.115
 • Play and pause respond faster, even with a 1000-song playlist open.
 
-0.8.110
-• Library playlists show the right cover even when the library finishes loading after the list appears.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.315/Wax-0.8.315.zip" length="23953713" type="application/octet-stream" sparkle:edSignature="vlHfdvJUihbdsnq1lnM0v/gjo+bMLbqgziU6Xh/8kgsqrP/TkaGuO8f52O+MOaWAIx6qKy1xSlQ0R051xBOABQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.316/Wax-0.8.316.zip" length="23977444" type="application/octet-stream" sparkle:edSignature="WkdoZqqhRvU5Xhf5stQvcPp7QxNtDD+jp/X7aO5+tXhB4kLOuQrVUYBg1ACoVIXKJHue8wtL72mKf6aOnZOUAA=="/>
         </item>
     </channel>
 </rss>
