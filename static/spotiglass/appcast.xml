@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.322</title>
-            <pubDate>Fri, 25 Dec 2026 22:44:59 +0100</pubDate>
-            <sparkle:version>333</sparkle:version>
-            <sparkle:shortVersionString>0.8.322</sparkle:shortVersionString>
+            <title>0.8.323</title>
+            <pubDate>Sat, 26 Dec 2026 00:40:52 +0100</pubDate>
+            <sparkle:version>334</sparkle:version>
+            <sparkle:shortVersionString>0.8.323</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.322
+            <description sparkle:format="plain-text"><![CDATA[0.8.323
+• Lyrics in the pop-out respond right away to ↑ and ↓, and always open on the line being sung.
+
+0.8.322
 • The queue opens and closes with ⌥⌘Q right away.
 • The queue slides in and out cleanly, and Return or Delete can no longer act on a hidden song.
 
@@ -704,12 +707,9 @@
 • Connect works right after you cancel a Spotify sign-in.
 • Only Spotify can end a sign-in, and a refused sign-in shows a clear message.
 
-0.8.123
-• The update window now shows what changed in every version you skipped, not just the newest one.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.322/Wax-0.8.322.zip" length="24076602" type="application/octet-stream" sparkle:edSignature="1jRi7Y9Vx8CCxEl4jTS7KA2Nr1k+f/rOX39DzmKWfwRt2XlJreQUz1+Eb77TH7PNLgZgGYdPMuPIekKNgie8Cg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.323/Wax-0.8.323.zip" length="24079760" type="application/octet-stream" sparkle:edSignature="6l1JpNj7UcQ2ub0ynKXz5kpn1zN1HyhFPXluDHjoo0tB41zabDfpbXU9SHYD3RXXd7UWCaEb1vEgtg6YHBA1Dg=="/>
         </item>
     </channel>
 </rss>
