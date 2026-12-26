@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.337</title>
-            <pubDate>Sat, 26 Dec 2026 13:25:45 +0100</pubDate>
-            <sparkle:version>348</sparkle:version>
-            <sparkle:shortVersionString>0.8.337</sparkle:shortVersionString>
+            <title>0.8.338</title>
+            <pubDate>Sat, 26 Dec 2026 14:47:01 +0100</pubDate>
+            <sparkle:version>349</sparkle:version>
+            <sparkle:shortVersionString>0.8.338</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.337
+            <description sparkle:format="plain-text"><![CDATA[0.8.338
+• Your saved Spotify playlists show in the sidebar right at launch, even before Spotify has finished signing you in.
+
+0.8.337
 • The playing bars stay easy to see in light mode when Wax is in the background.
 
 0.8.336
@@ -690,13 +693,9 @@
 • While Spotify is busy or you're offline, the player bar shows a calm waiting clock instead of a warning.
 • While Spotify is busy or you're offline, pins and Home stay calm and fill in by themselves once Spotify is back.
 
-0.8.138
-• When Sync Library is off, the sidebar and Liked Songs say so and tell you where to turn it on, instead of loading for minutes.
-• Sidebar messages about playlists and Sync Library now wrap in full instead of being cut to one line.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.337/Wax-0.8.337.zip" length="24319054" type="application/octet-stream" sparkle:edSignature="Nk/n7WAoiqyBtu0kZ0f+XdqR2cHzrVAszf986qGOpwbLl+INO4KZxUIk/uRY1Z34v+Kcbnsi3otHgTsw1mYVBA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.338/Wax-0.8.338.zip" length="24367794" type="application/octet-stream" sparkle:edSignature="Vgm4hOohhETrFtrdRxTUYhKgUpMSSICvoZORC5ygBcotReev5NF+AqshxYQR4RA60flvrc5LFryAGr3+ovJQAQ=="/>
         </item>
     </channel>
 </rss>
