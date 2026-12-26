@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.334</title>
-            <pubDate>Sat, 26 Dec 2026 10:54:42 +0100</pubDate>
-            <sparkle:version>345</sparkle:version>
-            <sparkle:shortVersionString>0.8.334</sparkle:shortVersionString>
+            <title>0.8.335</title>
+            <pubDate>Sat, 26 Dec 2026 11:50:33 +0100</pubDate>
+            <sparkle:version>346</sparkle:version>
+            <sparkle:shortVersionString>0.8.335</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.334
+            <description sparkle:format="plain-text"><![CDATA[0.8.335
+• ⌘A in a long playlist does less work when it selects every row.
+
+0.8.334
 • The Return to current line pill no longer pulses while it's on screen.
 
 0.8.333
@@ -695,13 +698,9 @@
 • Light, Dark and System switch every window at once.
 • The pop-out lyrics window follows Wax's Light or Dark setting.
 
-0.8.135
-• Saving or removing a song on an Apple Music album page updates its check right away.
-• Adding or removing an Apple Music album from your library updates the checks on that album page at once.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.334/Wax-0.8.334.zip" length="24280710" type="application/octet-stream" sparkle:edSignature="gOF8Kt8hhs6ZSmqLfZoXN7JzuzCv3G6t0txhvuO5BF6M665p9TC/pJSK/9U7mjPdhI7E4ty+Yzzw0HzEtu2hCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.335/Wax-0.8.335.zip" length="24281160" type="application/octet-stream" sparkle:edSignature="ZmqZHhKoRcKqj91k+BDEmhBcU9p2i/KOjsnbKXkPySMy+nfQNtRNAbsKNoGZ0jfXeucwd5Ms4RZgyOgttieCBQ=="/>
         </item>
     </channel>
 </rss>
