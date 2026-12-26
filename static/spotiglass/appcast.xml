@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.335</title>
-            <pubDate>Sat, 26 Dec 2026 11:50:33 +0100</pubDate>
-            <sparkle:version>346</sparkle:version>
-            <sparkle:shortVersionString>0.8.335</sparkle:shortVersionString>
+            <title>0.8.336</title>
+            <pubDate>Sat, 26 Dec 2026 12:12:08 +0100</pubDate>
+            <sparkle:version>347</sparkle:version>
+            <sparkle:shortVersionString>0.8.336</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.335
+            <description sparkle:format="plain-text"><![CDATA[0.8.336
+• Open lyrics and the lyrics pop-out use much less processor power while a song plays.
+
+0.8.335
 • ⌘A in a long playlist does less work when it selects every row.
 
 0.8.334
@@ -693,14 +696,9 @@
 • Add to Queue responds right away, even just after a new album starts on Apple Music.
 • You can fix lyrics timing from the compact lyrics strip in the pop-out window, and reset it there too.
 
-0.8.136
-• Settings respond faster, and switching language or appearance shows up sooner.
-• Light, Dark and System switch every window at once.
-• The pop-out lyrics window follows Wax's Light or Dark setting.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.335/Wax-0.8.335.zip" length="24281160" type="application/octet-stream" sparkle:edSignature="ZmqZHhKoRcKqj91k+BDEmhBcU9p2i/KOjsnbKXkPySMy+nfQNtRNAbsKNoGZ0jfXeucwd5Ms4RZgyOgttieCBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.336/Wax-0.8.336.zip" length="24302741" type="application/octet-stream" sparkle:edSignature="4/h8xE6t+uHVKO3+dSjtRgEOFXx6zHuef0V6Yc+frV7larSbElNOtJxJ/xvc1VdzVl7BbvG5Od8UuiQ7KIStCA=="/>
         </item>
     </channel>
 </rss>
