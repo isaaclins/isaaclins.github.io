@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.333</title>
-            <pubDate>Sat, 26 Dec 2026 10:33:27 +0100</pubDate>
-            <sparkle:version>344</sparkle:version>
-            <sparkle:shortVersionString>0.8.333</sparkle:shortVersionString>
+            <title>0.8.334</title>
+            <pubDate>Sat, 26 Dec 2026 10:54:42 +0100</pubDate>
+            <sparkle:version>345</sparkle:version>
+            <sparkle:shortVersionString>0.8.334</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.333
+            <description sparkle:format="plain-text"><![CDATA[0.8.334
+• The Return to current line pill no longer pulses while it's on screen.
+
+0.8.333
 • Long Spotify playlists and Liked Songs show their first songs right away.
 
 0.8.332
@@ -696,12 +699,9 @@
 • Saving or removing a song on an Apple Music album page updates its check right away.
 • Adding or removing an Apple Music album from your library updates the checks on that album page at once.
 
-0.8.134
-• Moving the selection in long playlists is quick again, including going from a range of songs back to one.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.333/Wax-0.8.333.zip" length="24292799" type="application/octet-stream" sparkle:edSignature="IQej2mAQW/4pU5VyikTf6yoBlMnHykpqOse5C+SqD4YXCh5y1T3wrdK0b+MWXQGEs16xQnsdvUqHoHsJcgoGAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.334/Wax-0.8.334.zip" length="24280710" type="application/octet-stream" sparkle:edSignature="gOF8Kt8hhs6ZSmqLfZoXN7JzuzCv3G6t0txhvuO5BF6M665p9TC/pJSK/9U7mjPdhI7E4ty+Yzzw0HzEtu2hCA=="/>
         </item>
     </channel>
 </rss>
