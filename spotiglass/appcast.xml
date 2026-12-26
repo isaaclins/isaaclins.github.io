@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.339</title>
-            <pubDate>Sat, 26 Dec 2026 15:07:54 +0100</pubDate>
-            <sparkle:version>350</sparkle:version>
-            <sparkle:shortVersionString>0.8.339</sparkle:shortVersionString>
+            <title>0.8.340</title>
+            <pubDate>Sat, 26 Dec 2026 15:51:24 +0100</pubDate>
+            <sparkle:version>351</sparkle:version>
+            <sparkle:shortVersionString>0.8.340</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.339
+            <description sparkle:format="plain-text"><![CDATA[0.8.340
+• Clicking the other copy of a song that is already playing starts it from that row, and only the row that plays is marked.
+
+0.8.339
 • Clicking the second copy of a song in a list now plays on from that copy.
 • Clicking another copy of a song while one is still starting now plays the copy you clicked.
 
@@ -688,12 +691,9 @@
 0.8.141
 • Fixing lyric timing in the pop-out and its strip feels quicker when you let go.
 
-0.8.140
-• Lyrics open faster with ⌥⌘L at full window size.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.339/Wax-0.8.339.zip" length="24383535" type="application/octet-stream" sparkle:edSignature="iY9hMnDnx5jsR/72aCYXMPCYbU3DXAZvdURpTVdkRxnGj92KVE8MXYO4eRHElYMBUcoRLR67TDCQsbaRmTqlDQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.340/Wax-0.8.340.zip" length="24425451" type="application/octet-stream" sparkle:edSignature="QukDhdIm0TLZS+mOlJuZSsOnrht6ijWU1WdmanWVVnkyYI99feHXqQgOlnMNBgSlXeSBqR1eXoQ3fzGCSqwFDg=="/>
         </item>
     </channel>
 </rss>
