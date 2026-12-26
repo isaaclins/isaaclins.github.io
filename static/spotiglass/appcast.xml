@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.326</title>
-            <pubDate>Sat, 26 Dec 2026 03:49:56 +0100</pubDate>
-            <sparkle:version>337</sparkle:version>
-            <sparkle:shortVersionString>0.8.326</sparkle:shortVersionString>
+            <title>0.8.327</title>
+            <pubDate>Sat, 26 Dec 2026 04:55:23 +0100</pubDate>
+            <sparkle:version>338</sparkle:version>
+            <sparkle:shortVersionString>0.8.327</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.326
+            <description sparkle:format="plain-text"><![CDATA[0.8.327
+• Picking a row right after opening a pinned artist no longer jumps back to the artist.
+
+0.8.326
 • Lyrics fade in and out smoothly, even on a busy Mac.
 
 0.8.325
@@ -696,16 +699,9 @@
 0.8.128
 • Moving the volume slider no longer redraws the rest of the player bar.
 
-0.8.127
-• The pins notice in the sidebar no longer comes back on every launch for the same file.
-• A settings.json link to a folder that doesn't exist yet stays a link.
-• The pins notice in the sidebar can be dismissed, and it has a Reveal in Finder button.
-• Settings › Keyboard lists every shortcut that is turned off.
-• The pins notice explains plainly that changes to your pins won't be saved.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.326/Wax-0.8.326.zip" length="24107516" type="application/octet-stream" sparkle:edSignature="34SriG6AJ1beByGGssVL9miZHMepFkx1H2MFx4AlD8VOcQwCfLcoqZQrrs3mcNUYt5wFBf9Ac63LacSYLfVZAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.327/Wax-0.8.327.zip" length="24107627" type="application/octet-stream" sparkle:edSignature="qtgRqCbw2PEvNpU4Y63aX5cnYbBxzW82hpq7D2bklLZAUGAJyRSotgfPRFUyuVhizeDPWMOQHn8JzCt8p/YIDA=="/>
         </item>
     </channel>
 </rss>
