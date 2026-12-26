@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.328</title>
-            <pubDate>Sat, 26 Dec 2026 06:37:45 +0100</pubDate>
-            <sparkle:version>339</sparkle:version>
-            <sparkle:shortVersionString>0.8.328</sparkle:shortVersionString>
+            <title>0.8.329</title>
+            <pubDate>Sat, 26 Dec 2026 07:59:17 +0100</pubDate>
+            <sparkle:version>340</sparkle:version>
+            <sparkle:shortVersionString>0.8.329</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.328
+            <description sparkle:format="plain-text"><![CDATA[0.8.329
+• The lyrics pop-out opens faster and shows the current line right away.
+
+0.8.328
 • Clicking a song past the 100th in a long Spotify playlist or Liked Songs now starts that song.
 
 0.8.327
@@ -696,12 +699,9 @@
 0.8.130
 • Wax keeps the older part of its log file when it cannot move the full file aside.
 
-0.8.129
-• Pinning a result in the command palette with ⌘↩ now shows up much sooner.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.328/Wax-0.8.328.zip" length="24108379" type="application/octet-stream" sparkle:edSignature="bj4pPqqlKtiqZQN+cSIJsiRviWzI56S1npg1s1GaZPhhAiUq7qZ40vG1UnMA6XP0JHnJmCdi6kJn67tg4VfcAw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.329/Wax-0.8.329.zip" length="24139484" type="application/octet-stream" sparkle:edSignature="mRUSCjHOCWpR/H0QYqpDKprqBTtwk5kX4KL3o1mjbu1tHPofYxarpu2Vst22gxVCLsnE/3tuRm4p40nEV1weAQ=="/>
         </item>
     </channel>
 </rss>
