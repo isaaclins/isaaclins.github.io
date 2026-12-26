@@ -70,4 +70,16 @@
       } else toast(msg + 'Copy it from here.', 5000);
     });
   });
+
+  /* the home page's demo video and the videos that stand in for GIFs in posts
+     play only while on screen; reduced motion gets controls instead */
+  document.querySelectorAll('.shot.video video, video.gif').forEach(function (vid) {
+    vid.controls = reduce;
+    if (reduce) return;
+    /* autoplay refused (iOS Low Power Mode): let a tap play it */
+    var blocked = function (err) { if (err.name === 'NotAllowedError') vid.controls = true; };
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(blocked); } else vid.pause(); });
+    }, { threshold: .3 }).observe(vid);
+  });
 })();
