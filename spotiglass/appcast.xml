@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.327</title>
-            <pubDate>Sat, 26 Dec 2026 04:55:23 +0100</pubDate>
-            <sparkle:version>338</sparkle:version>
-            <sparkle:shortVersionString>0.8.327</sparkle:shortVersionString>
+            <title>0.8.328</title>
+            <pubDate>Sat, 26 Dec 2026 06:37:45 +0100</pubDate>
+            <sparkle:version>339</sparkle:version>
+            <sparkle:shortVersionString>0.8.328</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.327
+            <description sparkle:format="plain-text"><![CDATA[0.8.328
+• Clicking a song past the 100th in a long Spotify playlist or Liked Songs now starts that song.
+
+0.8.327
 • Picking a row right after opening a pinned artist no longer jumps back to the artist.
 
 0.8.326
@@ -696,12 +699,9 @@
 0.8.129
 • Pinning a result in the command palette with ⌘↩ now shows up much sooner.
 
-0.8.128
-• Moving the volume slider no longer redraws the rest of the player bar.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.327/Wax-0.8.327.zip" length="24107627" type="application/octet-stream" sparkle:edSignature="qtgRqCbw2PEvNpU4Y63aX5cnYbBxzW82hpq7D2bklLZAUGAJyRSotgfPRFUyuVhizeDPWMOQHn8JzCt8p/YIDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.328/Wax-0.8.328.zip" length="24108379" type="application/octet-stream" sparkle:edSignature="bj4pPqqlKtiqZQN+cSIJsiRviWzI56S1npg1s1GaZPhhAiUq7qZ40vG1UnMA6XP0JHnJmCdi6kJn67tg4VfcAw=="/>
         </item>
     </channel>
 </rss>
