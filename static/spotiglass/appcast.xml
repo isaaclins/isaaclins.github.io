@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.343</title>
-            <pubDate>Sat, 26 Dec 2026 18:06:35 +0100</pubDate>
-            <sparkle:version>354</sparkle:version>
-            <sparkle:shortVersionString>0.8.343</sparkle:shortVersionString>
+            <title>0.8.344</title>
+            <pubDate>Sat, 26 Dec 2026 20:44:14 +0100</pubDate>
+            <sparkle:version>355</sparkle:version>
+            <sparkle:shortVersionString>0.8.344</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.343
+            <description sparkle:format="plain-text"><![CDATA[0.8.344
+• Selecting everything with ⌘A in a long playlist shows up faster.
+
+0.8.343
 • When you press Play at the top of a playlist, only the copy of a repeated song that is playing is marked, and clicking the other copy starts it.
 
 0.8.342
@@ -688,12 +691,9 @@
 • Artists you only have uploads from keep their own page, even when another Apple Music artist has the same name.
 • Reopening an artist with no Apple Music match is quicker.
 
-0.8.144
-• Up next keeps all its songs after going back, even when the playlist has a song twice.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.343/Wax-0.8.343.zip" length="24472465" type="application/octet-stream" sparkle:edSignature="K2tU158vI96ESEzqqwDr0ca1HyyvfxqYEZHo8ZAMFgS2boIbIo5taizf/QTZeQggnph/FkGvhE31B5ukGh9RDA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.344/Wax-0.8.344.zip" length="24489770" type="application/octet-stream" sparkle:edSignature="s6A8QEzAZ4s7zbcYcslGQbu2E/4SmBNAwxr7L0udzuBw082yirHswUVeum3oiMFwVQpSwqz8WjvrkMaK19iUAA=="/>
         </item>
     </channel>
 </rss>
