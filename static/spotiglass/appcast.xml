@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.336</title>
-            <pubDate>Sat, 26 Dec 2026 12:12:08 +0100</pubDate>
-            <sparkle:version>347</sparkle:version>
-            <sparkle:shortVersionString>0.8.336</sparkle:shortVersionString>
+            <title>0.8.337</title>
+            <pubDate>Sat, 26 Dec 2026 13:25:45 +0100</pubDate>
+            <sparkle:version>348</sparkle:version>
+            <sparkle:shortVersionString>0.8.337</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.336
+            <description sparkle:format="plain-text"><![CDATA[0.8.337
+• The playing bars stay easy to see in light mode when Wax is in the background.
+
+0.8.336
 • Open lyrics and the lyrics pop-out use much less processor power while a song plays.
 
 0.8.335
@@ -691,14 +694,9 @@
 • When Sync Library is off, the sidebar and Liked Songs say so and tell you where to turn it on, instead of loading for minutes.
 • Sidebar messages about playlists and Sync Library now wrap in full instead of being cut to one line.
 
-0.8.137
-• Adding songs to the Apple Music queue no longer stops what is playing.
-• Add to Queue responds right away, even just after a new album starts on Apple Music.
-• You can fix lyrics timing from the compact lyrics strip in the pop-out window, and reset it there too.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.336/Wax-0.8.336.zip" length="24302741" type="application/octet-stream" sparkle:edSignature="4/h8xE6t+uHVKO3+dSjtRgEOFXx6zHuef0V6Yc+frV7larSbElNOtJxJ/xvc1VdzVl7BbvG5Od8UuiQ7KIStCA=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.337/Wax-0.8.337.zip" length="24319054" type="application/octet-stream" sparkle:edSignature="Nk/n7WAoiqyBtu0kZ0f+XdqR2cHzrVAszf986qGOpwbLl+INO4KZxUIk/uRY1Z34v+Kcbnsi3otHgTsw1mYVBA=="/>
         </item>
     </channel>
 </rss>
