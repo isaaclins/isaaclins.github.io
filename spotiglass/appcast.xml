@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.323</title>
-            <pubDate>Sat, 26 Dec 2026 00:40:52 +0100</pubDate>
-            <sparkle:version>334</sparkle:version>
-            <sparkle:shortVersionString>0.8.323</sparkle:shortVersionString>
+            <title>0.8.324</title>
+            <pubDate>Sat, 26 Dec 2026 01:43:10 +0100</pubDate>
+            <sparkle:version>335</sparkle:version>
+            <sparkle:shortVersionString>0.8.324</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.323
+            <description sparkle:format="plain-text"><![CDATA[0.8.324
+• The pop-out's waveform uses far less processor time while music plays.
+
+0.8.323
 • Lyrics in the pop-out respond right away to ↑ and ↓, and always open on the line being sung.
 
 0.8.322
@@ -703,13 +706,9 @@
 • Very long Spotify lists stop loading at 100,000 items instead of growing without limit.
 • Apple Music lists stop loading when they reach their page limit instead of looping on repeated items.
 
-0.8.124
-• Connect works right after you cancel a Spotify sign-in.
-• Only Spotify can end a sign-in, and a refused sign-in shows a clear message.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.323/Wax-0.8.323.zip" length="24079760" type="application/octet-stream" sparkle:edSignature="6l1JpNj7UcQ2ub0ynKXz5kpn1zN1HyhFPXluDHjoo0tB41zabDfpbXU9SHYD3RXXd7UWCaEb1vEgtg6YHBA1Dg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.324/Wax-0.8.324.zip" length="24098608" type="application/octet-stream" sparkle:edSignature="L8fYJ5NtQTMtRYteQcPx0RcfOQLrOP8Qd2zXwaEGc+xbhFlF9sJqh51g5RE29LJeUTOnEaWHRXsXVLyEVvkiAg=="/>
         </item>
     </channel>
 </rss>
