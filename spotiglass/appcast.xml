@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.342</title>
-            <pubDate>Sat, 26 Dec 2026 17:45:59 +0100</pubDate>
-            <sparkle:version>353</sparkle:version>
-            <sparkle:shortVersionString>0.8.342</sparkle:shortVersionString>
+            <title>0.8.343</title>
+            <pubDate>Sat, 26 Dec 2026 18:06:35 +0100</pubDate>
+            <sparkle:version>354</sparkle:version>
+            <sparkle:shortVersionString>0.8.343</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.342
+            <description sparkle:format="plain-text"><![CDATA[0.8.343
+• When you press Play at the top of a playlist, only the copy of a repeated song that is playing is marked, and clicking the other copy starts it.
+
+0.8.342
 • When repeat starts a playlist over, the highlight now sits on the song that is actually playing.
 
 0.8.341
@@ -688,12 +691,9 @@
 0.8.144
 • Up next keeps all its songs after going back, even when the playlist has a song twice.
 
-0.8.143
-• "In your library" on an artist page now shows only that artist's own saved songs, not songs by others from a saved compilation.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.342/Wax-0.8.342.zip" length="24462527" type="application/octet-stream" sparkle:edSignature="4vlJRkZBMq9siohAuH2zR7lGvkz4aHqnxbZHoBtMKW0qIU8aeNN6E6M0bj1oIZez5tOP3xOVga69fJh74GKrBQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.343/Wax-0.8.343.zip" length="24472465" type="application/octet-stream" sparkle:edSignature="K2tU158vI96ESEzqqwDr0ca1HyyvfxqYEZHo8ZAMFgS2boIbIo5taizf/QTZeQggnph/FkGvhE31B5ukGh9RDA=="/>
         </item>
     </channel>
 </rss>
