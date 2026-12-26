@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.325</title>
-            <pubDate>Sat, 26 Dec 2026 02:37:32 +0100</pubDate>
-            <sparkle:version>336</sparkle:version>
-            <sparkle:shortVersionString>0.8.325</sparkle:shortVersionString>
+            <title>0.8.326</title>
+            <pubDate>Sat, 26 Dec 2026 03:49:56 +0100</pubDate>
+            <sparkle:version>337</sparkle:version>
+            <sparkle:shortVersionString>0.8.326</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.325
+            <description sparkle:format="plain-text"><![CDATA[0.8.326
+• Lyrics fade in and out smoothly, even on a busy Mac.
+
+0.8.325
 • Playlists that Spotify lists twice no longer crash Wax, and the crash at every launch is gone.
 
 0.8.324
@@ -700,12 +703,9 @@
 • Settings › Keyboard lists every shortcut that is turned off.
 • The pins notice explains plainly that changes to your pins won't be saved.
 
-0.8.126
-• Recording a new shortcut in Settings now shows the keys right away.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.325/Wax-0.8.325.zip" length="24099293" type="application/octet-stream" sparkle:edSignature="a5WH8WRvU6EyPDW4u7Zl0UyvP0wtUKy9sC0vr0ZitWouRz3PRzKno8znaUlUo5DcP3GCj6cJXg4RIWdLuB9GDw=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.326/Wax-0.8.326.zip" length="24107516" type="application/octet-stream" sparkle:edSignature="34SriG6AJ1beByGGssVL9miZHMepFkx1H2MFx4AlD8VOcQwCfLcoqZQrrs3mcNUYt5wFBf9Ac63LacSYLfVZAg=="/>
         </item>
     </channel>
 </rss>
