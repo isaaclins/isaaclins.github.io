@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.324</title>
-            <pubDate>Sat, 26 Dec 2026 01:43:10 +0100</pubDate>
-            <sparkle:version>335</sparkle:version>
-            <sparkle:shortVersionString>0.8.324</sparkle:shortVersionString>
+            <title>0.8.325</title>
+            <pubDate>Sat, 26 Dec 2026 02:37:32 +0100</pubDate>
+            <sparkle:version>336</sparkle:version>
+            <sparkle:shortVersionString>0.8.325</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.324
+            <description sparkle:format="plain-text"><![CDATA[0.8.325
+• Playlists that Spotify lists twice no longer crash Wax, and the crash at every launch is gone.
+
+0.8.324
 • The pop-out's waveform uses far less processor time while music plays.
 
 0.8.323
@@ -700,15 +703,9 @@
 0.8.126
 • Recording a new shortcut in Settings now shows the keys right away.
 
-0.8.125
-• Adding and removing songs waits out Spotify's rate limit and no longer crashes on a bad wait time.
-• Library and playlist pages only load from Spotify's and Apple Music's own servers.
-• Very long Spotify lists stop loading at 100,000 items instead of growing without limit.
-• Apple Music lists stop loading when they reach their page limit instead of looping on repeated items.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.324/Wax-0.8.324.zip" length="24098608" type="application/octet-stream" sparkle:edSignature="L8fYJ5NtQTMtRYteQcPx0RcfOQLrOP8Qd2zXwaEGc+xbhFlF9sJqh51g5RE29LJeUTOnEaWHRXsXVLyEVvkiAg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.325/Wax-0.8.325.zip" length="24099293" type="application/octet-stream" sparkle:edSignature="a5WH8WRvU6EyPDW4u7Zl0UyvP0wtUKy9sC0vr0ZitWouRz3PRzKno8znaUlUo5DcP3GCj6cJXg4RIWdLuB9GDw=="/>
         </item>
     </channel>
 </rss>
