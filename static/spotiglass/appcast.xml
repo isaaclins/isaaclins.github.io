@@ -3,12 +3,16 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.338</title>
-            <pubDate>Sat, 26 Dec 2026 14:47:01 +0100</pubDate>
-            <sparkle:version>349</sparkle:version>
-            <sparkle:shortVersionString>0.8.338</sparkle:shortVersionString>
+            <title>0.8.339</title>
+            <pubDate>Sat, 26 Dec 2026 15:07:54 +0100</pubDate>
+            <sparkle:version>350</sparkle:version>
+            <sparkle:shortVersionString>0.8.339</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.338
+            <description sparkle:format="plain-text"><![CDATA[0.8.339
+• Clicking the second copy of a song in a list now plays on from that copy.
+• Clicking another copy of a song while one is still starting now plays the copy you clicked.
+
+0.8.338
 • Your saved Spotify playlists show in the sidebar right at launch, even before Spotify has finished signing you in.
 
 0.8.337
@@ -687,15 +691,9 @@
 0.8.140
 • Lyrics open faster with ⌥⌘L at full window size.
 
-0.8.139
-• Apple Music playlists no longer keep showing a song you added after it was removed on another device.
-• At launch, the player no longer says the Spotify session is missing permissions while it is still reconnecting.
-• While Spotify is busy or you're offline, the player bar shows a calm waiting clock instead of a warning.
-• While Spotify is busy or you're offline, pins and Home stay calm and fill in by themselves once Spotify is back.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.338/Wax-0.8.338.zip" length="24367794" type="application/octet-stream" sparkle:edSignature="Vgm4hOohhETrFtrdRxTUYhKgUpMSSICvoZORC5ygBcotReev5NF+AqshxYQR4RA60flvrc5LFryAGr3+ovJQAQ=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.339/Wax-0.8.339.zip" length="24383535" type="application/octet-stream" sparkle:edSignature="iY9hMnDnx5jsR/72aCYXMPCYbU3DXAZvdURpTVdkRxnGj92KVE8MXYO4eRHElYMBUcoRLR67TDCQsbaRmTqlDQ=="/>
         </item>
     </channel>
 </rss>
