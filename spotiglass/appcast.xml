@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.346</title>
-            <pubDate>Tue, 29 Dec 2026 21:13:23 +0100</pubDate>
-            <sparkle:version>357</sparkle:version>
-            <sparkle:shortVersionString>0.8.346</sparkle:shortVersionString>
+            <title>0.8.347</title>
+            <pubDate>Tue, 29 Dec 2026 22:02:34 +0100</pubDate>
+            <sparkle:version>358</sparkle:version>
+            <sparkle:shortVersionString>0.8.347</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.346
+            <description sparkle:format="plain-text"><![CDATA[0.8.347
+• Spotify sign-ins now wait as long as Spotify asks, even when Reconnect fails.
+
+0.8.346
 • Long playlists and Liked Songs open without freezing the app.
 • Go to Current Song, playing or queueing a playlist, the playlist palette and adding songs no longer stall the app while saved playlists load.
 
@@ -688,12 +691,9 @@
 0.8.148
 • After a skip Spotify doesn't answer, the player bar keeps your pause and shows the right progress.
 
-0.8.147
-• New playlists stay in the list after switching Apple Accounts.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.346/Wax-0.8.346.zip" length="24526716" type="application/octet-stream" sparkle:edSignature="n11z+78QVtKIfhbKPu0V1mbTZlapJ2rIt5eDRXkG0AU7na5Yhy5UWCWCGGoV0iWYj+DYfBjPclpynvO5qlFACg=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.347/Wax-0.8.347.zip" length="24530578" type="application/octet-stream" sparkle:edSignature="zO95ZD2Faf2oqJVRuCzHyeLr+mn6sg00hg4dxaSVYu8VBcAQwyjEtRD0Xrq2u8JEdFwEKB8jpUcErSj3iEn8Ag=="/>
         </item>
     </channel>
 </rss>
