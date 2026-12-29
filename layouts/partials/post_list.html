@@ -1,6 +1,5 @@
 {{- /* A list of posts: the title on one line, date, tags and complexity in a
-       quiet line under it. Params: context, section, limit, show_more,
-       show_more_url, show_more_text. */ -}}
+       quiet line under it. Params: context, section. */ -}}
 {{- $posts := "" -}}
 {{- if .section -}}
     {{- $posts = (where site.RegularPages "Section" .section) -}}
@@ -9,8 +8,6 @@
 {{- else -}}
     {{- $posts = site.RegularPages -}}
 {{- end -}}
-{{- $more := and .limit (gt (len $posts) .limit) -}}
-{{- if .limit }}{{ $posts = first .limit $posts }}{{ end -}}
 {{- $fmt := site.Params.theme_config.date_format -}}
 
 {{- if $posts }}
@@ -31,7 +28,4 @@
     </li>
     {{- end }}
 </ul>
-{{- if and $.show_more $more }}
-<p><a href="{{ $.show_more_url | relURL }}">{{ $.show_more_text | default "Show more..." }}</a></p>
-{{- end }}
 {{- end }}
