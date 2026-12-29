@@ -3,12 +3,15 @@
     <channel>
         <title>Wax</title>
         <item>
-            <title>0.8.347</title>
-            <pubDate>Tue, 29 Dec 2026 22:02:34 +0100</pubDate>
-            <sparkle:version>358</sparkle:version>
-            <sparkle:shortVersionString>0.8.347</sparkle:shortVersionString>
+            <title>0.8.348</title>
+            <pubDate>Tue, 29 Dec 2026 22:29:26 +0100</pubDate>
+            <sparkle:version>359</sparkle:version>
+            <sparkle:shortVersionString>0.8.348</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[0.8.347
+            <description sparkle:format="plain-text"><![CDATA[0.8.348
+• After a failed or cancelled reconnect, Wax now waits out Spotify's busy time instead of asking again right away.
+
+0.8.347
 • Spotify sign-ins now wait as long as Spotify asks, even when Reconnect fails.
 
 0.8.346
@@ -688,12 +691,9 @@
 0.8.149
 • While holding lyrics to fix their timing, the highlight now glides from line to line without duplicate boxes or ghosting.
 
-0.8.148
-• After a skip Spotify doesn't answer, the player bar keeps your pause and shows the right progress.
-
 Notes for older versions: https://github.com/isaaclins/wax/releases
 ]]></description>
-            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.347/Wax-0.8.347.zip" length="24530578" type="application/octet-stream" sparkle:edSignature="zO95ZD2Faf2oqJVRuCzHyeLr+mn6sg00hg4dxaSVYu8VBcAQwyjEtRD0Xrq2u8JEdFwEKB8jpUcErSj3iEn8Ag=="/>
+            <enclosure url="https://github.com/isaaclins/spotiglass/releases/download/v0.8.348/Wax-0.8.348.zip" length="24487137" type="application/octet-stream" sparkle:edSignature="4Dbgq993z5En+ir/L1icfWcj5JZl5qfrS79oAd6Ikt7xVGiDnrxTi4ZqzL6p3Nto3TREQIC760GZ04G0CtoyDQ=="/>
         </item>
     </channel>
 </rss>
