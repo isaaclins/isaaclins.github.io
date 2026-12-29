@@ -25,24 +25,7 @@ target = 'static/images'
         title = true
 
   [markup.highlight]
-    anchorLineNos      = false
-    codeFences         = true
-    guessSyntax        = false
-    hl_Lines           = ''
-    hl_inline          = false
-    lineAnchors        = ''
-    lineNoStart        = 1
-    lineNos            = false
-    lineNumbersInTable = true
-    noClasses          = true
-    noHl               = false
-    style              = 'rrt'
-    tabWidth           = 4
-
-  [markup.tableOfContents]
-    startLevel = 2
-    endLevel   = 3
-    ordered    = false
+    style = 'rrt'
 
 [params]
   # SEO Parameters
@@ -60,7 +43,6 @@ target = 'static/images'
   [params.theme_config]
     appearance        = "auto"
     date_format       = "Jan 2, 2006"
-    isListGroupByDate = true
     isShowFooter      = true
 
 [taxonomies]

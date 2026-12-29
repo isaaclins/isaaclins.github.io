@@ -21,7 +21,6 @@ deployed to GitHub Pages behind Cloudflare at <https://isaaclins.com>.
 | `assets/` | SCSS (`css/main.scss`), fonts, and social-card seed images. |
 | `images/` | Post images (mounted to `/images/` at build time). |
 | `static/` | Files copied verbatim to the site root (JS, manifest, icons). |
-| `data/menu.toml` | Homepage menu entries. |
 | `scripts/` | Python checks for frontmatter, image paths, draft status, and the installed Hugo version. |
 | `.github/workflows/` | CI: build/validate, deploy, image optimization, and Lighthouse. |
 

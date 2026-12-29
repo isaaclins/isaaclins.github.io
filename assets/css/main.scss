@@ -118,7 +118,6 @@ blockquote {
   --sp-4: 1rem;
   --sp-5: 1.5rem;
   --sp-6: 2rem;
-  --sp-7: 3rem;
   --sp-8: 4rem;
   --sp-9: 6rem;
 
@@ -128,12 +127,7 @@ blockquote {
   // the content and sit visibly misaligned with it.
   --measure: 45rem;
 
-  --fs-hero: 2.5rem;
-  --fs-lead: 1.0625rem;
-  --fs-body: 1rem;
   --fs-meta: 0.8125rem;
-  --fs-label: 0.75rem;
-  --tracking-label: 0.18em;
 }
 
 html {
@@ -453,11 +447,6 @@ li {
   opacity: 0.6;
   margin: 0.4rem 0;
   text-align: center;
-}
-
-img.thick-border {
-  border: 4px solid currentColor;
-  border-radius: 18px;
 }
 
 // -------------- MOBILE TAP TARGETS -------------- //
